@@ -8,7 +8,7 @@
 <li><a href="wiki/Muhammed-Efe-Özavcı">Muhammed Efe Özavcı</a></li>
 <li><a href="wiki/Muhammed-Mustafa-Ozturkmen">Muhammed Mustafa Ozturkmen</a></li>
 <li><a href="wiki/Enes-Hamza-Üstün">Enes Hamza Üstün</a></li>
-<li><a href="wiki/wiki/Alper-Vural">Alper Vural</a></li>
+<li><a href="wiki/Alper-Vural">Alper Vural</a></li>
 
 
 </ul>
