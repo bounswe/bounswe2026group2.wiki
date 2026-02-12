@@ -15,18 +15,18 @@
   - The UI must automatically adjust based on the user's device's screen size and orientation.
 
 - FR5: Authentication & Authorization
-   -The system shall provide a user authentication mechanism that allows users to register and log in securely.
-   -The system shall differentiate between authenticated users and unauthenticated users.
+   - The system shall provide a user authentication mechanism that allows users to register and log in securely.
+   - The system shall differentiate between authenticated users and unauthenticated users.
 
 - FR6: Content Upload Permissions
-   -The system shall allow only authenticated users to upload video, audio, and image content.
-   -The system shall prevent unauthenticated users from uploading any media or documents.
+   - The system shall allow only authenticated users to upload video, audio, and image content.
+   - The system shall prevent unauthenticated users from uploading any media or documents.
 
 FR7: Interaction Features (Comments & Likes)
-   -The system shall allow authenticated users to comment on published content.
-   -The system shall allow authenticated users to like published content.
-   -The system shall prevent unauthenticated users from posting comments or liking content.
-   -The system shall allow unauthenticated users to view and consume publicly approved content.
+   - The system shall allow authenticated users to comment on published content.
+   - The system shall allow authenticated users to like published content.
+   - The system shall prevent unauthenticated users from posting comments or liking content.
+   - The system shall allow unauthenticated users to view and consume publicly approved content.
 
 - NFR1: Scope
   - The application shall restrict all content to geospatial coordinates within the administrative boundaries of the Republic of Türkiye
