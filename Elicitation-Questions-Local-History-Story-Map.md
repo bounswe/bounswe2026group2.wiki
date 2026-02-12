@@ -1,1 +1,8 @@
--
+- Should we have a login mechanism?
+- What should interactivity contain, should we have commenting, saving etc?
+- How should we handle filtering, time maybe, or event importance and popularity?
+- How to handle incorrect information, how to create a validation system?
+- Do we have a location scope? Should we create a general platform, or should we limit ourselves to a city, country or world?
+- Should we accept pre-recorded video/audio, record on moment, or do we provide both?
+- How to handle videos, can we integrate YouTube videos directly onto a page?
+- Where and how do we store photos?
