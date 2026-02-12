@@ -3,8 +3,8 @@
   <summary><b>Team Members</b></summary>
 <ul>
 <li><a href="wiki/Furkan-Kaan-Bicer">Furkan Kaan Bicer</a></li>
-<li><a href="wiki/Beyza Nur Deniz">Beyza Nur Deniz</a></li>
-<li><a href="wiki/Muhammed Efe Özavcı">Muhammed Efe Özavcı</a></li>
+<li><a href="wiki/Beyza-Nur-Deniz">Beyza Nur Deniz</a></li>
+<li><a href="wiki/Muhammed-Efe-Özavcı">Muhammed Efe Özavcı</a></li>
 <li><a href="wiki/Enes-Hamza-Üstün">Enes Hamza Üstün</a></li>
 <li><a href="wiki/Alper-Vural">Alper Vural</a></li>
 <li><a href="wiki/Muhammed-Mustafa-Ozturkmen">Muhammed Mustafa Ozturkmen</a></li>
