@@ -21,7 +21,7 @@
 ---
 
 ### Weekly Meetings
-Every Saturday, 12.00-13.00
+Saturday, 12.00-13.00
 
 Individual Contributions
 [See directives provided on moodle about individual contributions]
