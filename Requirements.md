@@ -22,7 +22,7 @@
    - The system shall allow only authenticated users to upload video, audio, and image content.
    - The system shall prevent unauthenticated users from uploading any media or documents.
 
-FR7: Interaction Features (Comments & Likes)
+- FR7: Interaction Features (Comments & Likes)
    - The system shall allow authenticated users to comment on published content.
    - The system shall allow authenticated users to like published content.
    - The system shall prevent unauthenticated users from posting comments or liking content.
