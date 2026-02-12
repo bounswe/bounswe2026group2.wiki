@@ -10,10 +10,14 @@
 - FR3: Workflow & Moderation
   - The system shall enforce a draft state for all new uploads, requiring a user with admin privileges to approve the content before it appears on the public map.
 
+- FR4: Platform Compatibility
+  - The application must be developed as a responsive web application accessible via the web browser Chrome.
+  - The UI must automatically adjust based on the user's device's screen size and orientation.
+
 - NFR1: Scope
   - The application shall restrict all content to geospatial coordinates within the administrative boundaries of the Republic of Türkiye
 
-- NFR1: Performance
+- NFR2: Performance
   - The timeline visualization must render changes in under 2 seconds on a standard 1000Mbits/s internet connection.
 
 - NFR3: Data limits
