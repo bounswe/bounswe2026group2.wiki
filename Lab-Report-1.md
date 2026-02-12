@@ -29,9 +29,12 @@
 
 - **Alper Vural**
     - Created personal wiki page [#6](https://github.com/bounswe/bounswe2026group2/issues/6)
+    - Created collapsible team members sidebar [#9](https://github.com/bounswe/bounswe2026group2/issues/9)
+    - Created requirements wiki page [#12](https://github.com/bounswe/bounswe2026group2/issues/12)
 
 - **Beyza Nur Deniz**
     - Created personal wiki page [#2](https://github.com/bounswe/bounswe2026group2/issues/2)
+    - Created elicitaion questions wiki page [#11](https://github.com/bounswe/bounswe2026group2/issues/11)
 
 - **Enes Hamza Üstün**
     - Created personal wiki page [#4](https://github.com/bounswe/bounswe2026group2/issues/4)
@@ -44,4 +47,5 @@
 
 - **Muhammed Mustafa Ozturkmen**
     - Created personal wiki page [#5](https://github.com/bounswe/bounswe2026group2/issues/5)
+    - Created lab report [#10](https://github.com/bounswe/bounswe2026group2/issues/10)
 
