@@ -2,6 +2,7 @@
                     <details open="">
   <summary><b>Team Members</b></summary>
 <ul>
+<li><a href="wiki/Akif-Emre-Bicen">Akif Emre Bicen</a></li>
 <li><a href="wiki/Furkan-Kaan-Bicer">Furkan Kaan Bicer</a></li>
 <li><a href="wiki/Beyza-Nur-Deniz">Beyza Nur Deniz</a></li>
 <li><a href="wiki/Muhammed-Efe-Özavcı">Muhammed Efe Özavcı</a></li>
