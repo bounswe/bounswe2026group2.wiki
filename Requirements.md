@@ -29,7 +29,7 @@
    - The system shall allow unauthenticated users to view and consume publicly approved content.
 
 - NFR1: Scope
-  - The application shall restrict all content to geospatial coordinates within the administrative boundaries of the Republic of Türkiye
+  - The application shall allow content upload related to/from all parts of the world.
 
 - NFR2: Performance
   - The timeline visualization must render changes in under 2 seconds on a standard 1000Mbits/s internet connection.
