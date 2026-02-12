@@ -1,2 +1,1 @@
-## Enes Hamza Üstün
-Undergraduate Student @bouncmpe
+## Undergraduate Student @bouncmpe
