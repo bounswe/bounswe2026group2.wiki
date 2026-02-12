@@ -18,10 +18,30 @@
 
 - **Alper Vural**: [Wiki Page](https://github.com/bounswe/bounswe2026group2/wiki/Alper-Vural)
 
----
 
-### Weekly Meetings
-Saturday, 12.00-13.00
+**Weekly Meeting Date**: Saturday, 12.00-13.00
 
-Individual Contributions
-[See directives provided on moodle about individual contributions]
+
+### Individual Contributions
+
+- **Akif Emre Bicen**
+    - Created personal wiki page [#8](https://github.com/bounswe/bounswe2026group2/issues/8)
+
+- **Alper Vural**
+    - Created personal wiki page [#6](https://github.com/bounswe/bounswe2026group2/issues/6)
+
+- **Beyza Nur Deniz**
+    - Created personal wiki page [#2](https://github.com/bounswe/bounswe2026group2/issues/2)
+
+- **Enes Hamza Üstün**
+    - Created personal wiki page [#4](https://github.com/bounswe/bounswe2026group2/issues/4)
+
+- **Furkan Kaan Bicer**
+    - Created personal wiki page [#3](https://github.com/bounswe/bounswe2026group2/issues/3)
+
+- **Muhammed Efe Özavcı**
+    - Created personal wiki page [#7](https://github.com/bounswe/bounswe2026group2/issues/7)
+
+- **Muhammed Mustafa Ozturkmen**
+    - Created personal wiki page [#5](https://github.com/bounswe/bounswe2026group2/issues/5)
+
