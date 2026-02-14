@@ -3,6 +3,10 @@
 - How should we handle filtering, time maybe, or event importance and popularity?
 - How to handle incorrect information, how to create a validation system?
 - Do we have a location scope? Should we create a general platform, or should we limit ourselves to a city, country or world?
+- Do we have a time scope? Can someone add information about 1500's or will it be just near history?
 - Should we accept pre-recorded video/audio, record on moment, or do we provide both?
 - How to handle videos, can we integrate YouTube videos directly onto a page?
 - Where and how do we store photos?
+- Who are our users?
+- Should we prepare a guideline for first-comers?
+- How do we motivate users to upload contents?
