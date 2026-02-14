@@ -10,3 +10,4 @@
 - Who are our users?
 - Should we prepare a guideline for first-comers?
 - How do we motivate users to upload contents?
+- How do we know what is the original date of the uploaded content?
