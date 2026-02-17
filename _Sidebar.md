@@ -9,6 +9,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Muhammed-Mustafa-Ozturkmen">Muhammed Mustafa Ozturkmen</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Enes-Hamza-Üstün">Enes Hamza Üstün</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Alper-Vural">Alper Vural</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Ibrahim-Ilter">Ibrahim Ilter</a></li>
 
 
 </ul>
