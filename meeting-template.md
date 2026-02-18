@@ -15,6 +15,7 @@
 - [ ] Alper Vural
 
 **Note Taker:**
+
 ---
 
 ## 1. Agenda
