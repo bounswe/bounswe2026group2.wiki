@@ -1,6 +1,6 @@
 # Weekly Meeting Notes – Week <Number>
 
-**Date:** YYYY-MM-DD  
+**Date:** DD-MM-YYYY 
 **Place:** Google Meet
 **Participants:**
 - [ ] Akif Emre Biçen
