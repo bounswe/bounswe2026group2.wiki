@@ -7,7 +7,6 @@
 - Beyza Nur Deniz
 - Kutay Eroğlu
 - İbrahim İlter
-- Muhammed Efe Özavcı
 - Enes Hamza Üstün
 - Alper Vural
 
