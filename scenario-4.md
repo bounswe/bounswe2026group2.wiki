@@ -37,15 +37,25 @@ She has a homework about their hometown and wants to learn about local histories
 ## Criteria
 
 1.2.1 The application shall map every story to a geospatial coordinate (Latitude/Longitude).
+
 1.2.3 The application shall display a preview of the information associated with a marker.
+
 1.2.4 The system shall support zoom-in and zoom-out operations using platform-appropriate buttons.
+
 1.5.1 The system shall provide a user authentication mechanism that allows users to register and log in securely. 
+
 1.5.2 The system shall differentiate between authenticated users and unauthenticated users.
+
 1.6.1 The system shall allow only authenticated users to upload video, audio, and image content.
+
 1.7.1 The system shall allow authenticated users to comment on published content.
+
 1.7.2 The system shall allow authenticated users to like published content.
+
 1.7.3 The system shall prevent unauthenticated users from posting comments or liking content.
+
 1.7.4 The system shall allow unauthenticated users to view and consume publicly approved content.
+
 1.8.1 The users should be able to search places by their names.
 
 
