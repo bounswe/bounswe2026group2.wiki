@@ -49,26 +49,25 @@ Wants to talk about his university's past
 - He is directed to the post as its shared state, and sees a succesfully uploaded pop-up at the top of the post.
 
 ## Criteria
-- User shall login with a registered email and password.
-- User shall create post with a button on the main page.
-- User shall choose a location at the post creating page.
-- User shall choose a specific time at the post creating page.
-- User shall specify a range for the time for the post.
-- User shall upload video, image, audio.
-- User shall create text content.
-- User shall record an audio and video during creation.
-- User shall upload a post after completing necessary fields using a button.
-- User shall see a succesfully posted page after posting.
-- The system shall authenticate users using registered email and password.
-- The system shall allow access to post creation only for authenticated users.
-- The system shall store each post together with the identity of the creator.
-- The system shall ensure that required fields are completed before allowing submission.
-- The system shall display the created post after successful submission.
-- The system shall store each created post as a persistent record in the database.
-- The system shall ensure that each post is uniquely identifiable with a primary key.
-- The system shall associate each post with the authenticated user through a foreign key reference.
-- The system shall store uploaded media files (image, audio, video) in a cloud-based object storage service.
-- The system shall associate each cloud-stored media file with a corresponding database record.
+1.5.3 User shall login with their registered email and password.
+1.3.2. User shall create post with a button on the main page.
+1.3.2.1 User shall choose a location at the post creating page.
+1.3.2.2 User shall choose a specific time at the post creating page.
+1.3.2.3 User shall specify a range for the time for the post.
+1.1.2 The application shall allow users to upload pre-recorded historical photographs, videos and audio from the device's gallery.
+1.3.2.4. User shall create text content.
+1.1.1. The application shall provide an interface for recording audio and video directly within the application. 
+1.3.3 User shall upload a post after completing necessary fields using a button.
+1.3.4 User shall see a succesfully posted page after posting.
+1.5.1 The system shall allow access to post creation only for authenticated users.
+1.9.1 The system shall store each post together with the identity of the creator.  
+1.9.2 The system shall ensure that required fields are completed before allowing submission.  
+1.9.3 The system shall display the created post after successful submission.  
+1.9.4 The system shall store each created post as a persistent record in the database.  
+1.9.5 The system shall ensure that each post is uniquely identifiable with a primary key.  
+1.9.6 The system shall associate each post with the authenticated user through a foreign key reference.  
+1.9.7 The system shall store uploaded media files (image, audio, video) in a cloud-based object storage service.  
+1.9.8 The system shall associate each cloud-stored media file with a corresponding database record.  
 
 
 ## Mock-up
