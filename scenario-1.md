@@ -89,4 +89,4 @@ Wants to talk about his university's past
 
 
 ## Mock-up
-List of images illustrating the crucial components of the system and the interaction of the user. 
+![alt](https://github.com/bounswe/bounswe2026group2/blob/main/sce1/1.png)
