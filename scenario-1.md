@@ -50,7 +50,15 @@ Wants to talk about his university's past
 
 ## Criteria
 - User shall login with a registered email and password.
-- 
+- User shall create post with a button on the main page.
+- User shall choose a location at the post creating page.
+- User shall choose a specific time at the post creating page.
+- User shall specify a range for the time for the post.
+- User shall upload video, image, audio.
+- User shall create text content.
+- User shall record an audio and video during creation.
+- User shall upload a post after completing necessary fields using a button.
+- User shall see a succesfully posted page after posting.
 
 ## Mock-up
 List of images illustrating the crucial components of the system and the interaction of the user. 
