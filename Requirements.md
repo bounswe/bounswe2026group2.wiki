@@ -21,7 +21,12 @@
 
 #### 1.5 Authentication & Authorization
 
-1.5.1 The system shall provide a user authentication mechanism that allows users to register and log in securely.  
+1.5.1 The system shall provide a user authentication mechanism that allows users to register and log in securely.
+   1.5.1.1 Users shall provide their usernames, e-mail addresses, passwords to sign up.
+   1.5.1.2 E-mail addresses shall be unique.
+   1.5.1.3 User passwords shall meet safety criteria
+   1.5.1.4 E-mail addresses shall be confirmed.
+
 1.5.2 The system shall differentiate between authenticated users and unauthenticated users.
 
 #### 1.6 Content Upload Permissions
@@ -35,6 +40,14 @@
 1.7.2 The system shall allow authenticated users to like published content.  
 1.7.3 The system shall prevent unauthenticated users from posting comments or liking content.  
 1.7.4 The system shall allow unauthenticated users to view and consume publicly approved content.
+1.7.5 The system shall allow authenticated users to save items for later.
+
+#### 1.8 Filtering Results (Search & Filter)
+
+1.8.1 The users should be able to search places by their names.
+1.8.2 The users should be able to filter contents by their types (photos, videos, texts and audio)
+1.8.3 The users should be able to filter items by their related date.
+1.8.4 The users should be able to filter items by country, city or neighborhood.
 
 ---
 
