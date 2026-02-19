@@ -40,18 +40,16 @@
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">Criteria</h2><a id="user-content-criteria" class="anchor" aria-label="Permalink: Criteria" href="#criteria"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
-<li>1.1.1.2.1 Contributors shall be able to create nodes.</li>
-<li>1.1.1.2.7 Contributors shall be able to link their nodes with existing nodes.</li>
-<li>1.1.1.2.8 Contributors shall be able to track the progress of their work and edit them.</li>
-<li>1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.</li>
-<li>1.1.2.2 Contributors shall be able to accept or reject a collaboration request.</li>
-<li>1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.</li>
-<li>1.1.3.2 E-mail addresses shall be unique.</li>
-<li>1.1.3.3 User passwords shall meet safety criteria</li>
-<li>1.1.3.4 E-mail addresses shall be confirmed.</li>
-<li>1.1.3.5 Users shall provide some documentation that demonstrates their proficiency in order to contribute to a scientific field.</li>
-<li>1.1.3.6 Documentation shall be verified.</li>
-<li>1.2.5.1.2 The platform shall allow users to semantically search for nodes.</li>
+  <li>1.5.1.1 When signing up, users must enter their real first name, last name, and email address along with a password.</li>
+  <li>1.5.12 No two users on the platform can share the same email address.</li>
+  <li>1.5.13 User passwords must meet the safety criteria defined by the platform.</li>
+  <li>1.5.14 Users must confirm their email address before they can start using the platform.</li>
+  <li>1.6.1 Only logged-in users must be able to upload and post content to the platform.</li>
+  <li>1.6.11 Users must be able to link their newly created posts to existing content already on the platform.</li>
+  <li>1.6.12 Users must be able to track the progress of their work and make edits to their posts at any time before publishing.</li>
+  <li>1.7.11 Users must be able to send a collaboration request to another user on the platform.</li>
+  <li>1.7.12 Users who receive a collaboration request must be able to either accept or reject it.</li>
+  <li>1.8.1 The platform must allow users to search for content by name or location.</li>
 </ul>
 <p>See <a href="https://github.com/bounswe/bounswe2023group9/wiki/Requirements">Requirements</a>.</p>
 <div class="markdown-heading"><h2 class="heading-element">Mock-up</h2><a id="user-content-mock-up" class="anchor" aria-label="Permalink: Mock-up" href="#mock-up"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
