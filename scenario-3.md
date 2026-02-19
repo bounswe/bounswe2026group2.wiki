@@ -53,7 +53,8 @@
   <li>1.9.1 After a user successfully publishes their very first post, the system must display a First Post badge on the screen as a reward.</li>
   <li>1.10.1 Authenticated users must have access to a personal dashboard where they can see view counts for each of their published stories.</li>
 </ul>
-<p>See <a href="https://github.com/bounswe/bounswe2023group9/wiki/Requirements">Requirements</a>.</p>
+https://github.com/bounswe/bounswe2026group2/wiki/Requirements
+<p>See <a href="https://github.com/bounswe/bounswe2026group2/wiki/Requirements">Requirements</a>.</p>
 <div class="markdown-heading"><h2 class="heading-element">Mock-up</h2><a id="user-content-mock-up" class="anchor" aria-label="Permalink: Mock-up" href="#mock-up"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 
 <div>Desktop view</div>
