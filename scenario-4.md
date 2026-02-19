@@ -35,6 +35,7 @@ She has a homework about their hometown and wants to learn about local histories
 
 
 ## Criteria
+
 1.2.1 The application shall map every story to a geospatial coordinate (Latitude/Longitude).
 1.2.3 The application shall display a preview of the information associated with a marker.
 1.2.4 The system shall support zoom-in and zoom-out operations using platform-appropriate buttons.
