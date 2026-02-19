@@ -41,3 +41,4 @@
 
 Mock-up
 List of images illustrating the crucial components of the system and the interaction of the user. 
+![](https://github.com/bounswe/bounswe2026group2/blob/main/sc2/Screenshot%20from%202026-02-19%2014-43-37.png)
