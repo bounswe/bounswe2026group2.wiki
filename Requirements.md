@@ -3,7 +3,7 @@
 #### 1.1 Media Recording & Ingestion
 
 1.1.1 The application shall provide an interface for recording audio and video directly within the application.  
-1.1.2 The application shall allow users to upload pre-recorded historical photographs from the device's gallery.
+1.1.2 The application shall allow users to upload pre-recorded historical photographs, videos and audio from the device's gallery.
 
 #### 1.2 Geospatial-Temporal Mapping
 
@@ -15,6 +15,13 @@
 #### 1.3 Workflow & Moderation
 
 1.3.1 The system shall enforce a draft state for all new uploads, requiring a user with admin privileges to approve the content before it appears on the public map.
+1.3.2 User shall create post with a button on the main page.
+    1.3.2.1. User shall choose a location at the post creating page.
+    1.3.2.2. User shall choose a specific time at the post creating page.
+    1.3.2.3. User shall specify a range for the time for the post.
+    1.3.2.4. User shall create text content.
+1.3.3 User shall upload a post after completing necessary fields using a button.
+1.3.4 User shall see a succesfully posted page after posting.
 
 #### 1.4 Platform Compatibility
 
@@ -30,6 +37,8 @@
     1.5.1.4 E-mail addresses shall be confirmed.
 
 1.5.2 The system shall differentiate between authenticated users and unauthenticated users.
+
+1.5.3 User shall login with their registered email and password.
 
 #### 1.6 Content Upload Permissions
 
@@ -50,6 +59,18 @@
 1.8.2 The users should be able to filter contents by their types (photos, videos, texts and audio)
 1.8.3 The users should be able to filter items by their related date.
 1.8.4 The users should be able to filter items by country, city or neighborhood.
+
+#### 1.9 Post Data Persistence & Storage
+
+1.9.1 The system shall store each post together with the identity of the creator.  
+1.9.2 The system shall ensure that required fields are completed before allowing submission.  
+1.9.3 The system shall display the created post after successful submission.  
+1.9.4 The system shall store each created post as a persistent record in the database.  
+1.9.5 The system shall ensure that each post is uniquely identifiable with a primary key.  
+1.9.6 The system shall associate each post with the authenticated user through a foreign key reference.  
+1.9.7 The system shall store uploaded media files (image, audio, video) in a cloud-based object storage service.  
+1.9.8 The system shall associate each cloud-stored media file with a corresponding database record.  
+
 
 ---
 
