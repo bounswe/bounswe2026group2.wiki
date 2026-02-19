@@ -9,6 +9,8 @@
 
 1.2.1 The application shall map every story to a geospatial coordinate (Latitude/Longitude).  
 1.2.2 The application shall execute geospatial queries to display "Stories near me" based on the user's current device location.
+1.2.3 The application shall display a preview of the information associated with a marker.
+1.2.4 The system shall support zoom-in and zoom-out operations using platform-appropriate buttons.
 
 #### 1.3 Workflow & Moderation
 
