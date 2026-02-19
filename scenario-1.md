@@ -59,6 +59,17 @@ Wants to talk about his university's past
 - User shall record an audio and video during creation.
 - User shall upload a post after completing necessary fields using a button.
 - User shall see a succesfully posted page after posting.
+- The system shall authenticate users using registered email and password.
+- The system shall allow access to post creation only for authenticated users.
+- The system shall store each post together with the identity of the creator.
+- The system shall ensure that required fields are completed before allowing submission.
+- The system shall display the created post after successful submission.
+- The system shall store each created post as a persistent record in the database.
+- The system shall ensure that each post is uniquely identifiable with a primary key.
+- The system shall associate each post with the authenticated user through a foreign key reference.
+- The system shall store uploaded media files (image, audio, video) in a cloud-based object storage service.
+- The system shall associate each cloud-stored media file with a corresponding database record.
+
 
 ## Mock-up
 List of images illustrating the crucial components of the system and the interaction of the user. 
