@@ -67,13 +67,13 @@
 <img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142721.png" alt="13">
 
 <div>Mobile view</div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142836.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142850.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142903.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142903.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142909.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142917.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142928.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142936.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142944.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142952.png" alt="13">
