@@ -59,5 +59,16 @@ She has a homework about their hometown and wants to learn about local histories
 1.8.1 The users should be able to search places by their names.
 
 
-##Mock-up
-List of images illustrating the crucial components of the system and the interaction of the user. 
+## Mock-up
+<div> 
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/S4.1.png" alt="Meave Roberts" width="600px;"></th>
+</div>
+<div>
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/S4.2.png" alt="Meave Roberts" width="400px;"></th>
+</div>
+<div>
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/S4.3.png" alt="Meave Roberts" width="400px;"></th>
+</div>
+<div>
+<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/S4.4.png" alt="Meave Roberts" width="400px;"></th>
+</div>
