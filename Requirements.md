@@ -22,10 +22,10 @@
 #### 1.5 Authentication & Authorization
 
 1.5.1 The system shall provide a user authentication mechanism that allows users to register and log in securely.
-   1.5.1.1  Users shall provide their usernames, e-mail addresses, passwords to sign up.
-   1.5.1.2  E-mail addresses shall be unique.
-   1.5.1.3  User passwords shall meet safety criteria
-   1.5.1.4  E-mail addresses shall be confirmed.
+    1.5.1.1 Users shall provide their usernames, e-mail addresses, passwords to sign up.
+    1.5.1.2 E-mail addresses shall be unique.
+    1.5.1.3 User passwords shall meet safety criteria
+    1.5.1.4 E-mail addresses shall be confirmed.
 
 1.5.2 The system shall differentiate between authenticated users and unauthenticated users.
 
