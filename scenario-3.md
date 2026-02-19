@@ -3,7 +3,7 @@
 <table role="table">
 <thead>
 <tr>
-<th align="left"><img src="https://user-images.githubusercontent.com/93345336/226108104-3e643c31-879b-4216-b3ce-c38d1fbaaabd.jpg" alt="Meave Roberts" width="200px;"></th>
+<th align="left"><img src="https://salinasvalleytribune.com/wp-content/uploads/sites/29/2023/11/Cirilo-Vargas-now-878x1024.jpg" alt="Jack Smithson" width="200px;"></th>
 <th align="left">Jack Smithson <br> Vietnam Veteran <br> Male <br> Army retiree living in New York City <br> He is a Veteran <br> He wants American youth to leanr NYC history</th>
 </tr>
 </thead>
