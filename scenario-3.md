@@ -18,23 +18,25 @@
 <div class="markdown-heading"><h2 class="heading-element">Pre-Conditions</h2><a id="user-content-pre-conditions" class="anchor" aria-label="Permalink: Pre-Conditions" href="#pre-conditions"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
 <li>Some people are already using the applicaiton</li>
-<li>The user must be registered and logged in to the application</li>
-<li>File access must have been given to the application</li>
+<li>The user must have a google account or an email address</li>
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">Scenario</h2><a id="user-content-scenario" class="anchor" aria-label="Permalink: Scenario" href="#scenario"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
-<li>Opens the website and clicks sign-up</li>
-<li>Signs up using her university mail(authentication is still to be decided), and verifies her account</li>
-<li>Types her field of research to the search bar, and website shows the latest version of the graph of her field of study</li>
-<li>Zooms in(the graph is quite large) and starts looking for a topic to extend</li>
-<li>After selecting a topic to do research, creates a workspaces linked to the topic she selected, system quickly updates the graph and adds a indicator that she has started working on this topic</li>
-<li>Posts her theorem for everyone to see and try to prove knowing someone else can prove her theorem using another method and add it to the system</li>
-<li>Adds couple of her colleagues from her lab to the workspace so that they can contribute</li>
-<li>They log their progress to the workspace periodically so that people that will extend their work can see their thought process</li>
-<li>After a while, they realize that they encounter something they can't solve so they start seeking support by sending collaboration requests</li>
-<li>One scientist who works at a foreign university accepts their request and gets added to the workspace as a collaborator</li>
-<li>With his contribution, they solve the issue and after some time they put together their final results as a proof to the theorem and send their findings to review to be published</li>
-<li>After some back and forth with the reviewers the results get published and added to the related graph as nodes/a node</li>
+<li>Opens the website and clicks sign up</li>
+<li>Signs up using his gmail</li>
+<li>Types his first and last name, a username is generated from these fields and displayed in the bottom available for editing</li>
+<li>He proceeds without editing his username</li>
+<li>Clicks the "Post" button on top right</li>
+<li>Chooses the option "Post to specific location"</li>
+<li>Drags the maps to point to the location he wants to tell a story about</li>
+<li>He clicks record a story button and start telling the story by talking</li>
+<li>Audio is transcribed and displayed to him for his review</li>
+<li>He approves the transcription without edits</li>
+<li>He clicks Post button</li>
+<li>First post badge appears on the screen</li>
+<li>He clicks the close button</li>
+<li>As users view and comment on his post, he can view the stats on his dashboard</li>
+
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">Criteria</h2><a id="user-content-criteria" class="anchor" aria-label="Permalink: Criteria" href="#criteria"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
