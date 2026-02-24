@@ -1,15 +1,21 @@
 # Weekly Meeting Notes – Week 2
 
-**Date:** 21.02.2026  
-**Participants:**  
-- Akif Emre Biçen
-- Furkan Kaan Biçer
-- Beyza Nur Deniz
-- Muhammed Efe Özavcı
-- Enes Hamza Üstün
-- Alper Vural
-- İbrahim İlter
+**Date:** 21.02.2026 
 
+**Place:** Google Meet
+
+**Participants:**
+- [ ] Akif Emre Biçen
+- [ ] Furkan Kaan Biçer
+- [ ] Beyza Nur Deniz
+- [ ] İbrahim İlter
+- [ ] Muhammed Efe Özavcı
+- [ ] Muhammed Mustafa Öztürkmen
+- [ ] Enes Hamza Üstün
+- [ ] Alper Vural
+
+**Note Taker:**
+Enes Hamza Üstün
 ---
 
 ## 1. Agenda
