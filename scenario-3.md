@@ -58,25 +58,25 @@ https://github.com/bounswe/bounswe2026group2/wiki/Requirements
 <div class="markdown-heading"><h2 class="heading-element">Mock-up</h2><a id="user-content-mock-up" class="anchor" aria-label="Permalink: Mock-up" href="#mock-up"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 
 <div>Desktop view</div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142528.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142538.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142552.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142609.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142620.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142630.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142647.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142656.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142705.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142721.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142528.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142538.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142552.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142609.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142620.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142630.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142647.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142656.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142705.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142721.png" alt="13">
 
 <div>Mobile view</div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142836.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142850.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142903.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142903.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142909.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142917.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142928.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142936.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142944.png" alt="13">
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sce3/Screenshot%202026-02-19%20142952.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142836.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142850.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142903.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142903.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142909.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142917.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142928.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142936.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142944.png" alt="13">
+<img src="https://github.com/bounswe/bounswe2026group2/tree/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%203%3A%20web%20user%20posting/Screenshot%202026-02-19%20142952.png" alt="13">
