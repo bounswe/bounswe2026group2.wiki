@@ -39,6 +39,8 @@
 </ul>
 <hr>
 <details open="">
+  <summary><b>Scenarios</b></summary>
+
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario-1">Scenario 1</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario-2">Scenario 2</a></li>
