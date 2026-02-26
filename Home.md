@@ -1,75 +1,87 @@
 # 🏙️ Local History Story Map
 
-Welcome to the **Local History Story Map Wiki**, the documentation hub for our project on preserving and mapping neighborhood historical stories through media and geolocation.
+Welcome to the **Local History Story Map Wiki** — your central hub for documentation, reports, and project resources.
 
-This wiki includes project pages, meeting notes, diagrams, and reports organized for easy access.
+This wiki contains project requirements, scenarios, diagrams, meeting summaries, and personal pages for all contributors.
 
 ---
 
-## 📌 Project Summary
+## 📌 What Is This Project?
 
 **Local History Story Map** is an interactive platform where users can:
 
-- 📸 Upload historical **photos, audio, and videos**
-- 📍 Pin community stories to specific **locations on a map**
-- 🕰️ Attach **time metadata** to each story
-- 🌍 Explore community history through time and space
+- 📸 Upload historical photos, audio, and videos  
+- 📍 Pin stories to exact locations on a map  
+- 🕰️ Attach time metadata to each story  
+- 🌍 Explore local histories through geospatial storytelling
+
+Use the links below to navigate as needed.
 
 ---
 
-## 🔎 Explore the Wiki
+## 👥 Contributors
 
-Below are links to the most important sections of this wiki — you can also find them in the sidebar.
+Meet the team members with individual pages:
 
-### 👥 Team Members
+- **[Akif Emre Biçen](https://github.com/bounswe/bounswe2026group2/wiki/Akif-Emre-Bicen)**  
+- **[Furkan Kaan Biçer](https://github.com/bounswe/bounswe2026group2/wiki/Furkan-Kaan-Bicer)**  
+- **[Beyza Nur Deniz](https://github.com/bounswe/bounswe2026group2/wiki/Beyza-Nur-Deniz)**  
+- **[İbrahim İlter](https://github.com/bounswe/bounswe2026group2/wiki/Ibrahim-Ilter)**  
+- **[Muhammed Efe Özavcı](https://github.com/bounswe/bounswe2026group2/wiki/Muhammed-Efe-Özavcı)**  
+- **[Muhammed Mustafa Özturkmen](https://github.com/bounswe/bounswe2026group2/wiki/Muhammed-Mustafa-Ozturkmen)**  
+- **[Enes Hamza Üstün](https://github.com/bounswe/bounswe2026group2/wiki/Enes-Hamza-Üstün)**  
+- **[Alper Vural](https://github.com/bounswe/bounswe2026group2/wiki/Alper-Vural)**
 
-Learn about the people working on this project:
-
-- **[Team Members](https://github.com/bounswe/bounswe2026group2/wiki/Akif-Emre-Bicen)**  
-  (Akif Emre Bicen, Furkan Kaan Bicer, Beyza Nur Deniz, Ibrahim Ilter, Muhammed Efe Özavcı, Muhammed Mustafa Ozturkmen, Enes Hamza Üstün, Alper Vural)
-
----
-
-### 📄 Reports & Meetings
-
-#### 📊 Lab Reports
-- **[Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-1-Report-(12%E2%80%9002%E2%80%902026))**  
-- **[Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-2-Report-(19%E2%80%9002%E2%80%902026))**  
-- **[Lab 3 Report (26/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-3-Report-(26%E2%80%9002%E2%80%902026))**
-
-#### 📅 Weekly Meetings
-- **[Weekly Meeting 1 (14.02.2026)](wiki/Weekly-Meeting-1)**  
-- **[Weekly Meeting 2 (21.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-2)**
-
-#### 📌 Other Meetings
-- **[Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231)**
+_Find links to all team member pages in the sidebar as well._
 
 ---
 
-### 🧠 Supporting Pages
+## 📄 Documentation
 
-- **[Meeting Template](https://github.com/bounswe/bounswe2026group2/wiki/meeting-template)**  
-- **Scenarios**  
+### 📘 Reports & Meetings
+- **Lab Reports**
+  - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-1-Report-(12%E2%80%9002%E2%80%902026))  
+  - [Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-2-Report-(19%E2%80%9002%E2%80%902026))  
+  - [Lab 3 Report (26/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-3-Report-(26%E2%80%9002%E2%80%902026))
+
+- **Weekly Meetings**
+  - [Weekly Meeting 1 (14.02.2026)](wiki/Weekly-Meeting-1)  
+  - [Weekly Meeting 2 (21.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-2)
+
+- **Other Meetings**
+  - [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231)
+
+---
+
+## 🧠 Supporting Pages
+
+- **Templates**
+  - [Weekly Meeting Template](https://github.com/bounswe/bounswe2026group2/wiki/meeting-template)
+
+- **Scenarios**
   - [Scenario 1](https://github.com/bounswe/bounswe2026group2/wiki/scenario-1)  
   - [Scenario 2](https://github.com/bounswe/bounswe2026group2/wiki/scenario-2)  
   - [Scenario 3](https://github.com/bounswe/bounswe2026group2/wiki/scenario-3)  
   - [Scenario 4](https://github.com/bounswe/bounswe2026group2/wiki/scenario-4)
 
-- **Use Case Diagrams**  
-  - [Diagram 1](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-1)  
-  - [Diagram 2](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-2)  
-  - [Diagram 3](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-3)  
-  - [Diagram 4](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-4)
+- **Use Case Diagrams**
+  - [Use Case Diagram 1](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-1)  
+  - [Use Case Diagram 2](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-2)  
+  - [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-3)  
+  - [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-4)
 
 ---
 
-### 📌 Requirements
+## 📌 Requirements
 
-- **[Functional & System Requirements](https://github.com/bounswe/bounswe2026group2/wiki/Requirements)**
+- [Functional & System Requirements](https://github.com/bounswe/bounswe2026group2/wiki/Requirements)
 
 ---
 
-If you’re new here, start by reviewing **Requirements** and the most recent **Lab Report**.  
-Use the sidebar on the left to navigate deeper into specific pages.
+## 🚀 How to Use This Wiki
+
+- Use the **sidebar** to quickly navigate all pages.  
+- Visit individual team pages to see contributions.  
+- Start with **Requirements** and **Lab Reports** to understand the project snapshot.
 
 Thank you for visiting the Local History Story Map Wiki! 🌍
