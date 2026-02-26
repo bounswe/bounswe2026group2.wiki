@@ -60,3 +60,14 @@
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Requirements">Requirements</a></li>
 </ul>
+
+<div class="Box-body wiki-custom-sidebar markdown-body">
+                    <details open="">
+  <summary><b>Use Case Diagrams</b></summary>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario1-use-case">Scenario 1 use case</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario2-use-case">Scenario 2 use case</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario3-use-case">Scenario 3 use case</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/scenario4-use-case">Scenario 4 use case</a></li>
+
+</ul>
