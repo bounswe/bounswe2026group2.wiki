@@ -1,4 +1,4 @@
-# Assumption: 
+# Assumptions: 
 - A story has been posted by another user.
 - The system supports registration
 - It is assumed that the user was not logged in in the first place, indicating that guest users are allowed to use search functionalities of the website.
