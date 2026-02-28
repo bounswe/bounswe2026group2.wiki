@@ -61,7 +61,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-2">Use Case Diagram 2</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-3">Use Case Diagram 3</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-4">Use Case Diagram 4</a></li>
-<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Final-Use-Case-Diagram">Final Use Case Diagram</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Use-Case-Diagram-(Final)">Final Use Case Diagram</a></li>
 </ul>
 
 </details>
