@@ -28,7 +28,7 @@
 - We reviewed the final use case diagram based on the main actors: **Guest, Basic User, Contributor, and Admin**.
 - Shared actions such as navigation, filtering, map interaction, and viewing posts were clarified for the relevant actors.
 - We agreed to add the **audio transcription flow** for the Contributor, including both file upload and instant recording options, together with preview support.
-- Admin responsibilities regarding reported posts were also revised in line with the updated requirements.
+- Admin responsibilities regarding reported posts will be revised in line with the updated requirements.
 
 ---
 
