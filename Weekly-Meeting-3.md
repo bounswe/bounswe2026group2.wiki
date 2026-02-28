@@ -42,8 +42,8 @@
 ## 4. Action Items
 | Task | Owner | Issue Link | Deadline |
 |-----|------|------|------|
-| Create Guest user use cases | Beyza Nur Deniz |  | 28.02.2026, 23:59 |
-| Create Basic User use cases | Alper Vural |  | 28.02.2026, 23:59 |
-| Create Contributor use cases | Enes Hamza Üstün |  | 28.02.2026, 23:59 |
+| Create Guest user use cases | Beyza Nur Deniz | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+| Create Basic User use cases | Alper Vural | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+| Create Contributor use cases | Enes Hamza Üstün | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
 
 ---
