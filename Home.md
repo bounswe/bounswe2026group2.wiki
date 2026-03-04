@@ -71,6 +71,8 @@ _Find links to all team member pages in the sidebar as well._
   - [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-3)  
   - [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group2/wiki/use-case-diagram-4)
 
+- **Class Diagram**
+  - [Class Diagram](https://github.com/bounswe/bounswe2026group2/wiki/Class-Diagram)
 ---
 
 ## 📌 Requirements
