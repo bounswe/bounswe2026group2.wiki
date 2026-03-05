@@ -50,7 +50,7 @@
 * **1.2.2.4** The system shall support zoom-in and zoom-out operations using platform-appropriate buttons.
 
 ### 1.2.3 Workflow & Moderation
-* **1.2.3.1** The system shall enforce a draft state for all new uploads, requiring a user with admin privileges to approve the content before it appears on the public map.
+* **1.2.3.1** The system shall allow users to report posts based on the content. A user with admin priviliges can review these reports and decide to remove the post and/or restrict the poster from future uploads.
 * **1.2.3.2** After a user successfully publishes their very first post, the system must display a First Post badge on the screen as a reward.
 
 ### 1.2.4 Authentication & Authorization
