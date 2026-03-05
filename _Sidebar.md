@@ -20,7 +20,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-1-Report-(12%E2%80%9002%E2%80%902026)">Lab 1 Report (12/02/2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-2-Report-(19%E2%80%9002%E2%80%902026)">Lab 2 Report (19/02/2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-3-Report-(26%E2%80%9002%E2%80%902026)">Lab 3 Report (26/02/2026)</a></li>
-<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-4-Report-(05%E2%80%9003%E2%80%902026)">Lab 3 Report (26/02/2026)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-4-Report-(05%E2%80%9003%E2%80%902026)">Lab 4 Report (05/03/2026)</a></li>
 
 </ul>
 <hr>
