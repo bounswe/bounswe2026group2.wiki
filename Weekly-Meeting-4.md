@@ -45,8 +45,11 @@
 ## 4. Action Items
 | Task | Owner | Issue Link | Deadline |
 |-----|------|------|------|
-| Create Guest user use cases | Beyza Nur Deniz | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
-| Create Basic User use cases | Alper Vural | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
-| Create Contributor use cases | Enes Hamza Üstün | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+| Create sequence diagram for user changing password | Beyza Nur Deniz | [#44](https://github.com/bounswe/bounswe2026group2/issues/44) | 08.03.2026, 23:59 |
+| Sequence Diagram for Basic User liking post | Alper Vural | [#45](https://github.com/bounswe/bounswe2026group2/issues/45) | 08.03.2026, 23:59 |
+| Creating Sequence Diagram, Muhammed Efe Özavcı | Muhammed Efe Özavcı | [#46](https://github.com/bounswe/bounswe2026group2/issues/46) | 08.03.2026, 23:59 |
+| Creating a Sequence Diagram for a Contributor Creating and Deleting a Post | Furkan Kaan Biçer | [#47](https://github.com/bounswe/bounswe2026group2/issues/47) | 08.03.2026, 23:59 |
+| Create sequence diagram for the assigned usecase, Refine the class diagram | Enes Hamza Üstün | [#48](https://github.com/bounswe/bounswe2026group2/issues/48) | 08.03.2026, 23:59 |
+| Create a sequence diagram basic user filtering | Muhammed Öztürkmen | [#49](https://github.com/bounswe/bounswe2026group2/issues/49) | 08.03.2026, 23:59 |
 
 ---
