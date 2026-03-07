@@ -25,17 +25,20 @@
 ---
 
 ## 2. Key Points Discussed
-- We reviewed the final use case diagram based on the main actors: **Guest, Basic User, Contributor, and Admin**.
-- Shared actions such as navigation, filtering, map interaction, and viewing posts were clarified for the relevant actors.
-- We agreed to add the **audio transcription flow** for the Contributor, including both file upload and instant recording options, together with preview support.
-- Admin responsibilities regarding reported posts will be revised in line with the updated requirements.
+- We discussed whether a **Badge system** was required according to requirement **1.2.3.2** and evaluated how it should be represented in the class diagram.
+- We reviewed our previous discussion about the necessity of having an **Admin role** in the system and went over how it should be reflected in the class structure.
+- The necessity of introducing a **Report class** was discussed in relation to the Admin's responsibilities in handling reported posts.
+- We considered whether a **handler class** should be introduced for map, visual, or media-related elements in the system.
+- The need for **constructors in certain classes** was discussed to ensure proper object initialization.
 
 ---
 
 ## 3. Decisions
-- The final use case diagram will be updated according to the reviewed schema, while the detailed structure will be reflected directly in the final diagram.
-- The Contributor side will explicitly include the transcription flow and dashboard-related additions.
-- The Admin side will explicitly include inspecting reported posts and deciding whether to approve or remove them.
+- It was decided to **include the Badge class** in the design to satisfy requirement **1.2.3.2**.
+- The **Admin role was added as a user type** in the class diagram, and the necessary role-related attributes were included.
+- A **Report class was added** to the diagram, and its relationships with other relevant classes were defined.
+- It was decided **not to include a handler class** for map, visual, or media elements since the class diagram should focus on the main application classes.
+- **Constructors were added** to the classes where they were necessary.
 
 ---
 
