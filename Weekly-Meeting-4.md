@@ -1,16 +1,52 @@
-Weekly Meeting Notes – Week 4
-Date: 07-03-2026
+# Weekly Meeting Notes – Week 4
 
-Place: Google Meet
+**Date:** 07-03-2026
 
-Participants:
+**Place:** Google Meet
 
- Akif Emre Biçen
- Furkan Kaan Biçer
- Beyza Nur Deniz
- İbrahim İlter
- Muhammed Efe Özavcı
- Muhammed Mustafa Öztürkmen
- Enes Hamza Üstün
- Alper Vural
-Note Taker: Furkan Kaan Biçer
+**Participants:**
+- [x] Akif Emre Biçen
+- [x] Furkan Kaan Biçer
+- [x] Beyza Nur Deniz
+- [x] İbrahim İlter
+- [x] Muhammed Efe Özavcı
+- [x] Muhammed Mustafa Öztürkmen
+- [x] Enes Hamza Üstün
+- [x] Alper Vural
+
+**Note Taker:** Furkan Kaan Biçer
+
+---
+
+## 1. Agenda
+- Finalize the class diagrams examined during the lab session.
+- Review the sequence diagrams created in the lab and identify possible revisions.
+
+---
+
+## 2. Key Points Discussed
+- We discussed whether a **Badge system** was required according to requirement **1.2.3.2** and evaluated how it should be represented in the class diagram.
+- We reviewed our previous discussion about the necessity of having an **Admin role** in the system and went over how it should be reflected in the class structure.
+- The necessity of introducing a **Report class** was discussed in relation to the Admin's responsibilities in handling reported posts.
+- We considered whether a **handler class** should be introduced for map, visual, or media-related elements in the system.
+- The need for **constructors in certain classes** was discussed to ensure proper object initialization.
+
+---
+
+## 3. Decisions
+- It was decided to **include the Badge class** in the design to satisfy requirement **1.2.3.2**.
+- The **Admin role was added as a user type** in the class diagram, and the necessary role-related attributes were included.
+- A **Report class was added** to the diagram, and its relationships with other relevant classes were defined.
+- It was decided **not to include a handler class** for map, visual, or media elements since the class diagram should focus on the main application classes.
+- **Constructors were added** to the classes where they were necessary.
+
+---
+
+## 4. Action Items
+| Task | Owner | Issue Link | Deadline |
+|-----|------|------|------|
+| Create Guest user use cases | Beyza Nur Deniz | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+| Create Basic User use cases | Alper Vural | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+| Create Contributor use cases | Enes Hamza Üstün | [#40](https://github.com/bounswe/bounswe2026group2/issues/40) | 28.02.2026, 23:59 |
+
+---
