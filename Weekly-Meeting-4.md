@@ -50,7 +50,7 @@
 | Creating Sequence Diagram, Muhammed Efe Özavcı | Muhammed Efe Özavcı | [#46](https://github.com/bounswe/bounswe2026group2/issues/46) | 08.03.2026, 23:59 |
 | Creating a Sequence Diagram for a Contributor Creating and Deleting a Post | Furkan Kaan Biçer | [#47](https://github.com/bounswe/bounswe2026group2/issues/47) | 08.03.2026, 23:59 |
 | Create sequence diagram for the assigned usecase, Refine the class diagram | Enes Hamza Üstün | [#48](https://github.com/bounswe/bounswe2026group2/issues/48) | 08.03.2026, 23:59 |
-| Create a sequence diagram basic user filtering | Muhammed Öztürkmen | [#49](https://github.com/bounswe/bounswe2026group2/issues/49) | 08.03.2026, 23:59 |
+| Create a sequence diagram basic user filtering | Muhammed Öztürkmen | [#49](https://github.com/bounswe/bounswe2026group2/issues/49) | 08.03.2026, 23:59 | Create a sequence for guest user | İbrahim İlter | [#50](https://github.com/bounswe/bounswe2026group2/issues/50) | 08.03.2026, 23:59 
 | Sequence diagram for contributor login and seeing stats of a post | Akif Emre Biçen | [#51](https://github.com/bounswe/bounswe2026group2/issues/51) | 08.03.2026, 23:59 |
 | Stakeholder meeting with Utkan | Beyza Nur Deniz | [#52](https://github.com/bounswe/bounswe2026group2/issues/52) | 08.03.2026, 23:59 |
 
