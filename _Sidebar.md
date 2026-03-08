@@ -80,6 +80,7 @@
   <summary><b>Sequence Diagrams</b></summary>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Enes-Hamza-%C3%9Cst%C3%BCn)">Sequence Diagram (Enes Hamza Üstün)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Beyza-Nur-Deniz)">Sequence Diagram (Beyza Nur Deniz)</a></li>
 
 </details>
 <hr>
