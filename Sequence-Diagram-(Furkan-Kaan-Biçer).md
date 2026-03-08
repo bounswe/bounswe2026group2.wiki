@@ -1,0 +1,1 @@
+A contributor creates a text post and later deletes it.
