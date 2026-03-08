@@ -77,6 +77,7 @@ _Find links to all team member pages in the sidebar as well._
 - **Sequence Diagrams**
   - [Sequence Diagram (Enes Hamza Üstün)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Enes-Hamza-%C3%9Cst%C3%BCn))
   - [Sequence Diagram (İbrahim İlter)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(%C4%B0brahim-%C4%B0lter))
+  - [Sequence Diagram (Muhammed Efe Özavcı)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Muhammed-Efe-Özavcı))
 ---
 
 ## 📌 Requirements
