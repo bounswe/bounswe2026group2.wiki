@@ -73,7 +73,6 @@ _Find links to all team member pages in the sidebar as well._
 
 - **Class Diagram**
   - [Class Diagram](https://github.com/bounswe/bounswe2026group2/wiki/Class-Diagram)
----
 
 - **Sequence Diagrams**
   - [Sequence Diagram (Enes Hamza Üstün)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Enes-Hamza-%C3%9Cst%C3%BCn))
