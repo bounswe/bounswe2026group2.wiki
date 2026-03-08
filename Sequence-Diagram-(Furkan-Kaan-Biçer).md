@@ -8,4 +8,4 @@ This scenario describes the workflow for a Contributor to create a text-based po
 - All required fields are completed by the user before the system allows the post to be stored. (Req 1.2.7.2)
 
 
-<img width="721" height="940" alt="seq-diagram" src="https://github.com/user-attachments/assets/ed79d0b4-7252-4274-913b-152ea2e9d91a" />
+<img width="721" height="940" alt="sq-diagram" src="https://github.com/user-attachments/assets/230ac830-3453-4dea-83c3-0dc1025333c9" />
