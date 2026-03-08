@@ -83,6 +83,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Beyza-Nur-Deniz)">Sequence Diagram (Beyza Nur Deniz)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(%C4%B0brahim-%C4%B0lter)">Sequence Diagram (İbrahim İlter)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Muhammed-Efe-Özavcı)">Sequence Diagram (Muhammed Efe Özavcı)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Muhammed-Mustafa-Ozturkmen)">Sequence Diagram (Muhammed Mustafa Öztürkmen)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Alper-Vural)">Sequence Diagram (Alper Vural)</a></li>
 
 </details>
