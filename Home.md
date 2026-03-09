@@ -51,6 +51,7 @@ _Find links to all team member pages in the sidebar as well._
 
 - **Other Meetings**
   - [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231)
+  - [Stakeholder Meeting 1 (09.03.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Stakeholder-Meeting-Notes-%231)
 
 ---
 
