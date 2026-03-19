@@ -90,14 +90,14 @@ Wants to talk about his university's past
 
 ## Mock-up
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/1.png)
+![alt](images/scenario1_1.png)
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/2.png)
+![alt](images/scenario1_2.png)
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/3.png)
+![alt](images/scenario1_3.png)
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/4.png)
+![alt](images/scenario1_4.png)
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/5.png)
+![alt](images/scenario1_5.png)
 
-![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/6.png)
+![alt](images/scenario1_6.png)

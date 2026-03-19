@@ -15,4 +15,4 @@ Basic user comments to a post which he finds through current location.
 
 ## Diagram
 
-![Basic User Comment Via Current Location](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/sequence_diagrams/basicUser_comment.png)
+![Basic User Comment Via Current Location](images/basicUser_comment.png)
