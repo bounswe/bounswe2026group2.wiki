@@ -19,13 +19,6 @@
 ---
 
 ## 1. Agenda
--  Discuss development responsibilities and initial setup  
--  Discuss deployment, cloud, and external services  
--  Discuss testing strategy before development  
-
----
-
-## 1. Agenda
 - Discuss development responsibilities and initial setup  
 - Discuss deployment and cloud service options  
 - Discuss map API alternatives  
