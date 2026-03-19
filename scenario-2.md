@@ -44,6 +44,6 @@
 - 1.8.3 The users should be able to filter items by their related date. 
 
 ### Mock-up
-![](https://github.com/bounswe/bounswe2026group2/blob/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%202%3A%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-42-51.png)
-![](https://github.com/bounswe/bounswe2026group2/blob/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%202%3A%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-43-01.png)
-![](https://github.com/bounswe/bounswe2026group2/blob/59d0d244d55822e8a6ea5b567969f11e1af9e7e2/scenarios/scenario%202%3A%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-43-37.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%202%20-%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-42-51.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%202%20-%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-43-01.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%202%20-%20mobile%20user%20looking/Screenshot%20from%202026-02-19%2014-43-37.png)

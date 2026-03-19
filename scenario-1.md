@@ -90,14 +90,14 @@ Wants to talk about his university's past
 
 ## Mock-up
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/1.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/1.png)
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/2.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/2.png)
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/3.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/3.png)
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/4.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/4.png)
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/5.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/5.png)
 
-![alt](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%201%20-%20mobile%20user%20posting/6.png)
+![alt](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%201%20-%20mobile%20user%20posting/6.png)

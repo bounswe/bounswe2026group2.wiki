@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%203%20-%20web%20user%20posting/ucd3.drawio.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2026group2/main/scenarios/scenario%203%20-%20web%20user%20posting/ucd3.drawio.png)
