@@ -31,6 +31,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-3">Weekly Meeting 3 (28.02.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-4">Weekly Meeting 4 (07.03.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-5">Weekly Meeting 5 (14.03.2026)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-6">Weekly Meeting 6 (19.03.2026)</a></li>
 
 </ul>
 </div>
