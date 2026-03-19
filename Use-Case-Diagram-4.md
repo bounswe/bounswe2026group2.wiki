@@ -8,9 +8,9 @@
 - It is assumed that to preview a marker using hover, a PC must be used (deduced by the use of "cursor" in the scenario text).
 
 # Use Case Diagram:
-<img alt="scenario4" src="https://github.com/bounswe/bounswe2026group2/blob/main/use-case-diagrams/scenario4/guest.png" />
+<img alt="scenario4" src="images/ucd4_guest.png" />
 
-<img alt="scenario4" src="https://github.com/bounswe/bounswe2026group2/blob/main/use-case-diagrams/scenario4/basic.png" />
+<img alt="scenario4" src="images/ucd4_basic.png" />
 
-<img alt="scenario4" src="https://github.com/bounswe/bounswe2026group2/blob/main/use-case-diagrams/scenario4/poster.png" />
+<img alt="scenario4" src="images/ucd4_poster.png" />
 

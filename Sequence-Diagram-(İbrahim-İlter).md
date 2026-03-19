@@ -9,4 +9,4 @@ A sequence describing how a Guest User browses posts on the map, opens a post to
 - The Login screen receives a `redirect` parameter so the user returns to the same post after authenticating.
 
 ## Diagram
-<img src="https://github.com/bounswe/bounswe2026group2/blob/main/sequence_diagrams/guestUser_login.png" alt="Quest user login Sequence Diagram" width="800"/>
+<img src="images/guestUser_login.png" alt="Quest user login Sequence Diagram" width="800"/>

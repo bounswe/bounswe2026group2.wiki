@@ -61,14 +61,14 @@ She has a homework about their hometown and wants to learn about local histories
 
 ## Mock-up
 <div> 
-<img src="https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%203%20-%20web%20user%20posting/S4.1.png" alt="Meave Roberts" width="600px;"></th>
+<img src="images/S4.1.png" alt="Meave Roberts" width="600px;"></th>
 </div>
 <div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%203%20-%20web%20user%20posting/S4.2.png" alt="Meave Roberts" width="400px;"></th>
+<img src="images/S4.2.png" alt="Meave Roberts" width="400px;"></th>
 </div>
 <div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%203%20-%20web%20user%20posting/S4.3.png" alt="Meave Roberts" width="400px;"></th>
+<img src="images/S4.3.png" alt="Meave Roberts" width="400px;"></th>
 </div>
 <div>
-<img src="https://github.com/bounswe/bounswe2026group2/blob/a3942f685b2f9f3c52f30aac5418989a7c6309b5/scenarios/scenario%203%20-%20web%20user%20posting/S4.4.png" alt="Meave Roberts" width="400px;"></th>
+<img src="images/S4.4.png" alt="Meave Roberts" width="400px;"></th>
 </div>
