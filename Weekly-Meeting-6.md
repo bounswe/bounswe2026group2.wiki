@@ -5,13 +5,13 @@
 **Place:** Google Meet
 
 **Participants:**
-- [] Akif Emre Biçen
+- [ ] Akif Emre Biçen
 - [x] Furkan Kaan Biçer
 - [x] Beyza Nur Deniz
 - [x] İbrahim İlter
 - [x] Muhammed Efe Özavcı
 - [x] Muhammed Mustafa Öztürkmen
-- [] Enes Hamza Üstün
+- [ ] Enes Hamza Üstün
 - [x] Alper Vural
 
 **Note Taker:** Furkan Kaan Biçer
