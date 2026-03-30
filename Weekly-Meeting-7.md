@@ -34,6 +34,6 @@
 ## 4. Action Items
 | Task | Owner | Issue Link | Deadline
 |-----|------|------|------|
-| Backend Base Folder Structure Setup (FastAPI) | Muhammed Mustafa Öztürkmen | [#124](https://github.com/bounswe/bounswe2026group2/issues/124) | 30.03.2026 |
+| Configure Database and Media Storage | Muhammed Mustafa Öztürkmen | [#124](https://github.com/bounswe/bounswe2026group2/issues/124) | 30.03.2026 |
 
 ---
