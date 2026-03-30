@@ -1,6 +1,6 @@
 # Weekly Meeting Notes – Week 6
 
-**Date:** 14-03-2026
+**Date:** 19-03-2026
 
 **Place:** Google Meet
 
