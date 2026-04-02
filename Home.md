@@ -55,7 +55,8 @@ _Find links to all team member pages in the sidebar as well._
   - [Weekly Meeting 3 (28.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-3)
   - [Weekly Meeting 4 (07.03.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-4)
   - [Weekly Meeting 5 (14.03.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-5)
-
+  - [Weekly Meeting 6 (19.03.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-6)
+  - [Weekly Meeting 7 (28.03.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-7)
 
 - **Other Meetings**
   - [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231)
