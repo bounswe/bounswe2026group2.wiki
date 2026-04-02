@@ -100,6 +100,14 @@ _Find links to all team member pages in the sidebar as well._
 
 ---
 
+## 🛠️ Implementation
+
+- [Implementation Plan](https://github.com/bounswe/bounswe2026group2/wiki/Implementation-Plan)
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group2/wiki/Test-Plan-and-Coverage)
+- [MVP Demo Plan](https://github.com/bounswe/bounswe2026group2/wiki/MVP-Demo-Plan)
+
+---
+
 ## 🚀 How to Use This Wiki
 
 - Use the **sidebar** to quickly navigate all pages.  
