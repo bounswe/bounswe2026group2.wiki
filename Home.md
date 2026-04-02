@@ -45,6 +45,8 @@ _Find links to all team member pages in the sidebar as well._
   - [Lab 3 Report (26/02/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-3-Report-(26%E2%80%9002%E2%80%902026))
   - [Lab 4 Report (05/03/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-4-Report-(05%E2%80%9003%E2%80%902026))
   - [Lab 5 Report (12/03/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-5-Report-(12%E2%80%9003%E2%80%902026))
+  - [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-7-Report-(02%E2%80%9004%E2%80%902026))
+
 
 - **Weekly Meetings**
   - [Weekly Meeting 1 (14.02.2026)](wiki/Weekly-Meeting-1)  
