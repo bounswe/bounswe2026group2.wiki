@@ -5,7 +5,7 @@
 - **Timer:** İbrahim İlter
 # Use Case Scenarios
 ## 1- Web
-A user who navigates through stories in order to get information about cultural changes at Istanbul over the last fifty years.
+A user who navigates through stories in order to get information about cultural changes at Istanbul between 1950s to 1980s.
 ## User Profile
 
 <table role="table">
