@@ -5,8 +5,7 @@
 - **Timer:** İbrahim İlter
 # Use Case Scenarios
 ## 1- Web
-A user who navigates through stories in order to get information about cultural changes at Istanbul between 1950s to 1980s.
-## User Profile
+### User Profile
 
 <table role="table">
 <thead>
@@ -16,9 +15,22 @@ A user who navigates through stories in order to get information about cultural 
 </thead>
 </table>
 
+### Assumptions/Pre-conditions
+- Enes already has an account and is logged in.
+- There is already enough data for him to execute his examination.
+
+### Flow
+1. He opens the website via URL.
+2. He filters the dates between 1950s to 1980s
+3. He navigates to Çeliktepe on the map.
+4. He chooses a story and clicks on it.
+5. He sees a preview with a short paragraph and a photo but does not find it satisfying for his project.
+6. He proceeds to another story and clicks on that.
+7. He clicks the "Read Story" button.
+8. He scrolls through the story, reads it, and looks at the photos.
 
 ## 2- Mobile 
-A contributer who does not want their childhood memories to be erased due to urban transformation.
+### User Profile
 
 <table role="table">
 <thead>
@@ -28,5 +40,21 @@ A contributer who does not want their childhood memories to be erased due to urb
 </thead>
 </table>
 
+### Assumptions / Pre-conditions
+- Uncle Yaşar already has an account and is logged in.
+
+### Flow
+1. He opens the mobile app.
+2. He taps the "Share a Story" button at the bottom right corner.
+3. He enters a title and writes his story.
+4. He searches for Çeliktepe using the map’s search bar.
+5. He locates his old house on the map and taps it; a marker appears and the location field is auto-filled.
+6. Since the story lacks a specific date, he clicks "Specify a Date Range" and selects approximate start and end dates.
+7. He adds a photo by clicking "Choose From Files" under Add Media, selecting a picture with his friends from that time.
+8. He taps "Publish Story" and sees the notification "Successfully Published."
+9. He is redirected to the map page.
+10. He navigates to his old house and sees his story on the map.
+ 
 
 # Demo Structure
+
