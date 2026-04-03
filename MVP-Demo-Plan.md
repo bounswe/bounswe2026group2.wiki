@@ -56,5 +56,105 @@
 10. He navigates to his old house and sees his story on the map.
  
 
-# Demo Structure
+# Demo Structure & Script (8 Minutes)
+
+## Overview
+This demo presents two user scenarios:
+- **Web (Exploration):** Researching cultural transformation
+- **Mobile (Contribution):** Sharing personal memories
+
+---
+
+## Demo Timeline
+
+| Time        | Speaker(s)              | Section                  | Talking Points (What is explained)                                      | Actions (Alper - Application Controller) |
+|-------------|------------------------|--------------------------|-------------------------------------------------------------------------|------------------------------------------|
+| 0:00–0:40   | Furkan        | Introduction             | Introduce the platform, its purpose (cultural memory & migration), and briefly mention web and mobile flows. | Keep homepage/map open |
+| 0:40–1:00   | Mustafa         | Web – Setup              | Explain that the user is already logged in and will explore stories via the map interface. | Ensure web app is open and ready |
+| 1:00–1:30   | Mustafa                | Web – Filtering          | Explain filtering by decades (1950s–1980s) and its relevance to migration waves. | Apply date filter |
+| 1:30–2:00   | Furkan                 | Web – Navigation         | Explain navigating to Çeliktepe and its importance as a gecekondu area. | Zoom and move map to Çeliktepe |
+| 2:00–2:30   | Mustafa                | Web – First Story        | Explain preview functionality and limitations (short text + image).     | Click a story → show preview |
+| 2:30–3:00   | Furkan                 | Web – Second Story       | Explain accessing full story details and richer content.                | Open another story → click "Read Story" → scroll |
+| 3:00–3:30   | Mustafa & Furkan       | Web – Wrap-up            | Summarize benefits of web experience: exploration by time and location. | Keep story view visible |
+| 3:30–4:00   | Beyza                  | Mobile – Setup           | Introduce Uncle Yaşar and his motivation (urban transformation, memory sharing). | Switch to mobile app |
+| 4:00–4:30   | Beyza                  | Mobile – Start Story     | Explain starting the story creation process.                            | Tap "Share a Story" |
+| 4:30–5:00   | Beyza                  | Mobile – Writing         | Explain entering story content and personal narrative.                  | Type title and story |
+| 5:00–5:30   | Beyza                  | Mobile – Location        | Explain selecting a meaningful location on the map.                     | Search and place marker |
+| 5:30–6:00   | Beyza                  | Mobile – Date Range      | Explain using approximate dates when exact ones are unavailable.        | Select date range |
+| 6:00–6:30   | Beyza                  | Mobile – Media           | Explain adding photos to enrich storytelling.                           | Upload image |
+| 6:30–6:50   | Beyza                  | Mobile – Publish         | Explain publishing the story and system feedback.                       | Tap publish → show success |
+| 6:50–7:10   | Beyza                  | Mobile – Result          | Explain how the story appears on the map after publishing.              | Show new story on map |
+| 7:10–7:40   |   Furkan       | Validation               | Explain cross-platform consistency (mobile input → web visibility).     | Switch to web → show story |
+| 7:40–8:00   | Mustafa         | Closing                  | Summarize system value: exploration + contribution + cultural preservation. | Keep final map view |
+
+---
+
+## Notes
+- **Application Controller (Alper Vural):**
+  - Synchronizes all UI actions with presenters’ explanations
+  - For Uncle Yaşar's story section a pre-text should be prepared in order it to be copied quickly.
+- **Timer (İbrahim İlter):**
+  - Keeps each section within time
+- Prepare backup screens for smooth transitions
+
+# Demo Data Strategy
+
+## User Roles
+- **Explorer User (Web):** Enes (pre-existing account)
+  - Used to demonstrate browsing, filtering, and reading stories.
+- **Contributor User (Mobile):** Uncle Yaşar (pre-existing account)
+  - Used to demonstrate story creation and publishing.
+
+---
+
+## Pre-populated Data
+- The system contains multiple **historical stories** located in Istanbul.
+- Stories are distributed across **different decades (1950s–1980s)** to support filtering.
+- Several stories are already pinned in **Çeliktepe**, representing gecekondu culture and migration narratives.
+- Each story includes:
+  - Title
+  - Short preview text
+  - Full story content
+  - At least one image
+
+This allows immediate demonstration of:
+- Map-based exploration
+- Story preview vs full content
+- Chronological filtering
+
+---
+
+## Scenario-Specific Data
+- At least **two stories in Çeliktepe**:
+  - One with limited preview content (to show insufficiency)
+  - One with rich content (to demonstrate full reading experience)
+- These are used in the web flow to compare preview vs detailed story.
+
+---
+
+## Demo-Created Data
+- During the mobile demo:
+  - A **new story is created by Uncle Yaşar**
+  - Includes:
+    - Title and narrative about childhood memories
+    - Location pinned in Çeliktepe
+    - Approximate date range (e.g., 1960s–1970s)
+    - One uploaded image
+- This story is immediately visible on the map after publishing.
+
+---
+
+## Cross-Platform Consistency
+- The newly created story (mobile) is also visible in the **web interface**.
+- This demonstrates:
+  - Real-time or near real-time data synchronization
+  - Shared backend between platforms
+
+---
+
+## Edge Case Data
+- Stories with **approximate date ranges** instead of exact dates
+  - Used to demonstrate flexible filtering
+- Stories with **minimal preview content**
+  - Used to justify clicking into full story view
 
