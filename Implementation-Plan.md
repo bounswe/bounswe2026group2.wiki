@@ -1,10 +1,17 @@
 # Implementation Plan & Milestones
 
-This implementation plan divides development into 3 milestones:
+This implementation plan divides development into 4 milestones:
 
-1. **MVP (Minimum Viable Product)** – Core posting and map exploration  
-2. **Intermediate Milestone** – Interaction, recording, and mobile support  
-3. **Final Milestone** – Transcription, discovery improvements, and authentication enhancements  
+1. **MVP - Demo Review** – Pre-MVP time slot reserved for testing and bug fixing
+2. **MVP (Minimum Viable Product)** – Core posting and map exploration  
+3. **Intermediate Milestone** – Interaction, recording, and discovery features  
+4. **Final Milestone** – Transcription, discovery improvements, and authentication enhancements  
+
+# Milestone — MVP Demo Review
+
+A short milestone reserved for reviewing the testing status before MVP — used to find and fix bugs so the MVP demo is stable.
+
+---
 
 # Milestone 1 — MVP
 
@@ -125,7 +132,7 @@ Map features include:
 
 ## Objective
 
-Improve the platform with **interaction features, location-based discovery, and mobile usage**.
+Improve the platform with **interaction features and location-based discovery**.
 
 ---
 
@@ -168,15 +175,6 @@ Admins can:
 
 ---
 
-### Mobile Support
-
-The platform will support:
-
-- responsive web usage
-- Android compatibility
-
----
-
 # Tasks by Area
 
 ## Backend
@@ -198,7 +196,6 @@ The platform will support:
 - Implement recording interface
 - Implement "stories near me" map interaction
 - Implement reporting interface
-- Improve mobile UI responsiveness
 - Implement moderation interface for admins
 
 ---
@@ -209,7 +206,6 @@ The platform will support:
 - Configure media storage for recorded content
 - Improve deployment pipeline
 - Monitor server performance
-- Configure staging environment for mobile testing
 
 ---
 
@@ -219,7 +215,6 @@ The platform will support:
 - In-app media recording
 - Stories near me functionality
 - Reporting and moderation system
-- Mobile-compatible UI
 - Improved backend APIs
 - Updated documentation
 
