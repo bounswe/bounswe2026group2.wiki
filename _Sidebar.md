@@ -15,6 +15,12 @@
 </ul>
 </details>
 <hr>
+<div class="markdown-heading"><h3 class="heading-element">Milestones</h3><a id="user-content-milestones" class="anchor" aria-label="Permalink: Milestones" href="#milestones"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
+<ul>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/MVP-Report">MVP Report</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/MVP-Demo-Plan">MVP Demo Plan</a></li>
+</ul>
+<hr>
 <div class="markdown-heading"><h3 class="heading-element">Lab Reports</h3><a id="user-content-lab-reports" class="anchor" aria-label="Permalink: Lab Reports" href="#lab-reports"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Lab-1-Report-(12%E2%80%9002%E2%80%902026)">Lab 1 Report (12/02/2026)</a></li>
@@ -100,6 +106,7 @@
 <div class="markdown-heading"><h3 class="heading-element">Requirements</h3><a id="templates" class="anchor" aria-label="Permalink: Requirements" href="#requirements"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Requirements">Requirements</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Elicitation-Questions-Local-History-Story-Map">Elicitation Questions</a></li>
 </ul>
 
 
@@ -109,6 +116,6 @@
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Implementation-Plan">Implementation Plan</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
-<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/MVP-Demo-Plan">MVP Demo Plan</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Communication-Plan">Communication Plan</a></li>
 </ul>
 

@@ -1,6 +1,6 @@
-# Customer Milestone Deliverables
+# MVP Report
 
-This page gathers all the artifacts required for the Customer Milestone of the **Local History Story Map** project.
+This page gathers all the artifacts delivered for the MVP milestone of the **Local History Story Map** project.
 
 ---
 
@@ -53,6 +53,7 @@ This page gathers all the artifacts required for the Customer Milestone of the *
 
 - [Implementation Plan & Milestones](https://github.com/bounswe/bounswe2026group2/wiki/Implementation-Plan)
 - [Test Plan and Coverage](https://github.com/bounswe/bounswe2026group2/wiki/Test-Plan-and-Coverage)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group2/wiki/Communication-Plan)
 
 ### Responsibility Assignment Matrix
 
@@ -71,4 +72,4 @@ This page gathers all the artifacts required for the Customer Milestone of the *
 
 ## Pre-release Version of Software
 
-- [Local History Story Map — Customer Milestone Release](https://github.com/bounswe/bounswe2026group2/releases)
+- [Local History Story Map — MVP Release](https://github.com/bounswe/bounswe2026group2/releases)
