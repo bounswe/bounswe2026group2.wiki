@@ -49,7 +49,7 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231">Customer Meeting 1 (18.02.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Stakeholder-Meeting-Notes-%231">Stakeholder Meeting 1 (09.03.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Milestone-Review-Meeting-(05%E2%80%9004%E2%80%902026)">Milestone Review Meeting (05.04.2026)</a></li>
-<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/MVP-Test-Meeting-Report">MVP Test Meeting (09.04.2026)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/MVP-Test-Meeting-Report">MVP Test Meeting (08.04.2026)</a></li>
 
 </ul>
 <hr>
