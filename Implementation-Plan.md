@@ -27,16 +27,18 @@ This milestone validates the basic idea of the platform.
 
 # Implemented Requirements
 
-### 1.1.1 — User Registration
+### 1.1.4 — Authentication & Authorization
 Users can create accounts using:
 
 - username  
 - email  
 - password  
 
+Users can log in with their registered email and password.
+
 ---
 
-### 1.1.2 — Upload Existing Media
+### 1.1.1 — Media Recording & Ingestion
 Users can upload media from their device gallery:
 
 - photos
@@ -45,7 +47,7 @@ Users can upload media from their device gallery:
 
 ---
 
-### 1.1.3 — Share Media as a Story
+### 1.1.3 — Workflow & Moderation
 Users can create story posts that include:
 
 - uploaded media
@@ -53,9 +55,11 @@ Users can create story posts that include:
 - location metadata
 - historical date
 
+Users can submit the post after completing necessary fields and see a success confirmation.
+
 ---
 
-### 1.1.4 — Posts Displayed on Map
+### 1.1.2 — Geospatial-Temporal Mapping
 Stories appear on an interactive map using their coordinates.
 
 Map features include:
@@ -63,6 +67,7 @@ Map features include:
 - map navigation
 - markers for stories
 - viewing story details
+- zoom in/out controls
 
 ---
 
@@ -230,12 +235,12 @@ Deliver a **complete and production-ready platform** with advanced discovery and
 
 # Implemented Requirements
 
-### 1.1.6 — Transcription
+### 1.2.1.1.1 — Transcription
 Audio recordings are automatically transcribed.
 
 ---
 
-### 1.1.7 — Filters
+### 1.1.6 — Filtering Results (Search & Filter)
 Users can filter stories using:
 
 - location
@@ -245,7 +250,7 @@ Users can filter stories using:
 
 ---
 
-### 1.2.2.3 — Dashboard
+### 1.1.7 — Post Data Persistence & Storage (Dashboard)
 Users have dashboards showing:
 
 - their stories
