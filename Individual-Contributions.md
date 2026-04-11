@@ -43,12 +43,15 @@ Non-Code-Related:
 
 **Significant Issues (Top 3 per category):**
 
-Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+### Code-Related
+- [#176](https://github.com/bounswe/bounswe2026group2/issues/176): Implemented viewport-based story filtering.
+- [#177](https://github.com/bounswe/bounswe2026group2/issues/177): Added flexible date overlap filtering.
+- [#97](https://github.com/bounswe/bounswe2026group2/issues/97): Integrated cloud media upload system.
 
-Non-Code-Related:
-- [Issue #]: 
+### Non-Code-Related
+- [#81](https://github.com/bounswe/bounswe2026group2/issues/81): Researched deployment and cloud stack.
+- [#47](https://github.com/bounswe/bounswe2026group2/issues/47): Created sequence diagram for posts.
+- [#35](https://github.com/bounswe/bounswe2026group2/issues/35): Designed use case diagrams.
 
 **Pull Requests:**
 - [PR #]: 
