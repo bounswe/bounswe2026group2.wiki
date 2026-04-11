@@ -35,11 +35,12 @@ Non-Code-Related:
 
 
 **Main Contributions:**
-- Implemented story upload pipeline [#168](https://github.com/bounswe/bounswe2026group2/pull/168), [#165](https://github.com/bounswe/bounswe2026group2/pull/165)  
-- Built story retrieval endpoints [#162](https://github.com/bounswe/bounswe2026group2/pull/162), [#166](https://github.com/bounswe/bounswe2026group2/pull/166)  
-- Added filtering and date handling [#182](https://github.com/bounswe/bounswe2026group2/pull/182), [#186](https://github.com/bounswe/bounswe2026group2/pull/186), [#170](https://github.com/bounswe/bounswe2026group2/pull/170)  
-- Integrated media upload system [#165](https://github.com/bounswe/bounswe2026group2/pull/165)  
-- Implemented place search endpoint [#164](https://github.com/bounswe/bounswe2026group2/pull/164)  
+- Implemented story upload pipeline.
+- Built story retrieval endpoints.
+- Added filtering and date handling.
+- Integrated media upload system
+- Implemented place search endpoint.
+
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
