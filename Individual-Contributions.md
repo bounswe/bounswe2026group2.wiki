@@ -159,22 +159,36 @@ Non-Code-Related:
 ## Enes Hamza Üstün (Frontend)
 
 **Responsibilities:**
+- Frontend Developer focusing on core UI architecture, profile, and map pages.
+- Systems Design (UML diagrams and system modeling).
+- Project Management and MVP Demo Preparation.
 
 **Main Contributions:**
+1. **Frontend UI & API Integration**: Designed and implemented the "Profile" and "Edit Profile" pages, replacing mock systems with live backend data and adding unit tests. Fixed UI overlaps on the map view and added mobile Android UI support.
+2. **Core Architecture & Containerization**: Built the base layout theme and containerized the frontend by adding the Dockerfile. Fixed the `docker-compose.yml` to successfully initialize the MinIO server for media file uploading.
+3. **Diagrams & Documentation**: Created and rigorously updated system design documents including fundamental class relations, sequence diagrams for post-creation, and contributor use-case diagrams.
+4. **Testing & QA**: Structured the scenarios and scripts for the team's MVP demo and created dedicated wiki pages and meeting coordination resources. Revised the repository's issue templates for better clarity.
 
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+- [Issue #174](https://github.com/bounswe/bounswe2026group2/issues/174): Implement Profile Page - *Developed the frontend interface for viewing and editing user profiles, successfully binding the views to the live data retrieved from our API.*
+- [Issue #102](https://github.com/bounswe/bounswe2026group2/issues/102): Implement media upload interface - *Configured the underlying MinIO connection in Docker and the respective layout pieces to handle audio and image uploads for stories.*
+- [Issue #91](https://github.com/bounswe/bounswe2026group2/issues/91): Design and Implement the Login Page - *Engineered the initial authentication entry point with form validation and dynamic layout scaling to verify user access.*
 
 Non-Code-Related:
-- [Issue #]: 
+- [Issue #149](https://github.com/bounswe/bounswe2026group2/issues/149): Define Demo Structure, User Scenarios and Write a Script - *Outlined the flow, step-by-step scripts, and test scenarios required to seamlessly showcase our application during the MVP presentation.*
+- [Issue #194](https://github.com/bounswe/bounswe2026group2/issues/194): Create a page for MVP demo test meeting - *Coordinated our team's testing procedures by establishing a clear environment and schedule for our pre-demo rehearsal.*
+- [Issue #48](https://github.com/bounswe/bounswe2026group2/issues/48): Create sequence diagram for the assigned usecase, Refine the class diagram - *Produced comprehensive UML diagrams translating our requirements into structured backend relationships and audio transcription sequences.*
 
 **Pull Requests:**
-- [PR #]: 
+- [PR #193](https://github.com/bounswe/bounswe2026group2/pull/193): feat: Mobile Android support & Map/Story UI fixes - *Resolved interface layout bugs allowing story components to render correctly on mobile Android devices and fixed overlapping interactive map controls.*
+- [PR #175](https://github.com/bounswe/bounswe2026group2/pull/175): feat: I created profile page and edit profile page - *Delivered the fully functional profile interfaces, complete with end-to-end data fetching and thorough unit tests.*
+- [PR #147](https://github.com/bounswe/bounswe2026group2/pull/147): feat: I created base theme and core layout for frontend. Also added a docker file for dependencies - *Established the frontend's foundational UI designs while providing the initial Docker setup to streamline local team dependency management.*
 
 **Additional Information:**
+Played a critical role in stabilizing the repository prior to the MVP by resolving merge conflicts, testing the end-to-end integration of media services, and refining the issue templates to improve team tracking. 
+
 
 ---
 
