@@ -6,22 +6,41 @@
 
 **Responsibilities:**
 
+* Implementing core frontend pages including the login page, registration page, and interactive map view
+* Integrating Leaflet + OpenStreetMap for map functionality with story markers, popups, geolocation, and geocoding
+* Setting up the frontend unit test infrastructure (Jest, jsdom)
+* Creating and managing project issues, documentation tasks, and scenario wiki pages
+
 **Main Contributions:**
+
+* Implemented the login page as the application entry point with mock sign-in flow and redirect to map view.
+* Built the interactive map view with Leaflet + OpenStreetMap, including story markers with popup preview cards, search, zoom, layer toggle, geolocation, and a sidebar listing recent stories.
+* Added registration page consistent with the existing design system and wired it into the login flow.
+* Enhanced story creation and detail pages with real map components for location pinning and display.
 
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+
+* [Issue #93](https://github.com/bounswe/bounswe2026group2/issues/93): Implement interactive map view — created the issue for integrating the interactive Leaflet map component with zoom, pan, and responsive layout.
+* [Issue #91](https://github.com/bounswe/bounswe2026group2/issues/91): Design and Implement the Login Page — implemented the login page UI, mock sign-in behavior, and Jest unit tests (closed by PR #154).
 
 Non-Code-Related:
-- [Issue #]: 
+
+* [Issue #150](https://github.com/bounswe/bounswe2026group2/issues/150): Create Demo Data for Customer Milestone 1 Presentation — prepared seed users and stories for the MVP demo.
+* [Issue #26](https://github.com/bounswe/bounswe2026group2/issues/26): Creating and implementing wiki pages for Scenario 3 (Web app - posting user).
+* [Issue #51](https://github.com/bounswe/bounswe2026group2/issues/51): Sequence diagram for contributor login and seeing stats of a post.
+* [Issue #89](https://github.com/bounswe/bounswe2026group2/issues/89): Create Test Plan and Coverage — created the issue for establishing the project test plan.
 
 **Pull Requests:**
-- [PR #]: 
+
+* [PR #154](https://github.com/bounswe/bounswe2026group2/pull/154): Feat frontend loginpage — implemented the login page as the main entry page with mock sign-in, redirect to map.html, Jest unit test setup, and Dockerfile updates.
+* [PR #156](https://github.com/bounswe/bounswe2026group2/pull/156): Feat/frontend mapview — replaced static map mockup with interactive Leaflet + OpenStreetMap map view, added story markers with popup cards, search, geolocation, layer toggle, discovery sidebar, registration page, and enhanced story creation/detail pages with real maps.
 
 **Additional Information:**
 
+* Set up the frontend testing infrastructure with Jest and jsdom-based unit tests.
+* Served as a reviewer for frontend pull requests.
 ---
 
 ## Furkan Kaan Biçer (Backend, DevOps)
