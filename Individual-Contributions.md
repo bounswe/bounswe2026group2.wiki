@@ -93,23 +93,29 @@ Non-Code-Related:
 ## İbrahim İlter (Frontend)
 
 **Responsibilities:**
+- Static HTML/CSS/JS development and responsive UI implementation.
+- Designing the navigation and global theme/accessibility foundation.
 
 **Main Contributions:**
+- Foundation: Set up the project’s routing, base layout, and responsive breakpoints (#101).
+- Search & Review: Implemented and reviewed the Search module (#190), including client-side caching and API integration.
 
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+- [Issue #190](https://github.com/bounswe/bounswe2026group2/pull/190): Add search page with backend API integration
+- [Issue #114](https://github.com/bounswe/bounswe2026group2/issues/114): Implement Story Detail Page & API Integration
+- [Issue #105](https://github.com/bounswe/bounswe2026group2/issues/105): Implement Story Creation UI & API Integration
 
 Non-Code-Related:
-- [Issue #]: 
+- [Issue #101](https://github.com/bounswe/bounswe2026group2/issues/105): Initialize Project Routing, Base Theme, and Core Layou
 
 **Pull Requests:**
-- [PR #]: 
+- [PR #190](https://github.com/bounswe/bounswe2026group2/pull/190): Add search page with backend API integration
 
 **Additional Information:**
-
+- Throughout the development cycle, I served as a reviewer for the frontend codebase.
+- I took on the role of Timer.
 ---
 
 ## Muhammed Efe Özavcı (Backend)
