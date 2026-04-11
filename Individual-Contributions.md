@@ -180,20 +180,42 @@ Non-Code-Related:
 
 ## Alper Vural (Frontend)
 
-**Responsibilities:**
+  **Responsibilities:**
+  - Frontend development — static HTML/CSS/JS pages
+  - Backend API integration across the app (auth, map, story create/detail, search)
+  - Mobile (Capacitor/Android) packaging
 
-**Main Contributions:**
+  **Main Contributions:**
+  - Wired the frontend auth flow (login/register/forgot-password) to the backend API with client-side password strength
+  validation
+  - Integrated the story API into the existing map page so stories render as markers, with bounded fetching on map
+  pan/zoom and a popup cover image fix
+  - Implemented the story creation page end-to-end (form, map picker, ISO-date submission) against the backend API
+  - Built the story detail page and cleaned up placeholder buttons/mock comments
+  - Added a search page with backend API integration and media fetching
+  - Set up Capacitor Android so the web frontend can be packaged as an APK
+  - Pointed the frontend to the deployed backend and fixed the Dockerfile to include `search.html`
 
-**Significant Issues (Top 3 per category):**
+  **Significant Issues (Top 3 per category):**
 
-Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+  Code-Related:
+  - [Issue #114]: Implement Story Detail Page & API Integration
+  - [Issue #189]: Integrate search API to map.html
+  - [Issue #105]: Implement Story Creation UI & API Integration
 
-Non-Code-Related:
-- [Issue #]: 
+  Non-Code-Related:
+  - [Issue #45]: Sequence Diagram for Basic User liking a post
+  - [Issue #101]: Initialize Project Routing, Base Theme, and Core Layout
+  - [Issue #30]: Re-structuring the Requirements wiki page
 
-**Pull Requests:**
-- [PR #]: 
+  **Pull Requests:**
+  - [PR #171]: Frontend auth (login/register integration + password strength)
+  - [PR #172]: Remove page mocks, add forgot-password page, clean up account menu
+  - [PR #180]: Wire story creation page to backend API
+  - [PR #181]: Story map API integration (bounded fetch, live data, popup image fix)
+  - [PR #191]: Capacitor Android setup for mobile APK builds
+  - [PR #192]: Search page with API integration and media fetching
+  - [PR #64]: Stub-app button (Lab 2 — Ankara weather fetch)
 
-**Additional Information:**
+  **Additional Information:** The interactive map itself (#93) was implemented by a teammate; contributions on that
+  surface were limited to wiring live story data into it and making it mobile-friendly.
