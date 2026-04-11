@@ -35,7 +35,12 @@ Non-Code-Related:
 
 
 **Main Contributions:**
-
+- Implemented the story upload feature end-to-end, including API endpoint, service layer, and media integration (PR #168, PR #165)
+- Developed core story retrieval functionalities, including story listing and fetching by story ID (PR #162, PR #166)
+- Integrated advanced filtering capabilities such as bound-based filtering and flexible date handling into the get stories endpoint (PR #182, PR #186, PR #170)
+- Built media upload infrastructure and connected it with backend services for handling image/audio/video data (PR #165)
+- Designed and implemented search functionality for location-based queries (PR #164)
+- Improved backend reliability by adding comprehensive unit and API tests, including deterministic user factory and test schema updates (PR #167 and related test commits)
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
