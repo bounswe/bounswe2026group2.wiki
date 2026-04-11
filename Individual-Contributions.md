@@ -131,21 +131,37 @@ Non-Code-Related:
 
 ## Muhammed Efe Özavcı (Backend)
 
+
 **Responsibilities:**
+- Extending the Story database model with location and historical date-range fields required for map functionality.
+- Defining the Pydantic v2 request/response schemas (the API contract) for the user authentication and story flows.
+- Building the reusable test factory modules for stories and media files.
+- Keeping test factories compatible with DB schema migrations made by teammates.
 
 **Main Contributions:**
+- Added place_name, latitude, longitude, date_start, date_end, and date_precision fields to the Story ORM model and Alembic migration, enabling all map-based story functionality ([PR #157](https://github.com/bounswe/bounswe2026group2/pull/157)).
+- Designed and implemented Pydantic v2 schemas for user registration/login and story create/update/response flows, including flexible date input validation that normalizes integer years into full DATE objects ([PR #158](https://github.com/bounswe/bounswe2026group2/pull/158)).
+- Created story_factory.py and media_file_factory.py under tests/factories/, along with comprehensive unit tests, unblocking the full integration and API test suite ([PR #173](https://github.com/bounswe/bounswe2026group2/pull/173)).
+- Fixed story factory date types after a teammate's migration changed the DB columns from INTEGER to DATE, preventing future integration tests from failing at commit time ([PR #187](https://github.com/bounswe/bounswe2026group2/pull/187)).
 
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+- [Issue #120](https://github.com/bounswe/bounswe2026group2/issues/120): Implement Location and Coordinate Binding on Story Creation — implemented the DB model extension adding geographic fields and date range columns to the stories table with a check constraint.
+- [Issue #106](https://github.com/bounswe/bounswe2026group2/issues/106): Create Mock Story Factory with Fixed Coordinates for Backend Tests — built the make_story_payload, make_story_update_payload, and make_story_entity factory functions with deterministic Istanbul coordinates and full unit test coverage.
+- [Issue #107](https://github.com/bounswe/bounswe2026group2/issues/107): Create Mock Media File Factory for In-Memory Backend Tests — built the make_upload_file and make_media_file_entity factory functions using an in-memory minimal PNG, requiring no real filesystem or cloud storage.
+
 
 Non-Code-Related:
-- [Issue #]: 
+- [Issue #150](https://github.com/bounswe/bounswe2026group2/issues/150): Create Demo Data for Customer Milestone 1 Presentation — prepared the complete set of seed stories and user accounts for the MVP demo, aligned with the Demo Data Strategy defined in the wiki.
+- [Issue #46](https://github.com/bounswe/bounswe2026group2/issues/46): Creating Sequence Diagram for Basic User Commenting — contributed to the early design and documentation phase of the project.
+- [Issue #43](https://github.com/bounswe/bounswe2026group2/issues/43): Finalize the Class Diagram and Sequential Diagram — helped finalize the core UML artifacts used to guide implementation.
 
 **Pull Requests:**
-- [PR #]: 
+- [PR #157](https://github.com/bounswe/bounswe2026group2/issues/157): Added location and date range fields to the Story DB model and Alembic migration
+- [PR #158](https://github.com/bounswe/bounswe2026group2/issues/158): Added Pydantic v2 request/response schemas for users and stories
+- [PR #173](https://github.com/bounswe/bounswe2026group2/issues/173): Added story and media file test factories with unit tests
+- [PR #187](https://github.com/bounswe/bounswe2026group2/issues/187): Fixed story factory to match the DATE column type introduced by migration 0003
 
 **Additional Information:**
 
