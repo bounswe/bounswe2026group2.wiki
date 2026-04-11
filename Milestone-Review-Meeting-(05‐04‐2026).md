@@ -28,7 +28,7 @@
 
 ## 2. Key Points Discussed
 - **Overall outcome:** Neither the backend nor the frontend fully met the milestone plan — both sides still have missing pieces. The general shape of the application was obtained, but remaining functionality and frontend-to-backend wiring are still pending.
-- **What went well — Communication:** The team stayed in sync throughout the milestone thanks to day-to-day updates on WhatsApp and the weekly meeting; everyone knew who was working on what and what was blocked.
+- **Communication gaps:** The team had communication issues during the milestone — updates and blockers were not always shared promptly. Members sometimes waited instead of raising issues immediately, which caused delays in coordination. Updates and issues should be shared on time without waiting for the weekly meeting.
 - **What went well — Documentation of changes:** Whenever a team member made a change on the codebase, they shared what they did in the group, which kept the rest of the team informed and made handoffs easier.
 - **Why requirements were not fully met:** The milestone overlapped with the midterm exam period, which significantly reduced the time most members could spend on the project, affecting both the backend and the frontend.
 - **Individual explanations:** Every team member shared the situation that prevented them from finishing their assigned work during this milestone. The common thread was heavy exam load during the milestone window.
