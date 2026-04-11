@@ -54,7 +54,18 @@ Non-Code-Related:
 - [#35](https://github.com/bounswe/bounswe2026group2/issues/35): Designed use case diagrams.
 
 **Pull Requests:**
-- [PR #]: 
+
+- [#186](https://github.com/bounswe/bounswe2026group2/pull/186): Flexible date overlap filtering  
+- [#182](https://github.com/bounswe/bounswe2026group2/pull/182): Story bounds filtering  
+- [#170](https://github.com/bounswe/bounswe2026group2/pull/170): Historical date integration  
+- [#168](https://github.com/bounswe/bounswe2026group2/pull/168): Story upload endpoint  
+- [#167](https://github.com/bounswe/bounswe2026group2/pull/167): Test improvements  
+- [#166](https://github.com/bounswe/bounswe2026group2/pull/166): Get story by ID endpoint  
+- [#165](https://github.com/bounswe/bounswe2026group2/pull/165): Media upload integration  
+- [#164](https://github.com/bounswe/bounswe2026group2/pull/164): Place search endpoint  
+- [#162](https://github.com/bounswe/bounswe2026group2/pull/162): Get stories endpoint  
+- [#86](https://github.com/bounswe/bounswe2026group2/pull/86): Backend initialization  
+- [#60](https://github.com/bounswe/bounswe2026group2/pull/60): Stub application setup  
 
 **Additional Information:**
 
