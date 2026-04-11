@@ -35,12 +35,11 @@ Non-Code-Related:
 
 
 **Main Contributions:**
-- Implemented the story upload feature end-to-end, including API endpoint, service layer, and media integration (PR #168(https://github.com/bounswe/bounswe2026group2/pull/168), PR #165 (https://github.com/bounswe/bounswe2026group2/pull/165))
-- Developed core story retrieval functionalities, including story listing and fetching by story ID (PR #162, PR #166)
-- Integrated advanced filtering capabilities such as bound-based filtering and flexible date handling into the get stories endpoint (PR #182, PR #186, PR #170)
-- Built media upload infrastructure and connected it with backend services for handling image/audio/video data (PR #165)
-- Designed and implemented search functionality for location-based queries (PR #164)
-- Improved backend reliability by adding comprehensive unit and API tests, including deterministic user factory and test schema updates (PR #167 and related test commits)
+- Implemented story upload pipeline [#168](https://github.com/bounswe/bounswe2026group2/pull/168), [#165](https://github.com/bounswe/bounswe2026group2/pull/165)  
+- Built story retrieval endpoints [#162](https://github.com/bounswe/bounswe2026group2/pull/162), [#166](https://github.com/bounswe/bounswe2026group2/pull/166)  
+- Added filtering and date handling [#182](https://github.com/bounswe/bounswe2026group2/pull/182), [#186](https://github.com/bounswe/bounswe2026group2/pull/186), [#170](https://github.com/bounswe/bounswe2026group2/pull/170)  
+- Integrated media upload system [#165](https://github.com/bounswe/bounswe2026group2/pull/165)  
+- Implemented place search endpoint [#164](https://github.com/bounswe/bounswe2026group2/pull/164)  
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
