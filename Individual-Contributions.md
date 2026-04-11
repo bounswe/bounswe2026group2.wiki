@@ -137,22 +137,46 @@ Non-Code-Related:
 ## Muhammed Mustafa Öztürkmen (Backend, DevOps)
 
 **Responsibilities:**
+- Setting up and maintaining the backend infrastructure (FastAPI, PostgreSQL, Alembic, MinIO)
+- Implementing the authentication system (registration, login, JWT)
+- Configuring CI/CD pipelines (GitHub Actions) and deployment (Render)
+- Writing backend unit, integration, and API tests
 
 **Main Contributions:**
+- Initialized the FastAPI backend project structure ([PR #86](https://github.com/bounswe/bounswe2026group2/pull/86))
+- Set up PostgreSQL database environment with SQLAlchemy async engine, Alembic migrations, and pydantic-settings config ([PR #139](https://github.com/bounswe/bounswe2026group2/pull/139))
+- Integrated S3-compatible cloud media storage using MinIO locally and Supabase in production ([PR #143](https://github.com/bounswe/bounswe2026group2/pull/143))
+- Implemented user registration endpoint with password strength validation, email/username uniqueness checks, and bcrypt hashing ([PR #159](https://github.com/bounswe/bounswe2026group2/pull/159))
+- Implemented JWT-based login, token verification middleware, and `GET /auth/me` protected route ([PR #160](https://github.com/bounswe/bounswe2026group2/pull/160))
+- Built the complete backend test suite covering unit, integration, and API layers and wired real pytest steps into CI ([PR #161](https://github.com/bounswe/bounswe2026group2/pull/161))
+- Created CI/CD pipeline with `ci.yml` and `deploy.yml` GitHub Actions workflows ([PR #138](https://github.com/bounswe/bounswe2026group2/pull/138))
 
 **Significant Issues (Top 3 per category):**
 
 Code-Related:
-- [Issue #]: 
-- [Issue #]: 
+- [#122](https://github.com/bounswe/bounswe2026group2/issues/122): Set up the PostgreSQL database environment — SQLAlchemy async engine, Alembic, session management, and Docker Compose integration.
+- [#118](https://github.com/bounswe/bounswe2026group2/issues/118): Configured the CI pipeline (GitHub Actions) with health check, unit, integration, and API test jobs running sequentially.
+- [#124](https://github.com/bounswe/bounswe2026group2/issues/124): Configured cloud media storage for image, video, and audio uploads using MinIO locally and Supabase Storage in production.
 
 Non-Code-Related:
-- [Issue #]: 
+- [#89](https://github.com/bounswe/bounswe2026group2/issues/89): Created the Test Plan and Coverage wiki page.
+- [#197](https://github.com/bounswe/bounswe2026group2/issues/TODO): Created the MVP milestone report (D6) covering project status, deliverables, requirements, testing, and team process.
+- [#85](https://github.com/bounswe/bounswe2026group2/issues/85): Created the pull request template for the repository.
 
 **Pull Requests:**
-- [PR #]: 
+- [PR #86](https://github.com/bounswe/bounswe2026group2/pull/86): Initialized FastAPI backend folder structure
+- [PR #139](https://github.com/bounswe/bounswe2026group2/pull/139): Set up PostgreSQL database environment (SQLAlchemy, Alembic, docker-compose)
+- [PR #141](https://github.com/bounswe/bounswe2026group2/pull/141): Added `/health` endpoint with DB and storage connectivity checks
+- [PR #143](https://github.com/bounswe/bounswe2026group2/pull/143): Added S3-compatible media storage (MinIO / Supabase)
+- [PR #138](https://github.com/bounswe/bounswe2026group2/pull/138): Created CI/CD pipeline (`ci.yml`, `deploy.yml`)
+- [PR #153](https://github.com/bounswe/bounswe2026group2/pull/153): Added deployment log fetching from Render to GitHub Actions
+- [PR #159](https://github.com/bounswe/bounswe2026group2/pull/159): Implemented user registration endpoint with password validation and bcrypt hashing
+- [PR #160](https://github.com/bounswe/bounswe2026group2/pull/160): Implemented JWT login, token verification, and `GET /auth/me` protected route
+- [PR #161](https://github.com/bounswe/bounswe2026group2/pull/161): Built full backend test suite (unit, integration, API) and wired real tests into CI
 
 **Additional Information:**
+- Also took notes in the milestone review meeting ([Milestone Review Meeting 05-04-2026](https://github.com/bounswe/bounswe2026group2/wiki/Milestone-Review-Meeting-(05%E2%80%9004%E2%80%902026))) and produced the MVP Demo Review report.
+- Contributed to early project documentation including requirements, use case diagrams, and scenario wiki pages.
 
 ---
 
