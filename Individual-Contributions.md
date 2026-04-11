@@ -27,8 +27,8 @@ Non-Code-Related:
 ## Furkan Kaan Biçer (Backend, DevOps)
 
 **Responsibilities:**
-- Designing and implementing backend services using FastAPI, including story management, media upload, and search functionalities
-- Developing and maintaining database models, schemas, and migrations, ensuring consistency across services
+- Designing and implementing backend services using FastAPI, including `story management`, `media `upload`, and `search functionalities`
+- Developing and maintaining `database models`, `schemas`, and `migrations`, ensuring consistency across services
 - Integrating filtering, validation, and query mechanisms (e.g., story bounds, flexible date handling) into APIs
 - Writing and maintaining unit and API tests, and integrating them into CI workflows for automated validation
 - Supporting DevOps processes by contributing to CI/CD integration, test pipelines, and Docker-based development setup
@@ -68,7 +68,8 @@ Non-Code-Related:
 - [#60](https://github.com/bounswe/bounswe2026group2/pull/60): Stub application setup  
 
 **Additional Information:**
-
+- Played a role in shaping the backend project structure during the MVP phase  
+- Actively involved in running and managing the project server during MVP demonstrations  
 ---
 
 ## Beyza Nur Deniz (Backend)
