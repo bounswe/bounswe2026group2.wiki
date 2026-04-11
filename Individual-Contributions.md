@@ -183,6 +183,7 @@ Non-Code-Related:
 
 **Pull Requests:**
 - [PR #193](https://github.com/bounswe/bounswe2026group2/pull/193): feat: Mobile Android support & Map/Story UI fixes - *Resolved interface layout bugs allowing story components to render correctly on mobile Android devices and fixed overlapping interactive map controls.*
+- [PR #188](https://github.com/bounswe/bounswe2026group2/pull/188): feat: update map and profile story loading logic - *Improved the mechanism for fetching and rendering recent stories across both the interactive history map view and the user's personal profile.*
 - [PR #175](https://github.com/bounswe/bounswe2026group2/pull/175): feat: I created profile page and edit profile page - *Delivered the fully functional profile interfaces, complete with end-to-end data fetching and thorough unit tests.*
 - [PR #147](https://github.com/bounswe/bounswe2026group2/pull/147): feat: I created base theme and core layout for frontend. Also added a docker file for dependencies - *Established the frontend's foundational UI designs while providing the initial Docker setup to streamline local team dependency management.*
 
