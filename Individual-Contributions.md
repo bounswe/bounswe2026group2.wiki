@@ -25,12 +25,14 @@ Non-Code-Related:
 ---
 
 ## Furkan Kaan Biçer (Backend, DevOps)
+
+**Responsibilities:**
 - Designing and implementing backend services using FastAPI, including story management, media upload, and search functionalities
 - Developing and maintaining database models, schemas, and migrations, ensuring consistency across services
 - Integrating filtering, validation, and query mechanisms (e.g., story bounds, flexible date handling) into APIs
 - Writing and maintaining unit and API tests, and integrating them into CI workflows for automated validation
 - Supporting DevOps processes by contributing to CI/CD integration, test pipelines, and Docker-based development setup
-**Responsibilities:**
+
 
 **Main Contributions:**
 
