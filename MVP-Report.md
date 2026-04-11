@@ -183,9 +183,11 @@ Only Capacitor boilerplate tests exist (`ExampleUnitTest`, `ExampleInstrumentedT
 
 #### D6.4.2 Test Execution Reports
 
-- Backend: [Link to HTML Report] | [Link to XML]
-- Web App: [Link to HTML Report] | [Link to XML]
-- Mobile App: N/A — no mobile tests implemented
+Backend API: [HTML Report](https://github.com/bounswe/bounswe2026group2/wiki/test-reports/backend-report.html) | [XML](https://github.com/bounswe/bounswe2026group2/wiki/test-reports/backend-report.xml)
+
+Web App: [HTML Report](https://github.com/bounswe/bounswe2026group2/wiki/test-reports/test-report.html) | [XML](https://github.com/bounswe/bounswe2026group2/wiki/test-reports/test-report.xml)
+
+Mobile App: Not Implemented
 
 #### D6.4.3 Impact Analysis
 

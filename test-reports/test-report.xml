@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="22" failures="0" errors="0" time="1.374">
+  <testsuite name="edit profile page unit tests" errors="0" failures="0" skipped="0" timestamp="2026-04-11T15:20:56" time="0.565" tests="4">
+    <testcase classname="edit profile page unit tests loadEditProfile returns early if not authenticated" name="edit profile page unit tests loadEditProfile returns early if not authenticated" time="0.009">
+    </testcase>
+    <testcase classname="edit profile page unit tests loadEditProfile populates form elements on success" name="edit profile page unit tests loadEditProfile populates form elements on success" time="0.011">
+    </testcase>
+    <testcase classname="edit profile page unit tests handleEditProfileSubmit prevents default and redirects" name="edit profile page unit tests handleEditProfileSubmit prevents default and redirects" time="0.003">
+    </testcase>
+    <testcase classname="edit profile page unit tests setupEditProfile attaches submit listener" name="edit profile page unit tests setupEditProfile attaches submit listener" time="0.007">
+    </testcase>
+  </testsuite>
+  <testsuite name="auth utility" errors="0" failures="0" skipped="0" timestamp="2026-04-11T15:20:56" time="0.502" tests="9">
+    <testcase classname="auth utility getToken returns null when no token stored" name="auth utility getToken returns null when no token stored" time="0.005">
+    </testcase>
+    <testcase classname="auth utility saveToken stores token and getToken retrieves it" name="auth utility saveToken stores token and getToken retrieves it" time="0.001">
+    </testcase>
+    <testcase classname="auth utility isLoggedIn returns false when no token" name="auth utility isLoggedIn returns false when no token" time="0.001">
+    </testcase>
+    <testcase classname="auth utility isLoggedIn returns true when token exists" name="auth utility isLoggedIn returns true when token exists" time="0.001">
+    </testcase>
+    <testcase classname="auth utility logout removes token and redirects to login" name="auth utility logout removes token and redirects to login" time="0.002">
+    </testcase>
+    <testcase classname="auth utility authFetch adds Authorization header when token exists" name="auth utility authFetch adds Authorization header when token exists" time="0.001">
+    </testcase>
+    <testcase classname="auth utility authFetch works without token" name="auth utility authFetch works without token" time="0.001">
+    </testcase>
+    <testcase classname="auth utility requireAuth redirects when not logged in" name="auth utility requireAuth redirects when not logged in" time="0">
+    </testcase>
+    <testcase classname="auth utility requireAuth returns true when logged in" name="auth utility requireAuth returns true when logged in" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="login page unit tests" errors="0" failures="0" skipped="0" timestamp="2026-04-11T15:20:56" time="0.579" tests="6">
+    <testcase classname="login page unit tests redirectToMap sends user to map.html" name="login page unit tests redirectToMap sends user to map.html" time="0.01">
+    </testcase>
+    <testcase classname="login page unit tests handleLogin calls API and stores token on success" name="login page unit tests handleLogin calls API and stores token on success" time="0.034">
+    </testcase>
+    <testcase classname="login page unit tests handleLogin shows error on API failure" name="login page unit tests handleLogin shows error on API failure" time="0.008">
+    </testcase>
+    <testcase classname="login page unit tests handleLogin shows error when fields are empty" name="login page unit tests handleLogin shows error when fields are empty" time="0.003">
+    </testcase>
+    <testcase classname="login page unit tests setupLoginForm attaches submit listener to form" name="login page unit tests setupLoginForm attaches submit listener to form" time="0.003">
+    </testcase>
+    <testcase classname="login page unit tests setupLoginForm does not crash if elements are missing" name="login page unit tests setupLoginForm does not crash if elements are missing" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="profile page unit tests" errors="0" failures="0" skipped="0" timestamp="2026-04-11T15:20:56" time="0.133" tests="3">
+    <testcase classname="profile page unit tests loadProfile returns early if not authenticated" name="profile page unit tests loadProfile returns early if not authenticated" time="0.001">
+    </testcase>
+    <testcase classname="profile page unit tests loadProfile calls logout on 401 response" name="profile page unit tests loadProfile calls logout on 401 response" time="0.001">
+    </testcase>
+    <testcase classname="profile page unit tests loadProfile populates DOM elements on success" name="profile page unit tests loadProfile populates DOM elements on success" time="0.069">
+    </testcase>
+  </testsuite>
+</testsuites>
