@@ -35,7 +35,7 @@ Non-Code-Related:
 
 
 **Main Contributions:**
-- Implemented the story upload feature end-to-end, including API endpoint, service layer, and media integration (PR #168, PR #165)
+- Implemented the story upload feature end-to-end, including API endpoint, service layer, and media integration (PR #168(https://github.com/bounswe/bounswe2026group2/pull/168), PR #165 (https://github.com/bounswe/bounswe2026group2/pull/165))
 - Developed core story retrieval functionalities, including story listing and fetching by story ID (PR #162, PR #166)
 - Integrated advanced filtering capabilities such as bound-based filtering and flexible date handling into the get stories endpoint (PR #182, PR #186, PR #170)
 - Built media upload infrastructure and connected it with backend services for handling image/audio/video data (PR #165)
