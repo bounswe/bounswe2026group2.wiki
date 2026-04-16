@@ -1,5 +1,3 @@
-# Project Retrospective
-
 ## Overview
 
 From the beginning of the semester to the MVP milestone, the project made visible progress, but the development process exposed several coordination and planning weaknesses. The main issue was not technical difficulty alone, but the lack of structured communication both **within teams** and **between the frontend and backend teams**. These problems affected task clarity, implementation timing, and overall project flow.
