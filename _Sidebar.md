@@ -43,6 +43,8 @@
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-5">Weekly Meeting 5 (14.03.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-6">Weekly Meeting 6 (19.03.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-7">Weekly Meeting 7 (28.03.2026)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Milestone-Review-Meeting-(05%E2%80%9004%E2%80%902026)">Weekly Meeting 8 (05.04.2026)</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-9">Weekly Meeting 9 (11.04.2026)</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-10">Weekly Meeting 10 (18.04.2026)</a></li>
 </ul>
 </div>
