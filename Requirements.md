@@ -14,6 +14,7 @@
   * **1.1.3.1.2** User shall choose a specific time at the post creating page.
   * **1.1.3.1.3** User shall specify a range for the time for the post.
   * **1.1.3.1.4** User shall create text content.
+  * **1.1.3.1.5** User shall be able to pin a story to multiple geographic locations to represent a route or journey.
 * **1.1.3.2** User shall upload a post after completing necessary fields using a button.
 * **1.1.3.3** User shall see a successfully posted page after posting.
 
@@ -36,6 +37,12 @@
 ### 1.1.7 Post Data Persistence & Storage
 * **1.1.7.1** Authenticated users must have access to a personal dashboard where they can see view counts for each of their published stories.
 
+### 1.1.8 Anonymous Story Sharing
+* **1.1.8.1** Users shall be able to publish a story anonymously so that their username and profile are not visible to anyone viewing the story.
+
+### 1.1.9 Timeline View
+* **1.1.9.1** Users shall be able to view stories tied to the same or nearby location arranged in chronological order as a timeline.
+
 
 ## 1.2 System Requirements
 
@@ -48,6 +55,7 @@
 * **1.2.2.2** The application shall execute geospatial queries to display "Stories near me" based on the user's current device location.
 * **1.2.2.3** The application shall display a preview of the information associated with a marker.
 * **1.2.2.4** The system shall support zoom-in and zoom-out operations using platform-appropriate buttons.
+* **1.2.2.5** The system shall store and render all location pins for a multi-location story, displaying a map marker at each pin; clicking any marker shall open the same story.
 
 ### 1.2.3 Workflow & Moderation
 * **1.2.3.1** The system shall allow users to report posts based on the content. A user with admin priviliges can review these reports and decide to remove the post and/or restrict the poster from future uploads.
@@ -77,6 +85,12 @@
 * **1.2.7.6** The system shall associate each post with the authenticated user through a foreign key reference.
 * **1.2.7.7** The system shall store uploaded media files (image, audio, video) in a cloud-based object storage service.
 * **1.2.7.8** The system shall associate each cloud-stored media file with a corresponding database record.
+
+### 1.2.8 Anonymous Story Sharing
+* **1.2.8.1** When a story is posted anonymously, the system shall replace the author's username and profile link with an anonymous placeholder in all views of that story, ensuring no personally identifiable information about the creator is exposed.
+
+### 1.2.9 Timeline View
+* **1.2.9.1** The system shall provide a timeline view that aggregates and displays stories associated with the same or nearby location in ascending chronological order based on the story's historical date.
 
 
 ---
