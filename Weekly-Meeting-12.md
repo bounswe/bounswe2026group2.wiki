@@ -10,7 +10,7 @@
 - [x] Muhammed Efe Özavcı
 - [x] Muhammed Mustafa Öztürkmen
 - [x] Enes Hamza Üstün
-- [] Alper Vural
+- [ ] Alper Vural
 
 **Note Taker:** Furkan Kaan Biçer
 
