@@ -18,6 +18,23 @@ The initial E2E scope covers high-value flows from the current UAT scenarios:
 
 New or unstable features may be represented as skipped tests until their dependencies are available.
 
+## Lab 9 UAT Scenarios
+
+The following acceptance test scenarios were defined in Lab 9 and are the initial scenario set for E2E automation planning:
+
+| Test Case ID | Scenario | Module | Automation Status |
+|--------------|----------|--------|-------------------|
+| `TC_AUTH_2` | Google OAuth Login | `AUTH` | Planned; should remain skipped until OAuth dependencies are ready |
+| `TC_TAG_1` | Keyword Tagging on Story Creation | `TAG` | Planned |
+| `TC_MEDIA_2` | Audio Transcription Review Before Posting | `MEDIA` | Planned |
+| `TC_TAG_2` | Keyword Tagging UI During Story Creation | `TAG` | Planned |
+| `TC_STORY_5` | Anonymous Story Sharing | `STORY` | Planned |
+| `TC_MAP_2` | Multi-Location Story Display on Map | `MAP` | Planned |
+| `TC_DASH_1` | User Dashboard View Count | `DASH` | Planned; should remain skipped until view-count tracking is available |
+| `TC_BADGE_1` | First Post Badge Awarded | `BADGE` | Planned; should remain skipped until badge dependencies are ready |
+
+The existing web UAT skeleton also includes `TC_AUTH_1` as a runnable baseline registration and login flow. It is not one of the Lab 9 example scenarios, but it provides the template for implementing the Lab 9 scenarios.
+
 ## Test Case Structure
 
 E2E test cases should reuse the Lab 9 UAT schema:
