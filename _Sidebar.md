@@ -130,6 +130,7 @@
 <ul>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Implementation-Plan">Implementation Plan</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
+<li><a href="https://github.com/bounswe/bounswe2026group2/wiki/E2E-Testing">E2E Testing</a></li>
 <li><a href="https://github.com/bounswe/bounswe2026group2/wiki/Communication-Plan">Communication Plan</a></li>
 </ul>
 
