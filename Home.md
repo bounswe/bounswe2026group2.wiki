@@ -107,6 +107,8 @@ _Find links to all team member pages in the sidebar as well._
 ## 🛠️ Implementation
 
 - [Implementation Plan](https://github.com/bounswe/bounswe2026group2/wiki/Implementation-Plan)
+- [Architecture](https://github.com/bounswe/bounswe2026group2/wiki/Architecture)
+- [Deployment Guide](https://github.com/bounswe/bounswe2026group2/wiki/Deployment-Guide)
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group2/wiki/Test-Plan-and-Coverage)
 - [E2E Testing](https://github.com/bounswe/bounswe2026group2/wiki/E2E-Testing)
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group2/wiki/MVP-Demo-Plan)
