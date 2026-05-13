@@ -4,7 +4,7 @@
 - **Note Taker:** Furkan Kaan Biçer, Beyza (ya da Efe)
 - **Timer:** İbrahim İlter
 
-## 1- Mobile: Exploration, Interaction & Reporting
+## 1- Web: Exploration, Interaction & Reporting
 
 ### User Profile
 
@@ -15,7 +15,7 @@
 Emir Kaya <br>
 Sociology Student at Istanbul University <br>
 Age: 22 <br>
-Emir is researching neighborhood memory and everyday urban life in Istanbul. He uses the mobile application to discover stories around different districts, especially stories related to migration, old street culture, and changing urban spaces. While exploring the app, he likes meaningful stories, comments on them, saves them for later, and reports inappropriate or irrelevant content when he encounters it.
+Emir is researching neighborhood memory and everyday urban life in Istanbul. He uses the desktop website to discover stories around different districts, especially stories related to migration, old street culture, and changing urban spaces. While exploring the app, he likes meaningful stories, comments on them, saves them for later, and reports inappropriate or irrelevant content when he encounters it.
 </th>
 </tr>
 </thead>
@@ -30,11 +30,11 @@ Emir finds a story about children playing in the streets of Fatih during the 197
 - Emir already has an account and is logged in.
 - There are already several approved stories in the system.
 - At least one story exists that can be reported for inappropriate or irrelevant content.
-- The mobile app is ready on the map/feed page.
+- Dektop web app is ready on the map/feed page.
 
 ### Flow
 
-1. He opens the mobile app.
+1. He navigates to https://localhistorymap.app.
 2. He uses the search/filter interface to find stories related to Istanbul.
 3. He filters stories by date range and/or media type.
 4. He selects a story marker from the map.
