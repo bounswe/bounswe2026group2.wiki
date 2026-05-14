@@ -34,21 +34,23 @@ Emir finds a story about children playing in the streets of Fatih during the 197
 
 ### Flow
 
-1. He navigates to https://localhistorymap.app.
-2. He uses the search/filter interface to find stories related to Istanbul.
-3. He filters stories by date range and/or media type.
-4. He selects a story marker from the map.
-5. He opens the story preview.
-6. He reads the story details.
-7. He likes the story.
-8. He writes a short comment.
-9. He saves the story for later.
-10. He returns to the main page.
-11. He scrolls through the feed.
-12. He sees an inappropriate or irrelevant story.
-13. He taps the report button.
-14. He selects a report reason and submits the report.
-15. He sees a confirmation notification indicating that the report was submitted successfully.
+1. He navigates to https://localhistorymap.app — the map page opens.
+  2. He navigates the map to the Balat area and clicks a story marker.
+  3. A popup appears — he clicks "View Timeline".
+  4. The timeline page opens, showing stories within 1 km of that pin, sorted chronologically.
+  5. He sets the date filter to 1970–1979 and applies it.
+  6. "Balat Sokaklarında Çocukluk" appears as the matching story.
+  7. He clicks the story card — the story detail page opens.
+  8. He reads the full story.
+  9. He clicks the Like button.
+  10. He scrolls to comments, writes a short comment, and submits.
+  11. He clicks the Save button.
+  12. He clicks the browser back button — returns to the timeline.
+  13. He navigates to the map via the site header.
+  14. He spots another marker in the Balat area — clicks it and sees "Random Advertisement Post".
+  15. He opens the story detail page.
+  16. He clicks the Report button, selects "Irrelevant or inappropriate content", and submits.
+  17. He sees a confirmation notification.
 
 ---
 
