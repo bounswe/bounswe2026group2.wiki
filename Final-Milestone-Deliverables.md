@@ -235,13 +235,17 @@ curl -X POST 'https://bounswe2026group2-backend.onrender.com/stories' \
 
 **Endpoint:** `GET /stories/search`
 
-**Scenario Description:** A user searches published stories by combining a general text query with tag filters and a historical date range in order to narrow discovery results to the most relevant matching stories.
+**Scenario Description:** A user searches published stories by combining place-based search, tag filtering, and a historical year range in order to narrow discovery results to the most relevant matching stories.
 
 **Request:**
 
 ```bash
-curl -X GET \
-  'https://bounswe2026group2-backend.onrender.com/stories/search?place_name=Istanbul&tags=history&query_start=500&query_end=1500&query_precision=year'
+curl --get 'https://bounswe2026group2-backend.onrender.com/stories/search' \
+  --data-urlencode 'place_name=Istanbul' \
+  --data-urlencode 'tags=history' \
+  --data-urlencode 'query_start=500' \
+  --data-urlencode 'query_end=1500' \
+  --data-urlencode 'query_precision=year'
 ```
 
 **Response:**
