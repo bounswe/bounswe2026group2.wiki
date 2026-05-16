@@ -72,7 +72,7 @@ At the end, the final app works perfectly except some bugs related to search bar
 | Final Design | Completed | System design artifacts were refined to match the final architecture and implementation decisions. |
 | Project Review | Completed | End-of-project assessment, milestone reflections, and lessons learned were documented. |
 | Progress Based on Teamwork | Completed | Team-level progress, collaboration outcomes, and distribution of work were reported. |
-| Individual Contributions | Completed | 68 of 8 members have submitted their sections. |
+| Individual Contributions | Completed | 8 of 8 members have submitted their sections. |
 | Final Software Release | Completed | Final integrated version prepared with runnable stack, test coverage, and release documentation. |
 
 ---
