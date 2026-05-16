@@ -115,7 +115,12 @@ Group Number: 2
 | Beyza Nur Deniz | 2026-05-08 | Built the audio transcription pipeline for uploaded story media, including model/schema updates, service integration, and test coverage. | PR #298, commit `441aed6`, merge `c934c6f` | Merged / Completed |
 | Beyza Nur Deniz | 2026-05-02 | Implemented notification triggers for story interactions and fixed notification persistence after comment deletion. | PR #259, commits `1fdcafd`, `b55ce5d`, merge `98c81f6` | Merged / Completed |
 | Beyza Nur Deniz | 2026-04-19 | Implemented core story interaction APIs for likes, comments, and bookmarks, including migrations, backend logic, and test coverage. | PR #254, PR #255, PR #256, commits `78221fe`, `d92a883`, `6648976`, merges `2237988`, `8c9ae10`, `26373c6` | Merged / Completed |
-
+| Enes Hamza Üstün | 2026-05-12 | Implemented and stabilized dashboard UAT testing (web + mobile support) and improved CI reliability/base-URL handling for final milestone validation. | Issue #276, Issue #309, Issue #327, commits `5cc7cb6`, `d29301e`, `f28d1c7` | Merged / Completed |
+| Enes Hamza Üstün | 2026-05-11 | Connected transcription editing flow on the frontend to backend-compatible behavior for story creation/detail workflows. | PR #336 context, commit `34fea03` | Merged / Completed |
+| Enes Hamza Üstün | 2026-05-10 | Connected edit-profile/profile pages to live backend APIs, synchronized avatar/password/profile-field flows, and expanded unit test coverage. | Issue #313, Issue #245, PR #319, commit `6735772` | Merged / Completed |
+| Enes Hamza Üstün | 2026-05-07 | Completed end-to-end frontend-backend integration for likes/comments and updated tests for story interaction reliability. | Issue #226, PR #293, commit `f1468c2` | Merged / Completed |
+| Enes Hamza Üstün | 2026-04-24 | Implemented comment logic in story detail page, removed dummy behavior, and added unit tests. | Issue #226, PR #263, commit `db1c5fd` | Merged / Completed |
+| Enes Hamza Üstün | 2026-04-23 | Implemented like button UI and added unit tests after refactoring related logic for maintainability. | Issue #212, PR #258, commits `863eb4c`, `c9753bb` | Merged / Completed |
 ---
 
 ## 4.2 Status of Requirements
