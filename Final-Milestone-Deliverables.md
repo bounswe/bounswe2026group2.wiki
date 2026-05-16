@@ -697,31 +697,42 @@ The test suite confirms release readiness on three levels. First, all CI jobs pa
 
 ### 4.7.1 Demo Notes
 
-The final demo followed an approximately eight-minute live walkthrough. Efe acted as the main speaker and opened the demo by explaining the problem space, the motivation behind the application, and the main user need: preserving local memories through location-based stories. During this introductory part, all instructors and assistants took notes, which indicated that they were actively following the framing of the project.
+The final demo was an approximately eight-minute live walkthrough. The flow below summarizes the main moments and instructor reactions.
 
-The first story flow was presented by Alper. While the UI was being shown, the instructor asked us to zoom in so that the interface details could be inspected more clearly. We then demonstrated a story detail flow, saved-story behavior, and the timeline feature. The timeline received particular attention from the instructor and the assistants; they examined it carefully and asked us to continue explaining how it supported chronological memory discovery. The report/moderation aspect also came up during this part, especially when a story containing betting advertisement-like content appeared as an example of content that should be reported. The instructors found this example amusing, but it also helped us naturally explain the reporting and moderation motivation.
-
-Enes then continued with the second story flow. He explained the core "lost memory" idea behind the application and how the product is designed for people who may have difficulty writing long stories, especially elderly users. We demonstrated the audio-based story creation flow and showed the transcription feature live. The transcription was generated immediately during the demo, and the instructors reacted positively to seeing the feature work in real time.
-
-After that, we introduced multi-location story creation. The instructors and assistants listened carefully while we explained why a single memory may belong to multiple places and how our application supports that model. During this flow, one issue was noticed: the story could not be submitted without manually filling the content field, even though the generated transcript should ideally have been usable as the story content. The instructor asked about this behavior during the demo, and this became one of the main negative feedback points.
-
-Akif presented the last story flow. We demonstrated search by entering a query related to "natural walk", and the application returned relevant stories. The instructors appeared satisfied with this part because the search results fit the intended topic. We also showed story interactions such as commenting and liking, multi-location information on the story detail page, saving a story, and then viewing saved story information from the profile page.
-
-At the end of the presentation, we connected the demo back to the memory-preservation theme of the application. We said that, since this is a memory application, we wanted to add the presentation itself as a memory by taking a selfie with the class and publishing it as a story. The instructors liked the idea and gave permission. We took a selfie with the class and shared it as a story during the live demo. There was a small issue while sharing the story from the mobile side, which showed that the mobile flow still had some rough edges, but the story could still be shared during the presentation.
-
-In the closing discussion, the instructors stated that the project had improved significantly compared to the first presentation. They especially noted that we had added substantial new development work and fixed many of the earlier issues. They also asked about the search feature and the reasoning behind it. We explained that, as a future improvement, we would consider implementing Elasticsearch, but at the current stage the application uses AI-related tagging and semantic story search based on story details. This explanation was received positively.
+| Approx. Time | Demo Flow / Notes |
+|---|---|
+| 00:00-01:00 | Efe opened as the main speaker and introduced the problem space: preserving local memories through location-based stories. During this framing, all instructors and assistants took notes. |
+| 01:00-02:15 | Alper presented the first story flow. The instructor asked us to zoom in on the UI, then we showed story detail, saved-story behavior, and the timeline feature. |
+| 02:15-03:00 | The timeline received detailed attention from both the instructor and assistants. We explained how it supports chronological memory discovery. A betting advertisement-like story example also made the reporting/moderation need clear in a memorable way. |
+| 03:00-04:30 | Enes presented the second story flow and explained the "lost memory" idea. We demonstrated audio-based story creation for users who may struggle with writing, especially elderly users, and the live transcription worked successfully. |
+| 04:30-05:30 | We introduced multi-location story creation and explained why one memory can belong to multiple places. One issue was noticed here: the generated transcript could not directly replace the required content field, which became the main negative feedback point. |
+| 05:30-06:30 | Akif presented the last story flow. We searched for "natural walk" and retrieved relevant stories, then showed commenting, liking, multi-location story detail, saving a story, and viewing saved information from the profile page. |
+| 06:30-07:30 | We closed the demo by connecting it back to the app's purpose: since this is a memory application, we asked to take a selfie with the class and publish the presentation itself as a story. The instructors liked the idea and approved it. |
+| 07:30-08:00 | We shared the selfie story live. There was a small issue on the mobile side during story sharing, but the flow was completed. In the final discussion, the instructors noted the significant improvement compared to the first presentation and asked about search. We explained the current AI-assisted tagging and semantic search approach, and mentioned Elasticsearch as a possible future improvement. |
 
 ### 4.7.2 Reflections After Demo
 
-Overall, the final demo was successful and showed a clear improvement over the earlier milestone presentation. The instructors' reactions suggested that the application had become more complete, more stable, and more aligned with the original project idea. The live walkthrough also helped demonstrate that the system was not only a collection of separate features, but an integrated memory-sharing platform with story creation, discovery, search, timeline, interaction, profile, reporting, and moderation flows.
+Overall, the final demo was successful and showed a clear improvement over the earlier milestone presentation. The instructors' reactions suggested that the application had become more complete, more stable, and more aligned with the original project idea.
 
-The most successful parts of the demo were the timeline, transcription, search, and final selfie story flow. The timeline attracted detailed attention because it gave the application a stronger historical and chronological exploration dimension. The live transcription demo was also effective because it showed a concrete accessibility-oriented use case for elderly users or users who prefer speaking over writing. The search demonstration worked well because the returned stories were relevant to the entered query. The final selfie story was a strong closing moment because it turned the demo itself into an example of the product's purpose.
+**What Worked Well**
 
-The main weakness observed during the demo was the story creation dependency between transcript and content. The generated transcript should have been able to fill or replace the main content field, but the current flow still required manual content input before submission. This was noticed immediately by the instructor, so it should be treated as an important UX and integration issue for future improvement. The small mobile-side issue during live story sharing also showed that the mobile experience needs additional stabilization and testing before it can be considered as polished as the web version.
+- **Integrated product story:** The live walkthrough showed that the system was not just a set of separate features, but a connected memory-sharing platform with story creation, discovery, search, timeline, interaction, profile, reporting, and moderation flows.
+- **Timeline:** The timeline attracted detailed attention because it added a stronger historical and chronological exploration dimension to the application.
+- **Live transcription:** The transcription demo was effective because it showed a concrete accessibility-oriented use case for elderly users or users who prefer speaking over writing.
+- **Search experience:** The search demonstration worked well because the returned stories were relevant to the entered query.
+- **Final selfie story:** Publishing the demo itself as a story was a strong closing moment because it turned the presentation into an example of the product's purpose.
 
-The questions about search were valuable because they highlighted the importance of explaining the technical reasoning behind discovery features. Our current AI-assisted tagging and semantic search approach was considered acceptable for this stage, but the discussion also showed that a more scalable search architecture, such as Elasticsearch, would be a natural next step if the product continued to grow.
+**Feedback and Issues Observed**
 
-As a team, we learned that a final demo should focus not only on showing many features, but also on connecting them into a coherent story. The instructors responded well when features were motivated through real user needs, such as memory loss, elderly users, content moderation, and location-based discovery. For future demos, we would prepare even more carefully around edge cases in live flows, especially form validation, mobile behavior, and transitions between generated content and user-submitted content.
+- **Transcript-content dependency:** The generated transcript should have been able to fill or replace the main content field, but the current flow still required manual content input before submission. Since this was noticed immediately by the instructor, it should be treated as an important UX and integration issue.
+- **Mobile polish:** The small mobile-side issue during live story sharing showed that the mobile experience needs additional stabilization and testing before it can be considered as polished as the web version.
+- **Search architecture:** The questions about search highlighted the importance of explaining the technical reasoning behind discovery features. Our current AI-assisted tagging and semantic search approach was considered acceptable for this stage, while Elasticsearch remains a natural future improvement if the product grows.
+
+**Team Takeaways**
+
+- A final demo should not only show many features; it should connect them into a coherent product narrative.
+- Features were received more positively when they were tied to real user needs, such as memory loss, elderly users, content moderation, and location-based discovery.
+- Future demos should be prepared with extra attention to edge cases in live flows, especially form validation, mobile behavior, and transitions between generated content and user-submitted content.
 
 
 # 5. Individual Contributions
