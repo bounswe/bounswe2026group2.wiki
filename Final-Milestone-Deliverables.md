@@ -498,19 +498,28 @@ curl --get 'https://bounswe2026group2-backend.onrender.com/stories/nearby' \
 
 ### 4.4.1 Repository Links
 
-| Interface | Repository Link |
+| Interface Design | Repository Link |
 |---|---|
-| Web Application |  |
-| Mobile Application |  |
+| Web – Map Discovery View | [frontend/map.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/map.html) |
+| Web – Timeline View | [frontend/timeline.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/timeline.html) |
+| Web – Story Creation Form | [frontend/story-create.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/story-create.html) |
+| Web – Multi-location Story Creation Components | [frontend/story-create.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/story-create.html), [frontend/multi-location.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/multi-location.js) |
+| Web – Search and Filter Interface | [frontend/search.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/search.html), [frontend/search-filters.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/search-filters.js) |
+| Web – Story Detail and Interaction View | [frontend/story-detail.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/story-detail.html), [frontend/likes.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/likes.js), [frontend/comments.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/comments.js), [frontend/saves.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/saves.js) |
+| Web – Profile / Dashboard View | [frontend/profile.html](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/profile.html), [frontend/profile.js](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/profile.js) |
+| Mobile – Capacitor Android Wrapper | [frontend/capacitor.config.json](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/capacitor.config.json), [frontend/android](https://github.com/bounswe/bounswe2026group2/tree/main/frontend/android) |
 
 ### 4.4.2 Screenshots
 
 | Interface | Screen / Page | Screenshot | Notes |
 |---|---|---|---|
-| Web Application |  |  |  |
-| Web Application |  |  |  |
-| Mobile Application |  |  |  |
-| Mobile Application |  |  |  |
+| Web Application | Map Discovery View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#map-discovery-view) | Shows the main map-based discovery experience, including story markers, nearby exploration, and the recent stories panel. |
+| Web Application | Timeline View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#timeline-view) | Shows the timeline interface with chronological story exploration and radius/date filtering controls. |
+| Web Application | Story Creation Form Overview | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-creation-form-overview) | Shows the main story authoring interface, including title/content input and the publishing checklist. |
+| Web Application | Story Creation Location Selection | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-creation-location-selection) | Shows map-based location selection and the pinned-locations area used for multi-location story creation. |
+| Web Application | Story Creation Media and Visibility Controls | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-creation-media-and-visibility-controls) | Shows media upload, in-browser recording options, and anonymous sharing controls. |
+| Web Application | Story Detail and Interaction View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-detail-and-interaction-view) | Shows the story detail page together with interaction features such as like, save, report, tags, and comments. |
+| Web Application | Search Filter Panel | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#search-filter-panel) | Shows the advanced filtering interface with year-range, distance, and tag-based discovery controls. |
 
 ---
 
