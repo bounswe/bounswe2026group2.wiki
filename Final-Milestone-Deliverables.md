@@ -52,11 +52,14 @@ Group Number: 2
 - [Sequence Diagram (Muhammed Efe Özavcı)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Muhammed-Efe-%C3%96zavc%C4%B1))
 - [Sequence Diagram (Muhammed Mustafa Öztürkmen)](https://github.com/bounswe/bounswe2026group2/wiki/Sequence-Diagram-(Muhammed-Mustafa-Ozturkmen))
 
-# 3. Project Review
+## 3. Project Review
 
 ### 3.1 Project Status
 
-<!-- Summarize the current overall state of the project. -->
+The project has reached a **completed final milestone state** with an integrated, demonstrable software release. Across milestones, the team progressed from requirements/design artifacts to a working full-stack platform with map-based story discovery, story creation and media handling, interaction features (likes/comments/bookmarks), profile/dashboard capabilities, and automated validation pipelines.
+
+By the end of the project, the main objective shifted from feature implementation to **integration quality, stability, and release readiness**. This included frontend-backend alignment, CI/UAT reliability improvements, and UX consistency fixes across high-traffic user flows. 
+At the end, the final app works perfectly except some bugs related to search bar. 
 
 ---
 
@@ -64,21 +67,21 @@ Group Number: 2
 
 | Deliverable | Status | Notes |
 |---|---|---|
-| Meeting Notes |  |  |
-| Final SRS |  |  |
-| Final Design |  |  |
-| Project Review |  |  |
-| Progress Based on Teamwork |  |  |
-| Individual Contributions |  |  |
-| Final Software Release |  |  |
+| Meeting Notes | Completed | Team and customer meeting outcomes were documented regularly and used for planning and follow-up actions. |
+| Final SRS | Completed | Requirements were consolidated and updated to reflect implemented final-scope functionality. |
+| Final Design | Completed | System design artifacts were refined to match the final architecture and implementation decisions. |
+| Project Review | Completed | End-of-project assessment, milestone reflections, and lessons learned were documented. |
+| Progress Based on Teamwork | Half-Completed | Team-level progress, collaboration outcomes, and distribution of work were reported.(Some team members have not yet contributed their assigned sections) |
+| Individual Contributions | Half-Completed | Member-level technical and non-technical contributions were compiled with issue/PR evidence.(Some team members have not yet contributed their assigned sections) |
+| Final Software Release | Completed | Final integrated version prepared with runnable stack, test coverage, and release documentation. |
 
 ---
 
 ### 3.3 Final Release Notes
 
-- 
-- 
-- 
+- Delivered an end-to-end working platform combining backend APIs, frontend user flows, media support, and interaction mechanics.  
+- Finalized critical integration paths, replacing remaining placeholder behavior with production-like behavior.  
+- Improved quality gates via unit/integration/UAT coverage and CI stabilization to reduce regressions and increase demo/release confidence.
 
 ---
 
@@ -86,21 +89,25 @@ Group Number: 2
 
 | Change | Reason | Impact on the Project |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Transition from partial/mock flows to full API-driven integration | Early milestones prioritized rapid feature scaffolding and parallel development. | Increased functional correctness and consistency; reduced ambiguity between frontend and backend behavior. |
+| Expansion of automated testing (UAT/E2E + stronger regression checks) | Manual testing alone was insufficient for final milestone reliability. | Improved repeatability in validation, earlier detection of regressions, and more stable release candidate builds. |
+| Final UI/UX hardening and cross-page consistency pass | Integration phase surfaced usability gaps and edge-case inconsistencies. | Better user experience, clearer navigation/feedback, and smoother demo execution under time constraints. |
 
 ---
 
 ### 3.5 Final Milestone Demo Reflections
 
-<!-- Add reflections and lessons learned from the Final Milestone Demo. -->
+The feedback we received from the Final Milestone Demo was overwhelmingly positive, especially compared to the MVP demo. The application has improved significantly since the MVP, with all standard industry features now successfully implemented. Overall, the customers seemed highly satisfied with our implementation.
 
 ---
 
 ### 3.6 What Could Have Been Done Differently
 
-<!-- Explain what could have been done differently from the beginning of the project and why. -->
+From the beginning, the team could have benefited from stricter cross-team contracts (API schema/versioning + frontend integration checklist + test cases) for each milestone. This would have reduced end-phase integration overhead and duplicate fixes.
+
+Earlier investment in CI gating and shared deterministic test data would also have reduced flaky behavior and shortened stabilization time. In addition, scheduling recurring UX review checkpoints throughout development (instead of concentrating many improvements in the final phase) could have lowered rework cost and improved iteration speed.
+
+Overall, the project was successful, but an earlier “integration-first + test-first” discipline would likely have improved predictability and reduced final milestone load.
 
 
 # 4. Progress Based on Teamwork
