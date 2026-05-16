@@ -314,37 +314,183 @@ curl --get 'https://bounswe2026group2-backend.onrender.com/stories/search' \
 
 #### Scenario 3
 
-**Endpoint:**  
+**Endpoint:** `GET /stories/timeline`
 
-**Scenario Description:**  
+**Scenario Description:** A user explores stories associated with the same place and retrieves them in chronological order to understand the historical progression of that location over time.
 
 **Request:**
 
-    curl ...
+```bash
+curl --get 'https://bounswe2026group2-backend.onrender.com/stories/timeline' \
+  --data-urlencode 'place_name=Merdivenli Yokuş, Balat, Fatih, Istanbul'
+```
 
 **Response:**
 
+```json
+{
+  "stories": [
     {
-      
+      "id": "7b3165be-4587-45c5-8844-0e0ea547f2d5",
+      "title": "The Manav's Horse on Merdivenli Yokuş",
+      "summary": "The vegetable vendor and his horse climbed our hill twice a week for sixteen years. When the horse died, he switched to a bicycle and never carried as much.",
+      "content": "September 15, 1971 — Wednesday. The manav came every Wednesday and Saturday...",
+      "tags": ["balat", "1971", "manav", "horse", "fatih", "neighborhood", "..."],
+      "author": "selmakaradag",
+      "is_anonymous": false,
+      "place_name": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+      "latitude": 41.0312,
+      "longitude": 28.9462,
+      "locations": [],
+      "date_start": "1971-09-15",
+      "date_end": "1971-09-15",
+      "date_precision": "date",
+      "date_label": "1971-09-15",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 0,
+      "created_at": "2026-05-14T07:44:47.197796Z"
+    },
+    {
+      "id": "aa00695b-1fea-4738-b617-070796b36e21",
+      "title": "Balat Sokaklarında Çocukluk",
+      "summary": "Summer afternoons on a street so steep that our football rolled away from us every five minutes. We chased it down to the Golden Horn and back, every single day.",
+      "content": "July 14, 1975 — Monday. My mother used to send me out at ten in the morning...",
+      "tags": ["balat", "1975", "childhood", "istanbul", "fatih", "1970s", "..."],
+      "author": "mehmetyildiz",
+      "is_anonymous": false,
+      "place_name": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+      "latitude": 41.0314,
+      "longitude": 28.9463,
+      "locations": [],
+      "date_start": "1975-07-14",
+      "date_end": "1975-07-14",
+      "date_precision": "date",
+      "date_label": "1975-07-14",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 10,
+      "created_at": "2026-05-14T07:32:04.202391Z"
     }
+  ],
+  "total": 2
+}
+```
 
 ---
 
 #### Scenario 4
 
-**Endpoint:**  
+**Endpoint:** `GET /stories/nearby`
 
-**Scenario Description:**  
+**Scenario Description:** A user discovers geographically nearby stories by combining current-location coordinates, a distance radius, and thematic tag filtering.
 
 **Request:**
 
-    curl ...
+```bash
+curl --get 'https://bounswe2026group2-backend.onrender.com/stories/nearby' \
+  --data-urlencode 'lat=41.0313' \
+  --data-urlencode 'lng=28.9463' \
+  --data-urlencode 'radius_km=0.15' \
+  --data-urlencode 'tags=balat'
+```
 
 **Response:**
 
+```json
+{
+  "stories": [
     {
-      
+      "id": "aa00695b-1fea-4738-b617-070796b36e21",
+      "title": "Balat Sokaklarında Çocukluk",
+      "summary": "Summer afternoons on a street so steep that our football rolled away from us every five minutes.",
+      "content": "July 14, 1975 — Monday. My mother used to send me out at ten in the morning...",
+      "tags": ["balat", "1975", "childhood", "istanbul", "fatih", "..."],
+      "author": "mehmetyildiz",
+      "is_anonymous": false,
+      "place_name": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+      "latitude": 41.0314,
+      "longitude": 28.9463,
+      "locations": [
+        {
+          "id": "73638c23-5a80-45f3-81a0-abc9b0f5b6e8",
+          "latitude": 41.0301,
+          "longitude": 28.9484,
+          "label": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+          "sort_order": 0
+        }
+      ],
+      "date_start": "1975-07-14",
+      "date_end": "1975-07-14",
+      "date_precision": "date",
+      "date_label": "1975-07-14",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 10,
+      "created_at": "2026-05-14T07:32:04.202391Z"
+    },
+    {
+      "id": "7b3165be-4587-45c5-8844-0e0ea547f2d5",
+      "title": "The Manav's Horse on Merdivenli Yokuş",
+      "summary": "The vegetable vendor and his horse climbed our hill twice a week for sixteen years.",
+      "content": "September 15, 1971 — Wednesday. The manav came every Wednesday and Saturday...",
+      "tags": ["balat", "1971", "manav", "horse", "fatih", "..."],
+      "author": "selmakaradag",
+      "is_anonymous": false,
+      "place_name": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+      "latitude": 41.0312,
+      "longitude": 28.9462,
+      "locations": [
+        {
+          "id": "a615a28f-5085-4d41-b4db-2ffa7c1a8cd8",
+          "latitude": 41.0312,
+          "longitude": 28.9462,
+          "label": "Merdivenli Yokuş, Balat, Fatih, Istanbul",
+          "sort_order": 0
+        }
+      ],
+      "date_start": "1971-09-15",
+      "date_end": "1971-09-15",
+      "date_precision": "date",
+      "date_label": "1971-09-15",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 0,
+      "created_at": "2026-05-14T07:44:47.197796Z"
+    },
+    {
+      "id": "2a4a69b0-dcf5-4401-8dba-129004d1107d",
+      "title": "The Antique Shop on Hızır Çavuş",
+      "summary": "An old eskici on Hızır Çavuş who knew the story behind every object in his shop.",
+      "content": "May 17, 2003 — Saturday. I was twenty-three and writing my master's thesis...",
+      "tags": ["balat", "2003", "antiques", "eskici", "fatih", "..."],
+      "author": "elif.demir",
+      "is_anonymous": false,
+      "place_name": "Hızır Çavuş Mescidi Sokağı, Balat, Fatih, Istanbul",
+      "latitude": 41.0318,
+      "longitude": 28.9463,
+      "locations": [
+        {
+          "id": "d4ff3a08-094c-491d-8165-d1ab47388314",
+          "latitude": 41.0318,
+          "longitude": 28.9463,
+          "label": "Hızır Çavuş Mescidi Sokağı, Balat, Fatih, Istanbul",
+          "sort_order": 0
+        }
+      ],
+      "date_start": "2003-05-17",
+      "date_end": "2003-05-17",
+      "date_precision": "date",
+      "date_label": "2003-05-17",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 0,
+      "created_at": "2026-05-14T07:44:41.024736Z"
     }
+  ],
+  "total": 3
+}
+```
 
 ---
 
