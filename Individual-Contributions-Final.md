@@ -132,7 +132,7 @@ Non-Code-Related:
 
 1. **Tool summary:**
    1. **OpenAI Codex (CLI)** — used as the primary coding assistant for the recording interface, badge UI, story timeline, OAuth handoff, and Playwright/Appium test scaffolding.
-2. **Prompts:** insert prompt link here
+2. **Prompts:** [Alper Vural Prompt Log](https://github.com/bounswe/bounswe2026group2/wiki/AI%E2%80%90Prompts%E2%80%90Alper%E2%80%90Vural)
 
 **Individual Testing Efforts:**
 
