@@ -79,10 +79,6 @@ I contributed to testing mainly on the **frontend and UAT side**, focusing on ma
     - `frontend/story-transcript.test.js`
   - Ensured API integration changes in profile/edit-profile, likes/comments, and transcription flows were covered by regression checks.
 
-- **CI/Execution Stability:**
-  - Contributed fixes to make tests execute more predictably in pipeline runs (environment/localization/base-url-related refinements).
-  - Applied quick lint/test compatibility fixes to keep the test suite runnable during final milestone merge windows.
-
 - **Overall Testing Impact:**
   - My testing work focused on **end-to-end confidence** for high-visibility user journeys: dashboard/profile behavior, story interaction (like/comment), and transcription review flow.   
 
