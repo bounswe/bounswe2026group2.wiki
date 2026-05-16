@@ -109,9 +109,12 @@ Group Number: 2
 
 | Team Member | Date | Core Contribution | Related Issue / PR / Commit | Status |
 |---|---|---|---|---|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Beyza Nur Deniz | 2026-05-11 | Implemented the backend transcription review flow by adding the story-audio preview endpoint and support for optional transcript submission during audio uploads. | PR #317, PR #350 context, commits `4bbcea5`, `c3127fd` | Merged / Completed |
+| Beyza Nur Deniz | 2026-05-10 | Implemented backend edit-profile functionality by adding user profile fields, migration updates, API changes, and automated test coverage. | PR #314, commit `4bbf74d` | Merged / Completed |
+| Beyza Nur Deniz | 2026-05-09 | Implemented authenticated user dashboard APIs and optimized dashboard/engagement queries. | PR #299, commits `daaf70d`, `391ba5d`, merge `50d6109` | Merged / Completed |
+| Beyza Nur Deniz | 2026-05-08 | Built the audio transcription pipeline for uploaded story media, including model/schema updates, service integration, and test coverage. | PR #298, commit `441aed6`, merge `c934c6f` | Merged / Completed |
+| Beyza Nur Deniz | 2026-05-02 | Implemented notification triggers for story interactions and fixed notification persistence after comment deletion. | PR #259, commits `1fdcafd`, `b55ce5d`, merge `98c81f6` | Merged / Completed |
+| Beyza Nur Deniz | 2026-04-19 | Implemented core story interaction APIs for likes, comments, and bookmarks, including migrations, backend logic, and test coverage. | PR #254, PR #255, PR #256, commits `78221fe`, `d92a883`, `6648976`, merges `2237988`, `8c9ae10`, `26373c6` | Merged / Completed |
 
 ---
 
