@@ -11,73 +11,85 @@
 ## Beyza Nur Deniz (Backend)
 
 **Responsibilities (Final Milestone):**
-- Backend ownership for post-MVP interaction and engagement features, including likes, comments, bookmarks, and notification triggers.
-- Backend development for final-milestone profile, dashboard, and transcription-related workflows.
-- Test implementation and stabilization for backend APIs and selected UAT flows related to dashboard and transcription review.
-- Team communication, documentation, and milestone coordination tasks, including meeting note-taking and demo preparation support.
+- Backend development for core user interaction flows, including likes, comments, bookmarks, and notification-trigger behavior.
+- Backend implementation of integration-critical APIs for dashboard/profile and edit-profile flows.
+- Delivery of the story-audio transcription pipeline and backend support for transcription review before posting.
+- Backend-side testing and release-readiness support through API, unit, integration, and UAT work.
 
 **Main Contributions (Final Milestone):**
-1. **Core Story Interaction APIs**: Implemented backend like/unlike, comment, and bookmark APIs together with database migrations, router/service logic, and automated test coverage.
-2. **Notification Triggers for Story Interactions**: Added notification creation logic for interaction events and fixed notification persistence after comment deletion.
-3. **Audio Transcription Pipeline and Review Flow**: Built the backend transcription pipeline for uploaded story media, then extended it with a transcription preview endpoint and optional transcript submission support for story-audio uploads.
-4. **User Dashboard and Edit-Profile Backend**: Implemented authenticated dashboard APIs, optimized engagement statistics queries, and added backend support for profile fields and edit-profile flows.
-5. **Testing and Release Validation**: Added backend API, unit, and integration tests for the delivered backend features and contributed UAT scenarios for dashboard and transcription-review related flows.
+1. **Story Interaction & Notification Backend Completion**: Implemented the core backend APIs for likes, comments, and bookmarks, then extended these flows with notification triggers and notification-history fixes so interaction behavior remained consistent and reliable.
+2. **Dashboard and Edit-Profile Backend Integration**: Implemented authenticated dashboard APIs, optimized dashboard/engagement queries, and added edit-profile backend endpoints with user profile fields and migration support for end-to-end frontend integration.
+3. **Transcription Workflow Backend Delivery**: Built the audio transcription pipeline for uploaded story media, added the transcription preview endpoint used by the frontend review flow, and extended audio uploads to accept optional reviewed transcripts directly.
+4. **Testing and Release Stabilization**: Added backend API/unit/integration coverage for interaction, profile, dashboard, and transcription flows, and implemented the Playwright UAT for `TC_MEDIA_2` to make the transcription review scenario deterministic and release-ready.
 
 **Significant Issues (Top 3 per category):**
 
 **Code-Related:**
-- Story interaction backend delivery: [PR #254](https://github.com/bounswe/bounswe2026group2/pull/254), [PR #255](https://github.com/bounswe/bounswe2026group2/pull/255), [PR #256](https://github.com/bounswe/bounswe2026group2/pull/256) — *Implemented the backend APIs for likes, comments, and bookmarks together with migrations and automated tests.*
-- Audio transcription workflow: [PR #298](https://github.com/bounswe/bounswe2026group2/pull/298), [PR #317](https://github.com/bounswe/bounswe2026group2/pull/317) — *Delivered the story-audio transcription pipeline and then added preview/review support before publishing.*
-- Dashboard and profile backend: [PR #299](https://github.com/bounswe/bounswe2026group2/pull/299), [PR #314](https://github.com/bounswe/bounswe2026group2/pull/314) — *Implemented authenticated dashboard summary APIs and backend edit-profile support with new user profile fields.*
+- [Issue #207](https://github.com/bounswe/bounswe2026group2/issues/207): Add Notification Triggers for Interactions - *Added notification creation for likes, comments, and bookmarks, and later fixed notification persistence after comment deletion.*
+- [Issue #236](https://github.com/bounswe/bounswe2026group2/issues/236): Backend: Dashboard APIs - *Implemented the authenticated dashboard endpoints and optimized the related summary/statistics queries for frontend integration.*
+- [Issue #315](https://github.com/bounswe/bounswe2026group2/issues/315): Backend: Story creation page audio transcription - *Completed backend support for the transcription review flow through preview and upload-side transcript handling, on top of the audio transcription pipeline.*
 
 **Non-Code-Related:**
-- Meeting documentation: [Weekly Meeting 1](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-1), [Weekly Meeting 3](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-3), [Weekly Meeting 5](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-5) — *Served as note-taker and documented weekly progress, decisions, and action items.*
-- Team communication and stakeholder alignment: [Customer Meeting 1](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%231), [Customer Meeting 2](https://github.com/bounswe/bounswe2026group2/wiki/Customer-Meeting-Notes-%232) — *Acted as team communicator and helped keep stakeholder-facing expectations and internal execution aligned.*
-- Demo preparation and delivery: [Milestone Review Meeting](https://github.com/bounswe/bounswe2026group2/wiki/Milestone-Review-Meeting-(05%E2%80%9004%E2%80%902026)) — *Presented in the first demo and prepared user-story-driven demo scenarios for the later demo plan.*
+- [Issue #304](https://github.com/bounswe/bounswe2026group2/issues/304): UAT: Implement TC_MEDIA_2 — Audio Transcription Review Before Posting (Playwright) - *Contributed to final milestone QA and release readiness by implementing the acceptance test for the transcription review flow.*
+- [Issue #88](https://github.com/bounswe/bounswe2026group2/issues/88): Create Lab 6 Report - *Contributed to project documentation and milestone reporting by preparing lab report content.*
+- [Issue #76](https://github.com/bounswe/bounswe2026group2/issues/76): Upload Weekly Meeting Notes to Wiki: Week 5 - *Documented team decisions and follow-up items as note-taker.*
 
 **Pull Requests:**
-- [PR #254](https://github.com/bounswe/bounswe2026group2/pull/254): Story like / unlike backend API.
-- [PR #255](https://github.com/bounswe/bounswe2026group2/pull/255): Story comment backend API.
-- [PR #256](https://github.com/bounswe/bounswe2026group2/pull/256): Story bookmark / save backend API.
-- [PR #259](https://github.com/bounswe/bounswe2026group2/pull/259): Notification triggers for story interactions.
-- [PR #298](https://github.com/bounswe/bounswe2026group2/pull/298): Audio transcription pipeline for uploaded story media.
-- [PR #299](https://github.com/bounswe/bounswe2026group2/pull/299): Authenticated user dashboard APIs.
-- [PR #314](https://github.com/bounswe/bounswe2026group2/pull/314): Backend edit-profile functionality and user profile fields.
-- [PR #317](https://github.com/bounswe/bounswe2026group2/pull/317): Backend transcription preview endpoint for story audio.
-- [PR #372](https://github.com/bounswe/bounswe2026group2/pull/372): Playwright UAT for the audio transcription review flow.
+- [PR #254](https://github.com/bounswe/bounswe2026group2/pull/254): `feat: add story like and unlike endpoints` - *Implemented the backend like/unlike API for story interactions.*
+- [PR #255](https://github.com/bounswe/bounswe2026group2/pull/255): `feat: implement comment API` - *Implemented the backend comment API and related validation/service logic.*
+- [PR #256](https://github.com/bounswe/bounswe2026group2/pull/256): `feat: implement bookmark API` - *Implemented the backend bookmark/save flow for stories.*
+- [PR #259](https://github.com/bounswe/bounswe2026group2/pull/259): `feat: add notification triggers for story interactions` - *Added notification creation for story interactions and preserved notification history after comment deletion.*
+- [PR #291](https://github.com/bounswe/bounswe2026group2/pull/291): `add story like summary endpoint` - *Extended interaction support with like-summary data for frontend consumption.*
+- [PR #299](https://github.com/bounswe/bounswe2026group2/pull/299): `Feat/dashboard` - *Implemented authenticated user dashboard APIs and optimized engagement/statistics queries.*
+- [PR #314](https://github.com/bounswe/bounswe2026group2/pull/314): `feat: add edit-profile backend endpoints and user profile fields` - *Completed backend edit-profile support with model, migration, service, and test updates.*
+- [PR #298](https://github.com/bounswe/bounswe2026group2/pull/298): `feat: add audio transcription pipeline for uploaded story media` - *Added transcript persistence and backend transcription flow for uploaded story audio.*
+- [PR #317](https://github.com/bounswe/bounswe2026group2/pull/317): `feat: add backend transcription preview endpoint for story audio` - *Added the preview endpoint used by the frontend transcription review flow.*
+- [PR #350](https://github.com/bounswe/bounswe2026group2/pull/350): `feat: accept optional transcripts on story audio uploads` - *Allowed reviewed transcript submission during audio upload and skipped unnecessary background transcription when transcript text was already provided.*
+- [PR #372](https://github.com/bounswe/bounswe2026group2/pull/372): `test: Add Playwright UAT for audio transcription review flow` - *Implemented deterministic Playwright coverage for `TC_MEDIA_2`.*
 
-**Conflict Resolution:**
-- Most conflicts I experienced were caused by fast-moving backend contracts around stories, profile fields, and transcription-related flows. I resolved these conflicts by rebasing frequently, updating schema/router/service layers together, and aligning the affected tests before merging. In practice, this helped prevent mismatches between migrations, API responses, and frontend expectations.
+**Conflict Resolution**
+- The main coordination challenge in the final milestone was keeping backend contracts aligned with frontend integration needs while multiple user-facing flows were being completed in parallel. This was especially visible in interaction APIs, notification behavior, dashboard/edit-profile integration, and transcription review. I resolved these issues by updating backend contracts quickly, addressing missing support such as optional transcript handling, and strengthening tests so integration problems could be caught earlier.
 
-**AI Transparency & Documentation:**
-- At the beginning of the term, I mainly used Antigravity as an AI coding assistant. In the later part of the term, I switched to Codex and used it mostly for debugging, review support, implementation assistance, and workflow acceleration.
-- I used these tools to speed up iteration, inspect edge cases, and refine implementations, but I still validated the final code and test behavior manually.
-- AI documentation / prompt log: 
+**AI Transparency & Documentation**
+- At the beginning of the semester, I mainly used **Antigravity**; later I switched to **OpenAI Codex** as my primary AI coding assistant.
+- I used these tools not only for debugging and review support, but also for generating implementation drafts, suggesting refactors, speeding up endpoint/service/test development, and exploring alternative solutions during backend development.
+- In addition to coding-oriented assistants, I also used **ChatGPT** for documentation-heavy tasks such as reporting, scenario writing, wording improvements, and structuring written deliverables.
+- Even when AI produced substantial implementation or writing assistance, I manually validated every change before merging or submitting it. This included checking logic correctness, adapting outputs to our project architecture, running or updating tests when needed, and making sure the final result matched the team’s intended behavior and quality expectations.
+- In short, AI significantly accelerated my development and documentation workflow, but all final code, documentation, and deliverables were manually reviewed and validated by me before being accepted.
+- The prompt list is available [here](https://github.com/bounswe/bounswe2026group2/wiki/Beyza-prompt-log).
 
 **Individual Testing Efforts:**
-- **Backend API and integration testing for story interactions:**
-  - [`backend/tests/integration/test_story_like_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_like_flow.py)
-  - [`backend/tests/integration/test_story_comment_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_comment_flow.py)
-  - [`backend/tests/integration/test_story_save_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_save_flow.py)
-- **Backend testing for notifications:**
-  - [`backend/tests/integration/test_story_notification_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_notification_flow.py)
-- **Backend testing for dashboard APIs:**
-  - [`backend/tests/api/test_user_dashboard_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_user_dashboard_api.py)
-- **Backend testing for transcription preview and transcription service behavior:**
-  - [`backend/tests/api/test_transcription_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_transcription_api.py)
-  - [`backend/tests/unit/test_transcription_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_transcription_service.py)
-- **Web UAT contributions:**
-  - [`frontend/tests/uat/media.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/media.spec.js) — audio transcription review UAT flow
-  - [`frontend/tests/uat/dashboard.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/dashboard.spec.js) — dashboard-related UAT work and stabilization
+- **Backend API Testing:**
+  - Added and updated API coverage in:
+    - [`backend/tests/api/test_story_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_story_api.py)
+    - [`backend/tests/api/test_user_dashboard_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_user_dashboard_api.py)
+    - [`backend/tests/api/test_transcription_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_transcription_api.py)
+    - [`backend/tests/api/test_auth_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_auth_api.py)
+
+- **Backend Integration Testing:**
+  - Added and updated integration coverage for interaction and media flows in:
+    - [`backend/tests/integration/test_story_like_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_like_flow.py)
+    - [`backend/tests/integration/test_story_comment_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_comment_flow.py)
+    - [`backend/tests/integration/test_story_save_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_save_flow.py)
+    - [`backend/tests/integration/test_story_notification_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_notification_flow.py)
+    - [`backend/tests/integration/test_story_recorded_media_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_recorded_media_flow.py)
+
+- **Backend Unit Testing:**
+  - Added and updated unit coverage for service-layer behavior in:
+    - [`backend/tests/unit/test_story_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_story_service.py)
+    - [`backend/tests/unit/test_transcription_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_transcription_service.py)
+    - [`backend/tests/unit/test_auth_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_auth_service.py)
+    - [`backend/tests/unit/test_schemas.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_schemas.py)
+
+- **UAT Contribution:**
+  - Implemented the Playwright acceptance test for transcription review in [`frontend/tests/uat/media.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/media.spec.js), covering `TC_MEDIA_2 — Audio Transcription Review Before Posting`.
 
 **Additional Information:**
-- I served as the **team communicator** during the project.
+- I served as the **team communicator** during the semester.
 - I was a **presenter in the first demo**.
-- I prepared **user-story-driven demo scenarios** for the second demo plan.
-- I was the **note-taker** for Weekly Meetings 1, 3, and 5.
-- I also contributed to several **lab reports** and documentation tasks during the term.
-- My work in the final milestone was concentrated on backend feature completeness, test coverage, and making the release behavior reliable for evaluation.
-
+- For the second demo plan, I prepared the **user-story-based presentation scenarios** used to shape the demo flow.
+- I was the **note-taker** for **Weekly Meeting 1** and **Weekly Meeting 5**.
+- I also contributed to project documentation by preparing several **lab reports** and other wiki/documentation artifacts during the semester.
 
 ## İbrahim İlter (Frontend)
 
