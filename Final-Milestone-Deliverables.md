@@ -147,7 +147,7 @@ The request assumes that the user has already authenticated and obtained a valid
 
 ```bash
 curl -X POST 'https://bounswe2026group2-backend.onrender.com/stories' \
-  -H 'Authorization: Bearer <ACCESS_TOKEN>'\
+  -H 'Authorization: Bearer <ACCESS_TOKEN>' \
   -H 'Content-Type: application/json' \
   -d '{
     "title": "Silk Road Across Anatolia",
@@ -177,7 +177,7 @@ curl -X POST 'https://bounswe2026group2-backend.onrender.com/stories' \
         "label": "Konya"
       }
     ]
-  }
+  }'
 ```
 
 **Response:**
@@ -233,19 +233,78 @@ curl -X POST 'https://bounswe2026group2-backend.onrender.com/stories' \
 
 #### Scenario 2
 
-**Endpoint:**  
+**Endpoint:** `GET /stories/search`
 
-**Scenario Description:**  
+**Scenario Description:** A user searches published stories by combining a general text query with tag filters and a historical date range in order to narrow discovery results to the most relevant matching stories.
 
 **Request:**
 
-    curl ...
+```bash
+curl -X GET \
+  'https://bounswe2026group2-backend.onrender.com/stories/search?place_name=Istanbul&tags=history&query_start=500&query_end=1500&query_precision=year'
+```
 
 **Response:**
 
+```json
+{
+  "stories": [
     {
-      
+      "id": "b64c1ce3-da74-49a6-af81-32582c569b11",
+      "title": "Silk Road Across Anatolia",
+      "summary": "A multi-location story about the Silk Road in Anatolia.",
+      "content": "This story traces a historical trade route through multiple cities in Anatolia and explains its role in cultural exchange.",
+      "tags": [
+        "istanbul",
+        "history",
+        "trade",
+        "anatolia",
+        "silk road",
+        "trade route",
+        "13th century",
+        "cultural exchange"
+      ],
+      "author": null,
+      "is_anonymous": true,
+      "place_name": "Istanbul",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "locations": [
+        {
+          "id": "708edf8c-d987-45f7-8c8b-74a70426ea06",
+          "latitude": 41.0082,
+          "longitude": 28.9784,
+          "label": "Istanbul",
+          "sort_order": 0
+        },
+        {
+          "id": "399cbfd2-a76e-4bac-b258-b5ab5209bc80",
+          "latitude": 39.9334,
+          "longitude": 32.8597,
+          "label": "Ankara",
+          "sort_order": 1
+        },
+        {
+          "id": "3452fb0c-d9b4-413e-a231-0838abb1b306",
+          "latitude": 37.8746,
+          "longitude": 32.4932,
+          "label": "Konya",
+          "sort_order": 2
+        }
+      ],
+      "date_start": "1200-01-01",
+      "date_end": "1300-12-31",
+      "date_precision": "year",
+      "date_label": "1200 - 1300",
+      "status": "published",
+      "visibility": "public",
+      "view_count": 0,
+      "created_at": "2026-05-16T10:27:15.102699Z"
     }
+  ],
+  "total": 1
+}
+```
 
 ---
 
@@ -414,5 +473,4 @@ The detailed individual contribution reports for all team members, including res
 ---
 * Deployed Web App: https://localhistorymap.app/
 * Mobile Release: https://github.com/bounswe/bounswe2026group2/releases/tag/final-milestone
-
 
