@@ -208,7 +208,8 @@
 **Responsibilities (Final Milestone):**
 - Backend feature delivery: Google OAuth integration, story view counts, timeline API, and search infrastructure (fuzzy / semantic search).
 - Transcription service reliability: Whisper OOM fix and full migration to the OpenAI Whisper API.
-- DevOps: CI/CD release workflow, CI job-ordering fixes, Playwright UAT infrastructure, Appium mobile E2E, and developer tooling (`localrun.sh`).
+- DevOps: CI/CD release and test workflow design, CI job-ordering fixes, and developer tooling (`localrun.sh`).
+- **Team testing lead**: built the shared automated testing infrastructure — CI test jobs, JUnit report generation, UAT/E2E/Appium skeletons — that the whole team used to implement and run their test scenarios.
 - Documentation: API docs, wiki architecture and deployment pages, `.env.example` updates.
 
 ---

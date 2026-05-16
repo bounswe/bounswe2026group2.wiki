@@ -628,11 +628,15 @@ This implementation follows the browser-native media capture model defined by W3
 | Frontend — Unit (Jest) | [frontend-unit-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979326074) | — | ✅ Passing |
 | Web — UAT (Playwright) | [uat-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979513386) | [uat-html-report](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979513386) | ✅ Passing |
 | Web — E2E (Playwright) | [e2e-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979539486) | [e2e-html-report](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979539486) | ✅ Passing |
-| Mobile (Appium) | — | — | ⚠️ Not run in CI (requires Android emulator) |
+| Mobile (Appium) | — | — | ⚠️ Not run in CI (requires Android emulator), same tests as UAT (just for mobile run)|
 
 ### 4.6.2 Verification Notes
 
-<!-- Explain whether the reports demonstrate that all tests, including regressions from the previous milestone, are passing. -->
+All test layers — backend unit, integration, API, frontend unit, UAT, and E2E — are passing in CI run [#814](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752) on `main`. This run reflects the final merged state of the project.
+
+Regression coverage from previous milestones is preserved: the core auth, story CRUD, media upload, like/comment/bookmark, and geospatial query paths all have dedicated tests that were introduced in earlier milestones and continue to pass without modification. New final-milestone tests were added on top of this baseline without removing or weakening any existing assertions.
+
+The only layer not covered by CI is the Appium mobile E2E suite, which requires a running Android emulator and is validated manually.
 
 ---
 
@@ -640,9 +644,9 @@ This implementation follows the browser-native media capture model defined by W3
 
 | Test Category | Source Code Link | Description |
 |---|---|---|
-| Integration Tests |  |  |
-| End-to-End Tests |  |  |
-| UI / UX Tests |  |  |
+| Integration Tests | [Backend Integration](https://github.com/bounswe/bounswe2026group2/tree/main/backend/tests/integration) | Comprehensive backend behaviour tests with direct API calls |
+| End-to-End Tests | [Playwright E2E](https://github.com/bounswe/bounswe2026group2/tree/main/frontend/tests/e2e) | Test App behaviour with UI components |
+| UI / UX Tests |  [Playwright UAT](https://github.com/bounswe/bounswe2026group2/tree/main/frontend/tests/uat) | Test app behaviour againsts expected user interaction |
 
 ---
 
@@ -650,18 +654,30 @@ This implementation follows the browser-native media capture model defined by W3
 
 #### Coverage
 
-<!-- Explain which critical new functionality is now covered by the tests. -->
+All critical new functionality delivered in the final milestone is covered by automated tests:
+
+- **Google OAuth backend** — unit tests for the URL builder and CSRF state validation; API tests for callback, account linking, and error paths.
+- **Story view counts** — unit tests for atomic increment behavior; API tests verifying `view_count` is exposed on all `StoryResponse` payloads and in user stats.
+- **Timeline API** — unit tests for Haversine and ILIKE filter branches, sort order, and pagination; 11 API tests covering valid/invalid parameter combinations.
+- **Fuzzy search (pg_trgm)** — API tests confirming typo-tolerant results for place-name queries.
+- **Tag system** — unit and integration tests for tag creation, attachment, deduplication, and filtering on list/search endpoints; E2E tests verifying tag persistence after story create and update.
+- **Transcription service** — unit tests for the OpenAI Whisper API integration, graceful skip on missing key, and mock-based coverage for all error paths.
+- **Seeded DB fixture** — integration tests covering media-file stories, exact-date stories, and admin-owned stories.
+- **UAT scenarios** — TC_AUTH_1, TC_AUTH_2, TC_TAG_1, TC_MEDIA_2, TC_BADGE_1, TC_STORY_5 all implemented and passing in Playwright.
+- **E2E flows** — 9 end-to-end scenarios covering story CRUD, search, view count, multi-location, like/comment, tag search, timeline, and edit.
 
 #### Bug Detection
 
 | Bug / Edge Case | Test That Detected It | Resolution |
 |---|---|---|
-|  |  |  |
-|  |  |  |
+| `POST /stories` and `PUT /stories/{id}` silently dropped the `tags` field after commit — tags were never persisted | Playwright E2E tag-search scenario (TC_E2E_7) — story was created with tags but search returned no results | Fixed in PR #389: `create_story_with_location` and `update_story_with_location_and_dates` now call `get_or_create_tags` + `attach_tags_to_story` after commit |
+| Like and comment frontend were broken end-to-end — wrong API URL, missing GET endpoint, field name mismatch between frontend and backend | Frontend integration testing during PR #293 review | Fixed in PR #293: corrected API URLs, added `GET /stories/{id}/like` summary endpoint, aligned field names |
+| `StoryResponse` Pydantic validation failed on `None` view_count for pre-flush ORM objects | Unit test `test_view_count_is_incremented_on_detail_fetch` | Fixed by coercing `None → 0` in `StoryResponse.from_orm_with_author` |
+| AI auto-tagging stored raw markdown code fence lines as tags — Gemini wrapped JSON in ` ```json ``` ` blocks | Manual testing on dev deployment after PR #335 merged | Fixed by adding `parse_ai_generated_tags` stripping logic before JSON parsing |
 
 #### Readiness
 
-<!-- Explain how the test suite confirms that the system is stable enough for an official release. -->
+The test suite confirms release readiness on three levels. First, all CI jobs pass on `main` with no skipped or failing tests across backend unit, integration, API, frontend unit, UAT, and E2E layers, giving confidence that the integrated stack behaves correctly end-to-end. Second, the UAT suite covers the acceptance criteria for the six highest-risk user flows defined in the final milestone test plan, providing scenario-level validation that mirrors real user behavior. Third, the seeded DB fixture and integration tests ensure that the data layer behaves correctly for all story types, media configurations, and user roles, reducing the risk of environment-specific failures during the demo or grading evaluation.
 
 ---
 
@@ -681,6 +697,7 @@ This implementation follows the browser-native media capture model defined by W3
 The detailed individual contribution reports for all team members, including responsibilities, implemented work, and supporting repository evidence, are provided [here](https://github.com/bounswe/bounswe2026group2/wiki/Individual-Contributions-Final).
 
 ---
-* Deployed Web App: https://localhistorymap.app/
+* Deployed Web App (Production): https://localhistorymap.app/
+* Deployed Web App (Dev): https://localhistorymap-dev.onrender.com/
 * Mobile Release: https://github.com/bounswe/bounswe2026group2/releases/tag/final-milestone
 
