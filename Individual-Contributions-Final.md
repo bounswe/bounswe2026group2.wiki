@@ -205,6 +205,105 @@
 
 ## Muhammed Mustafa Öztürkmen (Backend, DevOps)
 
+**Responsibilities (Final Milestone):**
+- Backend feature delivery: Google OAuth integration, story view counts, timeline API, and search infrastructure (fuzzy / semantic search).
+- Transcription service reliability: Whisper OOM fix and full migration to the OpenAI Whisper API.
+- DevOps: CI/CD release workflow, CI job-ordering fixes, Playwright UAT infrastructure, Appium mobile E2E, and developer tooling (`localrun.sh`).
+- Documentation: API docs, wiki architecture and deployment pages, `.env.example` updates.
+
+---
+
+**Main Contributions (Final Milestone):**
+
+1. **Google OAuth Backend Integration**: Implemented the full OAuth flow — login redirect, callback token exchange, CSRF state-cookie validation, and email-based account linking — with unit and API tests.
+
+2. **Search Infrastructure and Core Backend Features**: Added fuzzy/typo-tolerant place-name search via `pg_trgm`, story view-count tracking with atomic DB increment and user-stats aggregation, and the `GET /stories/timeline` endpoint with location filtering and historical-date ordering.
+
+3. **Transcription Service Reliability**: Fixed the Whisper OOM crash on Render with a per-request load/del + semaphore pattern, then migrated fully to the OpenAI Whisper API to eliminate the local model.
+
+4. **DevOps, CI/CD, and Testing Infrastructure**: Built the `release.yml` release workflow, fixed CI job ordering and added a parallel UAT job, established the Playwright UAT skeleton and TC_AUTH_2 + Appium mobile E2E tests, delivered a 9-scenario Playwright E2E suite with a tag-persistence bug fix, and updated technical documentation and wiki pages.
+
+---
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+- [Issue #238](https://github.com/bounswe/bounswe2026group2/issues/238): Backend: Google OAuth Integration — implemented the full OAuth flow including CSRF state-cookie validation and email-based account linking (closed by [PR #286](https://github.com/bounswe/bounswe2026group2/pull/286)).
+- [Issue #345](https://github.com/bounswe/bounswe2026group2/issues/345): Enhancement: fuzzy/typo-tolerant place name search using pg_trgm — added trigram similarity ranking so queries like "istanubl" match Istanbul (closed by [PR #359](https://github.com/bounswe/bounswe2026group2/pull/359)).
+- [Issue #300](https://github.com/bounswe/bounswe2026group2/issues/300): Backend: Timeline View API — designed and implemented the `GET /stories/timeline` endpoint with location-based filtering, historical-date ordering, and pagination (closed by [PR #354](https://github.com/bounswe/bounswe2026group2/pull/354)).
+
+**Non-Code-Related:**
+- [Issue #269](https://github.com/bounswe/bounswe2026group2/issues/269): Prepare Lab 9 Acceptance Test Cases — defined and documented the acceptance test scenarios for the final milestone, establishing the test structure used across the team.
+- [Issue #252](https://github.com/bounswe/bounswe2026group2/issues/252): DevOps: Update Technical Documentation & Wiki — updated API docs (Swagger descriptions), `.env.example`, and added wiki pages for architecture and deployment (closed by [PR #379](https://github.com/bounswe/bounswe2026group2/pull/379)).
+- [Issue #270](https://github.com/bounswe/bounswe2026group2/issues/270): Write Acceptance Test Scenario: TC_AUTH_2 — Google OAuth Login — authored the acceptance test scenario specification for the Google OAuth login flow.
+
+---
+
+**Pull Requests:**
+- [PR #253](https://github.com/bounswe/bounswe2026group2/pull/253): `feature: accept audio/webm MIME type for live recorded audio` — enabled browser-recorded audio uploads by supporting the `audio/webm` MIME type.
+- [PR #257](https://github.com/bounswe/bounswe2026group2/pull/257): `test: add unit tests for video/webm recording upload` — added unit tests covering the new `video/webm` MIME type path.
+- [PR #264](https://github.com/bounswe/bounswe2026group2/pull/264): `test: add integration tests for recorded media story flow` — end-to-end integration coverage for the recorded media upload and story flow.
+- [PR #280](https://github.com/bounswe/bounswe2026group2/pull/280): `chore: enhance localrun.sh` — port-conflict detection, `.env` bootstrap, Docker race-condition fix, and graceful shutdown.
+- [PR #285](https://github.com/bounswe/bounswe2026group2/pull/285): `ci: fix job order and add parallel UAT job` — moved API tests before integration tests in CI and added a parallel UAT job (closes [#281](https://github.com/bounswe/bounswe2026group2/issues/281)).
+- [PR #286](https://github.com/bounswe/bounswe2026group2/pull/286): `feat: add Google OAuth login and registration` — full OAuth backend with CSRF state-cookie protection and account linking (closes [#238](https://github.com/bounswe/bounswe2026group2/issues/238)).
+- [PR #292](https://github.com/bounswe/bounswe2026group2/pull/292): `test: add Playwright UAT skeleton with TC_AUTH_1` — established the UAT test infrastructure used by the whole team, with TC_AUTH_1 passing in CI (closes [#282](https://github.com/bounswe/bounswe2026group2/issues/282)).
+- [PR #312](https://github.com/bounswe/bounswe2026group2/pull/312): `ci: add release workflow for final milestone packaging` — `release.yml` composing CI → deploy → GitHub Release with JUnit-based test-result body (closes [#283](https://github.com/bounswe/bounswe2026group2/issues/283)).
+- [PR #351](https://github.com/bounswe/bounswe2026group2/pull/351): `fix: unload Whisper model after each transcription to free memory` — per-request load/del and semaphore to prevent concurrent model instances and OOM restarts.
+- [PR #353](https://github.com/bounswe/bounswe2026group2/pull/353): `feat: add story view count` — atomic increment on detail fetch, exposed on all `StoryResponse` payloads and user stats (closes [#346](https://github.com/bounswe/bounswe2026group2/issues/346)).
+- [PR #354](https://github.com/bounswe/bounswe2026group2/pull/354): `feat: add GET /stories/timeline endpoint` — chronological story feed with Haversine or ILIKE filter, `date_start ASC NULLS LAST` ordering, and `limit`/`offset` pagination (closes [#300](https://github.com/bounswe/bounswe2026group2/issues/300)).
+- [PR #359](https://github.com/bounswe/bounswe2026group2/pull/359): `feat: fuzzy/typo-tolerant place name search using pg_trgm` — trigram similarity ranking for typo-tolerant search results (closes [#345](https://github.com/bounswe/bounswe2026group2/issues/345)).
+- [PR #362](https://github.com/bounswe/bounswe2026group2/pull/362): `test: implement TC_AUTH_1 & TC_AUTH_2 (Playwright UAT + Appium mobile E2E)` — Google OAuth UAT and both auth scenarios as Appium mobile specs; established the `page.evaluate()` OAuth mock pattern used by the team (closes [#302](https://github.com/bounswe/bounswe2026group2/issues/302), [#321](https://github.com/bounswe/bounswe2026group2/issues/321)).
+- [PR #364](https://github.com/bounswe/bounswe2026group2/pull/364): `imp: replace faster-whisper with OpenAI Whisper API` — removed local model entirely; async `httpx` call to OpenAI, graceful skip when key unset (closes [#249](https://github.com/bounswe/bounswe2026group2/issues/249)).
+- [PR #377](https://github.com/bounswe/bounswe2026group2/pull/377): `imp: UI/UX enhancements for map, story create, and story detail` — visual bug fixes and usability improvements across map, story creation, and detail pages (closes [#248](https://github.com/bounswe/bounswe2026group2/issues/248)).
+- [PR #378](https://github.com/bounswe/bounswe2026group2/pull/378): `test: extend seeded_db with media file, DATE story, and admin story` — richer fixture covering media files, exact-date stories, and admin-owned stories, with 3 new integration tests (closes [#224](https://github.com/bounswe/bounswe2026group2/issues/224)).
+- [PR #379](https://github.com/bounswe/bounswe2026group2/pull/379): `docs: update API docs and add wiki architecture and deployment pages` — expanded Swagger descriptions, updated `.env.example`, and added architecture and deployment wiki pages (closes [#252](https://github.com/bounswe/bounswe2026group2/issues/252)).
+- [PR #389](https://github.com/bounswe/bounswe2026group2/pull/389): `test: Playwright E2E suite + fix tag persistence on story create/update` — 9 Playwright E2E scenarios covering core flows (story CRUD, search, view count, multi-location, like, comment, tag search, timeline, edit), a dedicated `playwright.e2e.config.js`, full `e2e` CI job wiring, and a backend bug fix for silent tag drops on `POST`/`PUT /stories`.
+
+---
+
+**Conflict Resolution**
+- The main conflicts I encountered were Alembic migration ordering: multiple backend PRs landing in parallel each added a migration, which caused duplicate-head failures when two revisions pointed to the same parent (`alembic upgrade head` fails with "Multiple head revisions"). I resolved these by running `alembic heads` locally before pushing any new migration and adding empty merge migrations when needed. I also flagged the PR #337/PR #339 dual-head issue during code review so the author could fix it before merge. For the OAuth backend work, coordinating the CSRF state-cookie pattern with the frontend callback page required close communication to keep the token handoff consistent.
+
+---
+
+**AI Transparency & Documentation**
+- I used **Claude (Anthropic)** as my primary coding assistant throughout the final milestone, for implementation drafts, debugging, test generation, and reviewing my own diffs before opening PRs. I also used it for documentation tasks such as wiki page structuring, API description writing, and report drafting.
+- Every AI-generated output was manually reviewed, validated against the project architecture, and tested locally before being committed or merged.
+- My prompts can be found [here](https://github.com/bounswe/bounswe2026group2/wiki/Mustafa-Prompt-Log).
+
+---
+
+**Individual Testing Efforts:**
+
+- **Playwright UAT:**
+  - Established the Playwright UAT infrastructure (Jest-independent config, CI job, JUnit output) in [`frontend/tests/uat/`](https://github.com/bounswe/bounswe2026group2/tree/main/frontend/tests/uat/) ([PR #292](https://github.com/bounswe/bounswe2026group2/pull/292)), which the whole team used for their UAT scenarios.
+  - Authored TC_AUTH_1 (register → login → map) and TC_AUTH_2 (Google OAuth login) in [`frontend/tests/uat/auth.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/auth.spec.js) ([PR #362](https://github.com/bounswe/bounswe2026group2/pull/362)). Established the `page.evaluate()` OAuth redirect-mock pattern adopted by teammates.
+
+- **Playwright E2E:**
+  - Built the full `e2e` CI job and 9 end-to-end scenarios in [`frontend/tests/e2e/story-flows.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/e2e/story-flows.spec.js) covering story CRUD, search, view count, multi-location, like/comment, tag search, timeline, and edit flows ([PR #389](https://github.com/bounswe/bounswe2026group2/pull/389)).
+
+- **Appium Mobile E2E:**
+  - Authored TC_AUTH_1 and TC_AUTH_2 Appium/WebdriverIO specs in [`frontend/tests/mobile-e2e/specs/auth.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/mobile-e2e/specs/auth.spec.js) ([PR #362](https://github.com/bounswe/bounswe2026group2/pull/362)).
+
+- **Backend Unit and API Testing:**
+  - Added unit and API tests for the Google OAuth URL builder and CSRF state validation ([PR #286](https://github.com/bounswe/bounswe2026group2/pull/286)).
+  - Added `TestGetTimelineStoriesService` (8 unit tests) and `TestTimelineStoriesAPI` (11 API tests) for the timeline endpoint ([PR #354](https://github.com/bounswe/bounswe2026group2/pull/354)).
+  - Updated `TestGetStoryDetailByIdService` and dashboard API tests to cover view-count increment and aggregation behavior ([PR #353](https://github.com/bounswe/bounswe2026group2/pull/353)).
+  - Updated `test_transcription_service.py` mock patch paths after the OpenAI Whisper API migration ([PR #364](https://github.com/bounswe/bounswe2026group2/pull/364)).
+
+- **Backend Integration Testing:**
+  - Extended the `seeded_db` fixture and added 3 integration tests (`test_story_detail_includes_seeded_media_file`, `test_date_precision_story_retrievable`, `test_admin_story_appears_in_public_listing`) in [`backend/tests/integration/`](https://github.com/bounswe/bounswe2026group2/tree/main/backend/tests/integration/) ([PR #378](https://github.com/bounswe/bounswe2026group2/pull/378)).
+  - Added integration tests for the recorded media story flow ([PR #264](https://github.com/bounswe/bounswe2026group2/pull/264)).
+
+---
+
+**Additional Information:**
+- Served as **app controller** during the final demo — shared the live screen of both the web and mobile versions of the application while teammates presented.
+- Acted as **code reviewer** across the milestone, covering backend feature PRs (like/comment/bookmark APIs, dashboard, anonymous story sharing, audio transcription pipeline, multi-location story support, gamification badges, tag filtering & discovery, semantic search), frontend PRs (general UI/UX pass, Appium mobile E2E skeleton), and the final dev → main release merge. Provided multi-round feedback on several PRs, identifying blockers and requesting targeted fixes before approval.
+- Served as the primary **server on-call** throughout the milestone — monitored the Render deployment continuously and was first to identify and resolve production incidents as they surfaced, including Alembic multiple-head crashes blocking deploys and the Whisper model memory spikes causing repeated backend restarts.
+- Investigated and evaluated external services for the team: researched Gemini API parameters for AI auto-tagging (discovered and fixed the markdown-fence parsing bug in auto-tag output) and the OpenAI Whisper API as a Render-compatible transcription backend, providing the technical foundation for both integrations.
+- Contributed to project documentation through weekly meeting notes, lab reports, and customer meeting write-ups during the semester.
+
 
 ## Enes Hamza Üstün (Frontend)
 
