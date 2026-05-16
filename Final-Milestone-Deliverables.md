@@ -120,11 +120,7 @@ Group Number: 2
 
 ## 4.2 Status of Requirements
 
-| Requirement | Status | Evidence |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+Refer to [this page](https://github.com/bounswe/bounswe2026group2/wiki/Final-Status-of-Requirements).
 
 ---
 
