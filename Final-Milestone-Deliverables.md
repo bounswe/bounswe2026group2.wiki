@@ -548,6 +548,12 @@ curl --get 'https://bounswe2026group2-backend.onrender.com/stories/nearby' \
 | Web Application | Story Creation Media and Visibility Controls | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-creation-media-and-visibility-controls) | Shows media upload, in-browser recording options, and anonymous sharing controls. |
 | Web Application | Story Detail and Interaction View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#story-detail-and-interaction-view) | Shows the story detail page together with interaction features such as like, save, report, tags, and comments. |
 | Web Application | Search Filter Panel | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#search-filter-panel) | Shows the advanced filtering interface with year-range, distance, and tag-based discovery controls. |
+| Mobile Application | Map Discovery View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--map-discovery-view) | Shows the main map view on mobile with story markers and the recent stories panel. |
+| Mobile Application | Multi-Location Story on Map | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--multi-location-story-on-map) | Shows a multi-location story with numbered pins across multiple coordinates on the mobile map. |
+| Mobile Application | Story Detail View | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--story-detail-view) | Shows the story detail page on mobile including tags, like button, and story content. |
+| Mobile Application | Story Creation Form | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--story-creation-form) | Shows the story creation interface on mobile with title, content, and location selection. |
+| Mobile Application | Profile and Dashboard | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--profile-and-dashboard) | Shows the user profile page on mobile with activity stats (stories, comments, likes, views) and badges. |
+| Mobile Application | Saved Stories | [View Screenshot](https://github.com/bounswe/bounswe2026group2/wiki/Final-UI-Screenshots#mobile--saved-stories) | Shows the saved/bookmarked stories list on mobile. |
 
 ---
 
