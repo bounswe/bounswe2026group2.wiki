@@ -128,6 +128,16 @@ Overall, the project was successful, but an earlier “integration-first + test-
 | Enes Hamza Üstün | 2026-05-07 | Completed end-to-end frontend-backend integration for likes/comments and updated tests for story interaction reliability. | Issue #226, PR #293, commit `f1468c2` | Merged / Completed |
 | Enes Hamza Üstün | 2026-04-24 | Implemented comment logic in story detail page, removed dummy behavior, and added unit tests. | Issue #226, PR #263, commit `db1c5fd` | Merged / Completed |
 | Enes Hamza Üstün | 2026-04-23 | Implemented like button UI and added unit tests after refactoring related logic for maintainability. | Issue #212, PR #258, commits `863eb4c`, `c9753bb` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-12 | Replaced local faster-whisper with the OpenAI Whisper API, eliminating Render OOM restarts and enabling graceful skip when the API key is unset. | Issue #249, PR #364, commits `04c870b`, merge `ae06fb6` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-12 | Delivered the Playwright E2E suite (9 scenarios covering core flows) and fixed the backend tag-persistence bug discovered during testing where POST/PUT /stories silently dropped tags. | PR #389, commits `a4d3b6f`, merge `fbc40df` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-11 | Implemented fuzzy/typo-tolerant place-name search using pg_trgm trigram indexing and similarity ranking. | Issue #345, PR #359, commits `3f3f724`, merge `fe456cf` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-11 | Implemented story view-count tracking with atomic DB increment on detail fetch, exposed on all StoryResponse payloads and user stats aggregation. | Issue #346, PR #353, commits `a4122f9`, merge `d9b1aad` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-11 | Implemented the GET /stories/timeline endpoint with Haversine/ILIKE location filtering, date_start ASC ordering, and limit/offset pagination. | Issue #300, PR #354, commits `1fe3b7d`, merge `22b0815` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-11 | Fixed Whisper OOM crash on Render by removing lru_cache and adding per-request model load/del with a threading.Semaphore(1) to prevent concurrent model instances. | PR #351, commits `b367c02`, merge `2894a8c` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-10 | Implemented full Google OAuth backend — login redirect, callback token exchange, CSRF state-cookie validation, account linking by email — with unit and API tests. | Issue #238, PR #286, commits `4b80762`, merge `2409e0c` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-11 | Built the release.yml CI/CD workflow composing CI + deploy and publishing a GitHub Release with JUnit-based test-result summaries. | Issue #283, PR #312, commits `9c14abe`, merge `2fda12c` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-04 | Fixed CI job ordering (API before integration) and added a parallel UAT job to the pipeline. | Issue #281, PR #285, commits `c010831`, merge `79eb555` | Merged / Completed |
+| Muhammed Mustafa Öztürkmen | 2026-05-12 | Extended the seeded_db fixture with a media-file story, a DATE-precision story, and an admin-owned story; added 3 new integration tests. | Issue #224, PR #378, commits `adcd4bd`, merge `fb1aa8a` | Merged / Completed |
 ---
 
 ## 4.2 Status of Requirements
@@ -608,11 +618,17 @@ This implementation follows the browser-native media capture model defined by W3
 
 ### 4.6.1 Test Execution Summary
 
+> Reports are from CI run [#814](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752) on `main` (2026-05-13).
+
 | Layer | XML Report | HTML Report | Status |
 |---|---|---|---|
-| Backend API |  |  |  |
-| Web Application |  |  |  |
-| Mobile Application |  |  |  |
+| Backend — Unit | [backend-unit-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979346265) | — | ✅ Passing |
+| Backend — Integration | [backend-integration-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979447385) | — | ✅ Passing |
+| Backend — API | [backend-api-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979391714) | — | ✅ Passing |
+| Frontend — Unit (Jest) | [frontend-unit-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979326074) | — | ✅ Passing |
+| Web — UAT (Playwright) | [uat-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979513386) | [uat-html-report](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979513386) | ✅ Passing |
+| Web — E2E (Playwright) | [e2e-test-reports](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979539486) | [e2e-html-report](https://github.com/bounswe/bounswe2026group2/actions/runs/25820842752/artifacts/6979539486) | ✅ Passing |
+| Mobile (Appium) | — | — | ⚠️ Not run in CI (requires Android emulator) |
 
 ### 4.6.2 Verification Notes
 
