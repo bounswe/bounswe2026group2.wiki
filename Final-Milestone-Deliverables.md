@@ -56,3 +56,8 @@ Group Number: 2
 * Mobile Release: https://github.com/bounswe/bounswe2026group2/releases/tag/final-milestone
 
 # 3. Project Review
+
+# 5. Individual Contributions
+
+See the full breakdown on the [Individual Contributions](https://github.com/bounswe/bounswe2026group2/wiki/Individual-Contributions-Final) page.
+
