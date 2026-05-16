@@ -113,10 +113,7 @@
   3. [PR #229](https://github.com/bounswe/bounswe2026group2/issues/229) — Implement Admin Moderation Panel: Created an admin-only moderation dashboard with report queue display, story deletion, user restriction, and report dismissal capabilities.
 
   **Non-Code-Related:**
-  1. [Issue #273](https://github.com/bounswe/bounswe2026group2/issues/273) — Write Acceptance Test Scenario: TC_TAG_2: Documented full acceptance test steps for TC_TAG_2 in the wiki including preconditions, test data.
-  2. [Issue #306](https://github.com/bounswe/bounswe2026group2/issues/306) — UAT: Implement TC_TAG_2 (Playwright): Wrote a Playwright automated test verifying that AI-generated tags appear on the story detail page
-  after story creation, running headlessly in CI.
-  3. [Issue #228](https://github.com/bounswe/bounswe2026group2/issues/228) — Implement Reporting UI: Designed and implemented the reporting modal with six reason options and toast notifications for authenticated users on story detail pages and map popups.
+  1. [Issue #228](https://github.com/bounswe/bounswe2026group2/issues/228) — Implement Reporting UI: Designed and implemented the reporting modal with three reason options and toast notifications for authenticated users on story detail pages and map popups.
 
   ---
   **Pull Requests:**
