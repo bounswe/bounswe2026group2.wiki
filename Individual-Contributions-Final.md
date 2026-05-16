@@ -66,7 +66,96 @@
 
 
 
-## Furkan Kaan Biçer (Backend, DevOps)
+## Furkan Kaan Biçer (Backend)
+
+**Responsibilities (Final Milestone):**
+
+- Backend development for story moderation, reporting, admin review, story removal, and user restriction flows.
+- Backend implementation of keyword tagging, AI-assisted tagging, tag search, semantic story search, and server-side filtering features.
+- Backend support for observability and release readiness through logging/monitoring integration and admin service separation.
+- Backend/API/unit/integration testing and UAT support for tagging and story discovery flows.
+
+**Main Contributions (Final Milestone):**
+
+1. **Moderation, Reporting & Admin Backend Completion**: Implemented story report APIs, admin report review endpoints, story soft-delete/removal support, moderation logic, and user restriction behavior to support safer content management.
+2. **Tagging & Search Backend Delivery**: Built the keyword tagging backend, integrated AI-assisted tagging with fallback behavior, added tag persistence and tag response support, and extended story listing/search endpoints with tag-based and semantic search capabilities.
+3. **Server-Side Filtering & Discovery Improvements**: Added tag parameters to story search/nearby flows, implemented relevance ranking and hybrid search behavior, and updated API contracts, schemas, migrations, and tests for story discovery features.
+4. **Logging, Monitoring & Service Stabilization**: Integrated structured logging across backend layers, added monitoring documentation, separated admin service logic, and strengthened test coverage for final milestone release readiness.
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+
+- [Issue/PR #297](https://github.com/bounswe/bounswe2026group2/pull/297): Moderation Logic - *Integrated moderation behavior into the reporting flow, including soft-delete handling and report-state updates.*
+- [Issue/PR #335](https://github.com/bounswe/bounswe2026group2/pull/335): AI Tagging - *Implemented AI-assisted story tagging, Gemini SDK integration, fallback logic, tag persistence, and related API/unit/integration tests.*
+- [Issue/PR #360](https://github.com/bounswe/bounswe2026group2/pull/360): Semantic Search for Stories - *Extended story search with semantic/hybrid search behavior, typo-tolerance support, updated API contracts, and test coverage.*
+
+**Non-Code-Related:**
+
+- [Issue/PR #369](https://github.com/bounswe/bounswe2026group2/pull/369): Log Monitoring - *Prepared monitoring and logging documentation in `docs/wiki/monitoring-and-logs.md` and supported release observability.*
+- [Issue/PR #375](https://github.com/bounswe/bounswe2026group2/pull/375): UAT Keyword Tagging - *Contributed to final milestone QA by implementing Playwright UAT coverage for keyword tagging.*
+- [Issue/PR #382](https://github.com/bounswe/bounswe2026group2/pull/382): TC_TAG_1 Keyword Tagging - *Added mobile/Appium-oriented test support for the keyword tagging scenario.*
+
+**Pull Requests:**
+
+- [PR #294](https://github.com/bounswe/bounswe2026group2/pull/294): `feat: report api` - *Implemented story report API endpoints, enums, migrations, and service logic.*
+- [PR #295](https://github.com/bounswe/bounswe2026group2/pull/295): `feat: review report api` - *Implemented admin report listing/filtering and report status update endpoints with comprehensive tests.*
+- [PR #296](https://github.com/bounswe/bounswe2026group2/pull/296): `feat: admin remove story api` - *Added admin-side story removal/soft-delete backend support with unit and integration tests.*
+- [PR #297](https://github.com/bounswe/bounswe2026group2/pull/297): `feat: moderation logic` - *Integrated moderation logic into the report system and added missing integration coverage.*
+- [PR #332](https://github.com/bounswe/bounswe2026group2/pull/332): `feat: keyword_tagging` - *Added keyword tag schema/model/service support, tag normalization, DB integration, response fields, and tests.*
+- [PR #335](https://github.com/bounswe/bounswe2026group2/pull/335): `feat: ai-tagging` - *Integrated AI-assisted tagging, fallback behavior, Gemini SDK support, background task handling, and test updates.*
+- [PR #357](https://github.com/bounswe/bounswe2026group2/pull/357): `feat: tag-search` - *Added tag search/filter support, relevance ranking, tag filter indexes, endpoint descriptions, and tests.*
+- [PR #360](https://github.com/bounswe/bounswe2026group2/pull/360): `feat: semantic-search-for-stories` - *Implemented semantic/hybrid story search behavior, typo mismatch handling, API contract updates, and test coverage.*
+- [PR #369](https://github.com/bounswe/bounswe2026group2/pull/369): `feat: log-monitoring` - *Integrated logging mechanisms across layers, revised config settings, added logging tests, and updated monitoring documentation.*
+- [PR #371](https://github.com/bounswe/bounswe2026group2/pull/371): `chore: separate admin service` - *Refactored admin logic into a dedicated service layer and updated related schemas/tests.*
+- [PR #375](https://github.com/bounswe/bounswe2026group2/pull/375): `test: uat-keyword-tagging` - *Added Playwright UAT coverage for TC_TAG_1 keyword tagging.*
+- [PR #380](https://github.com/bounswe/bounswe2026group2/pull/380): `feat: serverside-filtering` - *Added tag parameters to search/nearby APIs and updated service, unit, API, and integration tests.*
+- [PR #382](https://github.com/bounswe/bounswe2026group2/pull/382): `test: tc-tag-1-keyword-tagging` - *Added Appium/mobile E2E coverage for the keyword tagging scenario.*
+- [PR #388](https://github.com/bounswe/bounswe2026group2/pull/388): `feat: restrict-user` - *Implemented backend support for restricting users, including service integration and UAT/test fixes.*
+
+**Conflict Resolution**
+
+- The main coordination challenge in the final milestone was keeping backend search, tagging, moderation, and admin contracts aligned with frontend and QA expectations while multiple story-related flows were evolving in parallel. I resolved these issues by updating backend schemas and endpoints quickly, separating admin service logic where needed, adding missing migrations and indexes, and strengthening API/unit/integration/UAT coverage so regressions could be caught earlier.
+
+**AI Transparency & Documentation**
+
+- During the final milestone, I used AI coding assistants, primarily OpenAI Codex, to accelerate backend implementation, debugging, test generation, and refactoring work. I used AI support for drafting service logic, exploring alternative API designs, identifying test gaps, and improving documentation wording.
+- I also used ChatGPT/Codex-style assistance for documentation-heavy tasks such as monitoring notes, milestone reporting, scenario wording, and contribution summaries. Even when AI helped produce implementation drafts or written content, I manually reviewed and validated the final changes before merging or submitting them. This included checking project architecture compatibility, reviewing logic correctness, updating tests, and ensuring the final behavior matched the intended backend contract.
+- In short, AI significantly accelerated my development and documentation workflow, but all final code, tests, documentation, and deliverables were manually reviewed and validated by me before being accepted.
+
+**Individual Testing Efforts:**
+
+- **Backend API Testing:**
+  - Added and updated API coverage in:
+    - [`backend/tests/api/test_story_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_story_api.py)
+    - [`backend/tests/api/test_admin_routing_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_admin_routing_api.py)
+
+- **Backend Integration Testing:**
+  - Added and updated integration coverage in:
+    - [`backend/tests/integration/test_story_report_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_report_flow.py)
+    - [`backend/tests/integration/test_admin_reports_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_admin_reports_api.py)
+    - [`backend/tests/integration/test_admin_remove_story_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_admin_remove_story_api.py)
+    - [`backend/tests/integration/test_admin_user_restriction_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_admin_user_restriction_api.py)
+    - [`backend/tests/integration/test_story_tag_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_tag_flow.py)
+    - [`backend/tests/integration/test_story_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_flow.py)
+    - [`backend/tests/integration/test_story_recorded_media_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_recorded_media_flow.py)
+
+- **Backend Unit Testing:**
+  - Added and updated unit coverage in:
+    - [`backend/tests/unit/test_story_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_story_service.py)
+    - [`backend/tests/unit/test_report_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_report_service.py)
+    - [`backend/tests/unit/test_admin_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_admin_service.py)
+    - [`backend/tests/unit/test_ai_tagging_system.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_ai_tagging_system.py)
+    - [`backend/tests/unit/test_logging_config.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_logging_config.py)
+    - [`backend/tests/unit/test_transcription_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_transcription_service.py)
+
+- **UAT / E2E Contribution:**
+  - Implemented Playwright UAT coverage in [`frontend/tests/uat/tag.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/tag.spec.js) for TC_TAG_1 - Keyword Tagging on Story Creation.
+  - Added mobile/Appium E2E test support in [`frontend/tests/mobile-e2e/specs/tc-tag-1.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/mobile-e2e/specs/tc-tag-1.spec.js).
+
+**Additional Information:**
+
+- I contributed heavily to backend story infrastructure during the final milestone, especially around moderation, search, tagging, admin workflows, and release-readiness testing. I also prepared logging/monitoring documentation and supported final milestone QA by adding deterministic UAT/E2E coverage for the keyword tagging flow.
 
 
 ## Beyza Nur Deniz (Backend)
