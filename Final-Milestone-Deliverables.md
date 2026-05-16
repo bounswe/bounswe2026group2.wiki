@@ -71,8 +71,8 @@ At the end, the final app works perfectly except some bugs related to search bar
 | Final SRS | Completed | Requirements were consolidated and updated to reflect implemented final-scope functionality. |
 | Final Design | Completed | System design artifacts were refined to match the final architecture and implementation decisions. |
 | Project Review | Completed | End-of-project assessment, milestone reflections, and lessons learned were documented. |
-| Progress Based on Teamwork | Half-Completed | Team-level progress, collaboration outcomes, and distribution of work were reported.(Some team members have not yet contributed their assigned sections) |
-| Individual Contributions | Half-Completed | Member-level technical and non-technical contributions were compiled with issue/PR evidence.(Some team members have not yet contributed their assigned sections) |
+| Progress Based on Teamwork | Completed | Team-level progress, collaboration outcomes, and distribution of work were reported. |
+| Individual Contributions | In Progress | 6 of 8 members have submitted their sections. 2 sections are still pending. |
 | Final Software Release | Completed | Final integrated version prepared with runnable stack, test coverage, and release documentation. |
 
 ---
