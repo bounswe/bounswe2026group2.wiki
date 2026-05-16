@@ -151,30 +151,26 @@ my friend left a review on my mobile e2e branch. he wrote "bu comment line'lar d
 
 ## Final Demo Preparation
 
-**2026-05-14 19:22 - User:**
+**2026-05-13 19:22 - User:**
 i will be the main presenter tomorrow. can you read the final demo plan wiki page and tell me exactly what i need to say and when
 
-**2026-05-14 19:48 - User:**
+**2026-05-13 19:48 - User:**
 can you write a script for my opening. keep it short and natural. i am not a native english speaker so dont make it too fancy
 
-**2026-05-14 20:11 - User:**
+**2026-05-13 20:11 - User:**
 write the transition lines between the scenarios too. they should feel like normal speech not like a powerpoint presentation
 
-**2026-05-14 20:34 - User:**
+**2026-05-13 20:34 - User:**
 and the closing. should be under 30 seconds when read out loud
 
 ---
 
 ## Individual Contributions
 
-**2026-05-15 16:05 - User:**
+**2026-05-16 20:05 - User:**
 i need to write my individual contribution for the final milestone wiki page. can you check how my teammates wrote theirs and follow the same format
 
-**2026-05-15 16:32 - User:**
+**2026-05-16 20:32 - User:**
 only include things i did after the mvp. and only issues where i actually did something important
 
-**2026-05-15 21:14 - User:**
-the conflict resolution part is too long. can you make it shorter like my teammates did
 
-**2026-05-15 21:39 - User:**
-for the ai transparency part look at how my teammates wrote it and write mine in the same style
