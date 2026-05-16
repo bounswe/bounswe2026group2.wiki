@@ -202,6 +202,85 @@
 
 ## Muhammed Efe Özavcı (Backend)
 
+**Responsibilities (Final Milestone):**
+
+- Implementing three major backend features: anonymous story sharing, multi-location story support, and the gamification/badge system.
+- Building the geospatial query layer for the nearby stories API using the Haversine formula expressed in pure SQLAlchemy, without requiring a PostGIS extension.
+- Maintaining a clean, linear Alembic migration chain across all feature branches by resolving inter-branch migration conflicts and keeping revision IDs consistent.
+- Writing the full acceptance test suite for TC_STORY_5 (Anonymous Story Sharing): a Playwright UAT spec running in CI and a WebdriverIO/Appium mobile E2E spec.
+
+**Main Contributions (Final Milestone):**
+
+1. **Geospatial Nearby Stories**: Implemented the Haversine radius query for nearby stories as a pure SQLAlchemy expression requiring no PostGIS extension, added the `GET /stories/nearby` endpoint, and created B-tree DB indexes on `latitude`, `longitude`, and `place_name` to keep queries fast at scale ([PR #260](https://github.com/bounswe/bounswe2026group2/pull/260), [PR #261](https://github.com/bounswe/bounswe2026group2/pull/261), [PR #262](https://github.com/bounswe/bounswe2026group2/pull/262)).
+2. **Anonymous Story Sharing Backend**: Added the `is_anonymous` boolean column to the Story ORM model, wrote Alembic migration `0015`, and updated `story_service.py` so all public API responses replace the author identity with `null` while preserving the real `user_id` in the database for moderation purposes ([PR #311](https://github.com/bounswe/bounswe2026group2/pull/311)).
+3. **Multi-Location Story Support**: Created the `StoryLocation` ORM model and `story_locations` table (Alembic migration `0016`) with a foreign key to `stories`, an `ordering` integer, and `cascade="all, delete-orphan"`, and updated story schemas and service to accept and persist an ordered list of locations per story ([PR #337](https://github.com/bounswe/bounswe2026group2/pull/337)).
+4. **Gamification & Badge System**: Designed and implemented the `Badge` and `UserBadge` ORM models with a composite primary key to prevent duplicate awards, seeded three milestone badges in migration `0019`, and built a batch-query rules engine in `badge_service.py` that awards qualifying badges after each story creation and exposes them on `GET /auth/me` ([PR #339](https://github.com/bounswe/bounswe2026group2/pull/339)).
+5. **Playwright UAT — TC_STORY_5**: Wrote the full acceptance test for anonymous story sharing: two users plus an unauthenticated visitor context, story ID captured from the `POST /stories` API response via `waitForResponse` before page redirect, asserting both reader and visitor see `"Anonymous"` in `#story-author`. Runs in CI as part of the `UAT Tests` GitHub Actions job ([PR #365](https://github.com/bounswe/bounswe2026group2/pull/365)).
+6. **Appium Mobile E2E — TC_STORY_5**: Wrote the full WebdriverIO/Mocha spec for TC_STORY_5 using a `window.fetch` interceptor to capture the story ID before navigation, `browser.execute()` for JS-injected interactions, and `this.skip()` to self-skip gracefully when no WebView context is available ([PR #347](https://github.com/bounswe/bounswe2026group2/pull/347)).
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+
+- [Issue #232](https://github.com/bounswe/bounswe2026group2/issues/232): Backend: Anonymous Story Sharing — designed and implemented the `is_anonymous` DB column, Alembic migration, service-layer anonymization logic, and moderation-safe storage of the real author identity.
+- [Issue #231](https://github.com/bounswe/bounswe2026group2/issues/231): Backend: Multi-Location Story Support — added the `StoryLocation` ORM model and `story_locations` table, wired a one-to-many cascading relationship on the `Story` model, and updated all related schemas and service methods.
+- [Issue #237](https://github.com/bounswe/bounswe2026group2/issues/237): Backend: Gamification & Badge System — designed two new ORM models, a rules engine service, badge seeding in the migration, and integrated badge awarding into the story creation flow with automatic exposure on `/auth/me`.
+
+**Non-Code-Related:**
+
+- [Issue #274](https://github.com/bounswe/bounswe2026group2/issues/274): Write Acceptance Test Scenario: TC_STORY_5 — Anonymous Story Sharing — authored the complete acceptance test specification: defined preconditions, step-by-step test actions with correct selectors, test data, post-conditions, and linked requirements 1.1.8.1 and 1.2.8.1. This document served as the authoritative specification for both the Playwright UAT and Appium mobile E2E implementations.
+- [Issue #53](https://github.com/bounswe/bounswe2026group2/issues/53): Create a wiki page about stakeholder meeting — documented the stakeholder meeting outcomes on the project wiki, contributing to the team's requirements elicitation and communication records.
+- [Issue #43](https://github.com/bounswe/bounswe2026group2/issues/43): Finalize the Class Diagram and Sequential Diagram — helped finalize the core UML artifacts that guided the backend implementation throughout the project.
+
+**Pull Requests:**
+
+- [PR #260](https://github.com/bounswe/bounswe2026group2/pull/260): `feat: implement Haversine geospatial query for nearby stories` — Haversine radius query in pure SQLAlchemy with `PUBLISHED`/`PUBLIC` story filtering and configurable radius.
+- [PR #261](https://github.com/bounswe/bounswe2026group2/pull/261): `feat: add GET /stories/nearby endpoint` — exposes the Haversine query with `lat`, `lng`, and optional `radius_km` query parameters.
+- [PR #262](https://github.com/bounswe/bounswe2026group2/pull/262): `feat: add DB indexes for search and geospatial queries` — B-tree indexes on `stories.latitude`, `stories.longitude`, and `stories.place_name`.
+- [PR #311](https://github.com/bounswe/bounswe2026group2/pull/311): `feat: backend anonymous story sharing (#232)` — `is_anonymous` DB column, Alembic migration `0015`, and service-layer identity masking in all public API responses.
+- [PR #337](https://github.com/bounswe/bounswe2026group2/pull/337): `feat: add multi-location story support` — `StoryLocation` ORM model, Alembic migration `0016`, one-to-many cascading relationship, and updated story schemas and service.
+- [PR #339](https://github.com/bounswe/bounswe2026group2/pull/339): `feat: implement gamification badge system` — `Badge` and `UserBadge` ORM models, Alembic migration `0019` with badge seeding, batch-query rules engine in `badge_service.py`, and badge exposure on `GET /auth/me`.
+- [PR #365](https://github.com/bounswe/bounswe2026group2/pull/365): `test: implement TC_STORY_5 Playwright UAT for anonymous story sharing` — full two-user + visitor scenario, runs in CI via the `UAT Tests` GitHub Actions job.
+- [PR #347](https://github.com/bounswe/bounswe2026group2/pull/347): `feat: mobile Appium E2E spec for TC_STORY_5 - anonymous story sharing` — WebdriverIO/Mocha spec with `window.fetch` interceptor for story ID capture and `this.skip()` guard for non-mobile environments.
+
+**Conflict Resolution**
+
+The main conflicts during the final milestone arose from multiple feature branches modifying the same backend files in parallel. I resolved these by coordinating merge order with the team and rebasing onto `dev` before opening PRs. The most significant conflict was the duplicate Alembic revision ID (`0020`) that broke CI — after the fix landed in `dev`, I rebased both affected branches and force-pushed to restore the pipeline.
+
+**AI Transparency & Documentation**
+
+I used **Claude** (via Claude Code) as my primary AI coding assistant during the Final Milestone for implementation drafts across backend feature endpoints and acceptance test flows, debugging, and reviewing my own diffs before opening PRs. Every output was manually reviewed, adapted to the project's existing architecture and conventions, and tested locally before being pushed. No AI-generated suggestion was merged without being fully understood.
+
+My prompt log is available [here](https://github.com/bounswe/bounswe2026group2/wiki/Efe-Prompt-Log).
+
+**Individual Testing Efforts:**
+
+- **Playwright UAT (Web):**
+  - Implemented the full acceptance test for `TC_STORY_5 — Anonymous Story Sharing` in [`frontend/tests/uat/story.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/story.spec.js) ([PR #365](https://github.com/bounswe/bounswe2026group2/pull/365)).
+  - Test registers two users and an unauthenticated visitor context, captures the story ID from the `POST /stories` API response via `waitForResponse` before page redirect, and asserts both the logged-in reader and unauthenticated visitor see `"Anonymous"` in `#story-author`.
+  - Runs automatically in CI as part of the `UAT Tests` GitHub Actions job.
+
+- **Mobile E2E (Appium/WebdriverIO):**
+  - Implemented the full WebdriverIO/Mocha spec for `TC_STORY_5` in [`frontend/tests/mobile-e2e/specs/tc-story-5.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/mobile-e2e/specs/tc-story-5.spec.js) ([PR #347](https://github.com/bounswe/bounswe2026group2/pull/347)).
+  - Uses a `window.fetch` interceptor to capture the story ID before the WebView navigates away, `browser.execute()` for JS-injected interactions (matching the established `auth.spec.js` pattern), and `this.skip()` to self-skip gracefully in non-mobile environments.
+  - Runs locally against the Android APK; excluded from CI per team convention.
+
+- **Backend Unit Testing:**
+  - Added and updated unit coverage for the badge system and story service in:
+    - [`backend/tests/unit/test_badge_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_badge_service.py)
+    - [`backend/tests/unit/test_story_service.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/unit/test_story_service.py)
+
+- **Backend API & Integration Testing:**
+  - Added API and integration test coverage for the nearby stories endpoint, anonymous sharing, multi-location support, and badge awarding in:
+    - [`backend/tests/api/test_story_api.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/api/test_story_api.py)
+    - [`backend/tests/integration/test_story_location_flow.py`](https://github.com/bounswe/bounswe2026group2/blob/main/backend/tests/integration/test_story_location_flow.py)
+
+**Additional Information:**
+
+- Resolved Alembic migration chain conflicts across all feature branches, including a rebase onto the patched `dev` after a duplicate revision ID broke `alembic upgrade head` in CI, restoring the pipeline for both PR #365 and PR #347.
+- Served as a PR reviewer for backend pull requests during the Final Milestone, providing feedback on migration ordering, schema consistency, and service layer correctness.
+- Assigned as the **Ana Sunucu** (main presenter) for the final demo per the [Final Demo Plan](https://github.com/bounswe/bounswe2026group2/wiki/Final-Demo-Plan).
+
 
 ## Muhammed Mustafa Öztürkmen (Backend, DevOps)
 
