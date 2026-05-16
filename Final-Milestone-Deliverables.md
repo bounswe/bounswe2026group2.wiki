@@ -128,7 +128,7 @@ A detailed requirement-by-requirement status table, including implementation evi
 
 ### 4.3.1 API Documentation
 
-- Live API Documentation:
+- Live API Documentation: [Swagger UI](https://bounswe2026group2-backend.onrender.com/docs)
 
 ### 4.3.2 API Documentation Notes
 
