@@ -4,6 +4,67 @@
 
 ## Akif Emre Biçen (Frontend)
 
+**Responsibilities (Final Milestone):**
+
+- Frontend development for post-MVP user-facing features: saved stories, "Stories Near Me" discovery, multi-location story posting, and anonymous story sharing.
+- Final milestone UI/UX pass across map, story, and profile surfaces for demo readiness.
+- Frontend bug fixing on the multi-location story popup and related map interactions.
+- UAT contribution and supporting documentation updates for the final release.
+
+**Main Contributions (Final Milestone):**
+
+1. **Saved Stories and "Stories Near Me"**: Implemented the full frontend save/bookmark logic and the "Stories Near Me" map button, including the saved-stories view and the proximity-based discovery flow [[PR #268](https://github.com/bounswe/bounswe2026group2/pull/268)] .
+2. **Multi-Location Story Posting**: Built the multi-location story creation flow on the frontend so a single story can be pinned to multiple coordinates, and later fixed a related popup rendering bug on the map [[PR #361](https://github.com/bounswe/bounswe2026group2/pull/361)]), [[PR #394](https://github.com/bounswe/bounswe2026group2/pull/394)] .
+3. **Anonymous Story Sharing**: Implemented the anonymous sharing option in the story creation flow so users can publish stories without attaching their identity [[PR #333](https://github.com/bounswe/bounswe2026group2/pull/333)].
+4. **General UI/UX Pass and UAT**: Delivered a final-milestone UI/UX consistency pass across core user surfaces and contributed UAT test coverage for assigned scenarios ([[PR #363](https://github.com/bounswe/bounswe2026group2/pull/363)], [[PR #392](https://github.com/bounswe/bounswe2026group2/pull/392)].
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+
+- [[Issue #225](https://github.com/bounswe/bounswe2026group2/issues/225)]): Implement Saved Stories View — implemented the frontend save logic and the saved-stories listing for authenticated users (closed by PR #268).
+- [[Issue #227](https://github.com/bounswe/bounswe2026group2/issues/227)]): Implement "Stories Near Me" Map — added the proximity-based discovery button and the radius-based listing on the map (closed by PR #268).
+- [[Issue #241](https://github.com/bounswe/bounswe2026group2/issues/241)]: Multi-location story support — implemented the frontend flow for pinning a single story to multiple coordinates and the related map popup behavior.
+
+**Non-Code-Related:**
+
+- [Issue #304](https://github.com/bounswe/bounswe2026group2/issues/304): Final milestone UAT contribution — contributed acceptance test coverage for assigned scenarios as part of release readiness ([PR #392](https://github.com/bounswe/bounswe2026group2/pull/392)).
+- Final milestone UI/UX pass — coordinated and delivered the consistency improvements across map, story, and profile surfaces for demo readiness ([PR #363](https://github.com/bounswe/bounswe2026group2/pull/363)).
+- Final delivery documentation — updated the project README for final submission ([PR #397](https://github.com/bounswe/bounswe2026group2/pull/397)).
+
+**Pull Requests:**
+
+- [[PR #268](https://github.com/bounswe/bounswe2026group2/pull/268)]: `Feat/frontend saved stories and stories near me` — implemented the frontend save logic and the "Stories Near Me" map discovery flow.
+- [[PR #316](https://github.com/bounswe/bounswe2026group2/pull/316)]: `anon sharing imp` — initial implementation pass for anonymous story sharing on the frontend.
+- [[PR #333](https://github.com/bounswe/bounswe2026group2/pull/333)]: `anon sharing imp` — completed and merged the anonymous sharing flow.
+- [[PR #361](https://github.com/bounswe/bounswe2026group2/pull/361)]: `Feat/frontend multi location` — implemented multi-location story posting on the frontend.
+- [[PR #363](https://github.com/bounswe/bounswe2026group2/pull/363)]: `general ui ux pass` — final-milestone UI/UX consistency improvements across the application.
+- [[PR #392](https://github.com/bounswe/bounswe2026group2/pull/392)]: `Feature/uat akif tests` — contributed UAT coverage for assigned acceptance scenarios.
+- [[PR #394](https://github.com/bounswe/bounswe2026group2/pull/394)]: `multiple-location-story-popup-fix` — fixed popup rendering for stories that have multiple locations on the map.
+- [[PR #397](https://github.com/bounswe/bounswe2026group2/pull/397)]: `Update README.md` — README updates for final delivery.
+
+
+**Conflict Resolution**
+
+- The main conflicts during the final milestone came from features touching the same map and story surfaces in parallel (multi-location, saved stories, near-me, anonymous sharing). I resolved these by rebasing onto `dev` before merging, coordinating popup/marker interactions with the teammates working on tagging and reporting UI, and following up with a dedicated fix PR (#394) when the multi-location popup regressed after another merge.
+
+**AI Transparency & Documentation**
+
+- I used AI coding assistants during the final milestone for implementation drafts, debugging, and reviewing my own diffs before opening PRs. Every change was manually validated, adapted to our frontend architecture, and tested locally before merging. 
+- My prompts can be found here [here](https://github.com/bounswe/bounswe2026group2/wiki/Akif-Prompt-Log)
+
+**Individual Testing Efforts:**
+
+- Set up the frontend unit testing infrastructure (Jest + jsdom) used by the team.
+- Contributed UAT coverage for assigned acceptance scenarios in [[PR #392](https://github.com/bounswe/bounswe2026group2/pull/392)].
+
+**Additional Information:**
+
+- Served as a presenter in the final demo.
+- Served as a frontend reviewer for teammates' pull requests across the semester.
+- Contributed to project documentation through the scenario template work and the test plan & coverage page.
+
+
 
 ## Furkan Kaan Biçer (Backend, DevOps)
 
