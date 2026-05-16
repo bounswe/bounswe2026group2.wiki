@@ -529,9 +529,9 @@ curl --get 'https://bounswe2026group2-backend.onrender.com/stories/nearby' \
 
 | Standard | Where It Was Used | Evidence |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| WCAG 2.1 | Applied across the web interface to improve accessibility in forms, dialogs, status messages, and interaction controls. | `frontend/story-create.html`, `frontend/story-detail.html`, `frontend/timeline.html`, `frontend/site-header.js`, `frontend/likes.js`, `frontend/saves.js` |
+| Geolocation API | Used in the map-based discovery flow to access the user's current location and retrieve nearby stories. | `frontend/map.html` |
+| Media Capture and Streams / MediaStream Recording | Used in the story creation flow to record audio directly in the browser before publishing. | `frontend/story-create.html`, `frontend/recording.js` |
 
 ---
 
@@ -539,33 +539,56 @@ curl --get 'https://bounswe2026group2-backend.onrender.com/stories/nearby' \
 
 #### Standard 1
 
-**Specific Standard:**  
+**Specific Standard:** WCAG 2.1
 
 **Related Development Artifacts:**
 
-- Issue: 
-- Pull Request: 
-- Commit: 
+- Issue: N/A
+- Pull Requests: PR #267, PR #319, PR #352
+- Commits: `965d8fb`, `6735772`, `b83ff65`
 
 **Implemented Parts of the Standard:**  
+We applied accessibility-oriented markup and interaction patterns across the final web interface. In the story creation flow, we used explicit form labels, accessible transcript/status regions, and an anonymous-sharing toggle exposed with `role="switch"` and `aria-checked` in `frontend/story-create.html`. We also implemented an accessible badge modal with `role="dialog"` and `aria-modal="true"`. In the story detail page, interactive controls such as like and save buttons expose their state through `aria-pressed`, and the comments section uses labeled fields and status messaging in `frontend/story-detail.html`. In the timeline page, filters and loading feedback are announced through labeled inputs and a live status region in `frontend/timeline.html`. The site header menu also uses `aria-label`, `aria-haspopup`, `aria-expanded`, and `role="menu"` in `frontend/site-header.js`.
 
 **Reasoning:**  
+These implementations align with WCAG 2.1 principles by improving perceivability, operability, and understandability. Explicit labels make forms easier to use with assistive technologies; `aria-pressed`, `aria-checked`, and `aria-expanded` communicate dynamic state changes; and `role="status"` / `aria-live="polite"` ensure important updates are conveyed without requiring visual attention only. Together, these decisions make the interface more accessible for keyboard users and screen-reader users.
 
 ---
 
 #### Standard 2
 
-**Specific Standard:**  
+**Specific Standard:** Geolocation API
 
 **Related Development Artifacts:**
 
-- Issue: 
-- Pull Request: 
-- Commit: 
+- Issue: N/A
+- Pull Requests: PR #192, PR #380
+- Commits: `ce27d12`, `3ee10cc`, `d1081d0`
+
+**Implemented Parts of the Standard:**
+We used the browser Geolocation API in the map-based discovery flow. In `frontend/map.html`, the application checks for `navigator.geolocation` support, requests the user’s permission with `navigator.geolocation.getCurrentPosition(...)`, and then uses the returned coordinates to center the map, render the user’s position, draw a search radius, and fetch nearby stories from the backend. This flow supports both the direct locate action and the “stories near me” discovery mode.
+
+**Reasoning:**
+This implementation follows the standard browser geolocation model for permission-based access to device location. It allows the application to provide location-aware story discovery without requiring external native integrations on the web side. Using the browser-standard API also ensures predictable consent handling and compatibility with map-based filtering and nearby-story workflows.
+
+---
+
+#### Standard 3
+
+**Specific Standard:** Media Capture and Streams / MediaStream Recording
+
+**Related Development Artifacts:**
+
+- Issue: N/A
+- Pull Request: PR #267
+- Commits: `0617f0b`, `965d8fb`, `154cb85`
 
 **Implemented Parts of the Standard:**  
+We implemented in-browser audio recording in the story creation interface. The recording flow uses `navigator.mediaDevices.getUserMedia(...)` to request microphone access and acquire a media stream, and then uses `MediaRecorder` to record audio before publishing. The UI for this flow is defined in `frontend/story-create.html`, including start/stop/cancel controls, live recording feedback, an audio preview element, and transcript feedback. The helper logic is encapsulated in `frontend/recording.js`, where recorder availability is checked and browser support is handled explicitly.
 
 **Reasoning:**  
+This implementation follows the browser-native media capture model defined by W3C media APIs. By relying on standard stream acquisition and recording interfaces instead of a custom plugin-based solution, we kept the feature portable across supported browsers and aligned it with the platform’s permission and media handling model. This was especially important for our final milestone because audio recording is part of the end-user story creation workflow and needed to integrate cleanly with later transcription and publishing steps.
+
 
 ---
 
