@@ -121,6 +121,7 @@ Group Number: 2
 ## 4.2 Status of Requirements
 
 A detailed requirement-by-requirement status table, including implementation evidence and completion assessment, is provided on [this page](https://github.com/bounswe/bounswe2026group2/wiki/Final-Status-of-Requirements).
+
 ---
 
 ## 4.3 API Endpoints
@@ -331,6 +332,7 @@ A detailed requirement-by-requirement status table, including implementation evi
 # 5. Individual Contributions
 
 The detailed individual contribution reports for all team members, including responsibilities, implemented work, and supporting repository evidence, are provided [here](https://github.com/bounswe/bounswe2026group2/wiki/Individual-Contributions-Final).
+
 ---
 * Deployed Web App: https://localhistorymap.app/
 * Mobile Release: https://github.com/bounswe/bounswe2026group2/releases/tag/final-milestone
