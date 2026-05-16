@@ -1,4 +1,4 @@
-This page contains prompts I used within Codex CLI after the announcement of prompts as a Final Milestone deliverable.
+This page contains prompts I used within Codex CLI **after the announcement of prompts as a Final Milestone deliverable.**
 
 2026-05-10 - User:
 i want you to create google signup ui. make a brief research on how websites design google signup when there are additional fields the user needs to fill besides email and password. our app has username and display name (optional).
