@@ -92,7 +92,55 @@
 - I also contributed to project documentation by preparing several **lab reports** and other wiki/documentation artifacts during the semester.
 
 ## İbrahim İlter (Frontend)
+ **Responsibilities (Final Milestone):**
+  - AI-powered tagging system UI.
+  - Tag-based search and filtering.
+  - Content reporting interface.
+  - Admin moderation panel. 
 
+  ---
+**Main Contributions (Final Milestone):**
+  - Developed the tagging UI system that displays AI-generated tags on story detail pages, map popups, and search result cards.
+  - Added a comprehensive filter sidebar to the search page supporting year range, location, and tag filtering; integrated the map's "Near Me" radius panel into the Filters section. 
+  - Implemented the story reporting UI for authenticated users and the admin moderation panel for managing reported content.
+
+  ---
+  **Significant Issues (Top 3 per category):**
+
+  **Code-Related:**
+  1. [PR #240](https://github.com/bounswe/bounswe2026group2/issues/240) — Frontend: Keyword Tagging UI: Implemented display of AI-generated tags as chip components across story detail, edit, and creation pages using tags.js and renderTagChips().
+  2. [PR #243](https://github.com/bounswe/bounswe2026group2/issues/243) — Frontend: Tag-Based Search & Filtering UI: Built tag chip filter, year range slider, and location filter on the search page with URL parameter synchronization and client-side filtering logic.
+  3. [PR #229](https://github.com/bounswe/bounswe2026group2/issues/229) — Implement Admin Moderation Panel: Created an admin-only moderation dashboard with report queue display, story deletion, user restriction, and report dismissal capabilities.
+
+  **Non-Code-Related:**
+  1. [Issue #273](https://github.com/bounswe/bounswe2026group2/issues/273) — Write Acceptance Test Scenario: TC_TAG_2: Documented full acceptance test steps for TC_TAG_2 in the wiki including preconditions, test data.
+  2. [Issue #306](https://github.com/bounswe/bounswe2026group2/issues/306) — UAT: Implement TC_TAG_2 (Playwright): Wrote a Playwright automated test verifying that AI-generated tags appear on the story detail page
+  after story creation, running headlessly in CI.
+  3. [Issue #228](https://github.com/bounswe/bounswe2026group2/issues/228) — Implement Reporting UI: Designed and implemented the reporting modal with six reason options and toast notifications for authenticated users on story detail pages and map popups.
+
+  ---
+  **Pull Requests:**
+  1. [PR #266](https://github.com/bounswe/bounswe2026group2/pull/266) — Implemented the full reporting UI and admin moderation panel covering report, delete, restrict, and dismiss actions.
+  2. [PR #349](https://github.com/bounswe/bounswe2026group2/pull/349) — Introduced the AI-powered tagging system across the application with 50 Jest tests.
+  3. [PR #373](https://github.com/bounswe/bounswe2026group2/pull/373) — Integrated the tagging system UI with a search filter sidebar and merged the map distance selector into the Filters panel. 
+  4. [PR #395](https://github.com/bounswe/bounswe2026group2/pull/395) — Consolidated three frontend fixes: location button fly-to, multi-location popup card redesign, and search API parameter correction.
+  5. [PR #396](https://github.com/bounswe/bounswe2026group2/pull/396) — Fixed the invisible search bar on mobile by removing the hidden md:flex restriction from the site header and adjusting responsive layout. 
+
+  ---
+  **Conflict Resolution:**
+  Resolved a merge conflict in map.html during PR #373 caused by diverging changes between branches. In PR #349, a 404 search error flagged by the reviewer was fixed with a follow-up commit before approval.
+ 
+ **AI Transparency & Documentation:**
+1. Claude used as the primary coding assistant.
+2. **Prompts:** [Ibrahim Ilter Prompt Log](https://github.com/bounswe/bounswe2026group2/wiki/Prompts-Summery-%C4%B0brahim%E2%80%90%C4%B0lter)
+
+**Individual Testing Efforts:**
+- [`frontend/tags.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tags.test.js).
+- [`frontend/search-filters.test.js `](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/search-filters.test.js).
+
+**Additional Information:**
+- I was a **timer** in the demo.
+- I reviewed several pull requests across the team.
 
 ## Muhammed Efe Özavcı (Backend)
 
