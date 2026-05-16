@@ -268,3 +268,111 @@ create an issue for adding a mobile E2E test CI workflow. concise description
 
 2026-05-12 20:29 - User:
 create a new branch for adding a mobile E2E test workflow.
+
+2026-05-12 User:
+look at issue #383
+
+2026-05-12 User:
+create another branch and fix the issue there.
+
+2026-05-12  User:
+also fix the mobile E2E for first post badge
+
+2026-05-12  User:
+commit and push
+
+2026-05-12  User:
+create a pr on dev with short description
+
+2026-05-12 User:
+next: look up the issue template of this repo
+
+2026-05-12  User:
+no. create an issue for adding a mobile E2E test CI workflow. concise description
+
+2026-05-12 20:19 - User:
+now when i tried to merge badge test fix, it only showed conflict on uat tests but not mobile
+
+2026-05-12 20:22 - User:
+what is different from https://github.com/bounswe/bounswe2026group2/pull/381?
+
+2026-05-12 20:23 - User:
+i merged 385 already. pull changes and check if dev is okay now.
+
+2026-05-12  User:
+yes dates are correct. are there any other issues in E2E tests that 381 had resolved
+
+2026-05-12 - User:
+apply the one-line placeholder cleanup directly on dev and push.
+
+2026-05-12 21:26 - User:
+OKAY SO now we are merging dev into main. for apk, where do we set the backend url?
+
+2026-05-12 21:32 - User:
+check if apk after merging dev into main will already include production db
+
+2026-05-12 21:40 - User:
+why did this fail after merge:
+https://github.com/bounswe/bounswe2026group2/actions/runs/25754586294/job/75639548910
+
+2026-05-12 21:43 - User:
+okay how to resolve
+
+2026-05-14 09:47 - User:
+pull latest changes on main and dev
+
+2026-05-14 09:48 - User:
+clone repo's wiki to temp
+
+2026-05-14 09:51 - User:
+Read Final-Demo-Plan in wiki. I am responsible for preparing stories for the first case:  Web: Exploration, Interaction & Reporting. First i need to make the flow perfect. I feel Istanbul is too wide of an area. suggest a smaller one
+
+2026-05-14 09:58 - User:
+Read Final-Demo-Plan in wiki. I am responsible for preparing stories for the first case:  Web: Exploration, Interaction & Reporting. First i need to make
+   the flow perfect. I feel Istanbul is too wide of an area. suggest a smaller one
+
+2026-05-14 10:01 - User:
+okay suggest the new flow make sure everything relevant to the app. E.g. there is no feed in the app.
+
+2026-05-14 10:04 - User:
+I have a better idea: use timeline feature.
+
+2026-05-14 10:15 - User:
+changes i want: after saving the story he clicks the back button of browser to go back to timeline
+
+2026-05-14 10:17 - User:
+Now i want you to create 6 stories related to Balat area. Read the stories already posted in the app to make sense of what they share, there are not many stories so you can fetch all of them.
+
+2026-05-14 10:25 - User:
+these are okay. now i want 3 more stories within 1970-1980
+
+2026-05-14 10:27 - User:
+next: create 4 accounts to publish these.
+
+2026-05-14 10:29 - User:
+register them via endpoint
+
+2026-05-14 10:31 - User:
+publish one of the stories and tell me the intended location for it. i will check manually if it matches.
+
+2026-05-14 10:36 - User:
+not where i wanted. i navigated to exact merdivenli yokus. coordinates are: 41.0314 28.9463
+
+2026-05-14 10:38 - User:
+find the coordinates yourself. to verify if your method works, use the merdivenli yokus case as ground truth.
+
+2026-05-14 10:41 - User:
+1
+
+2026-05-14 10:46 - User:
+upload photos for them too
+
+2026-05-14 10:52 - User:
+Like demo's target story from the other 3 accounts and leave a comment from the one of the other accounts
+
+2026-05-14 11:02 - User:
+now create a betting site advertisement story near balat, for reporting in the flow.
+
+2026-05-14 11:04 - User:
+change date to 1978
+
