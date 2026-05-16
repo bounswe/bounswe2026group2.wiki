@@ -62,21 +62,21 @@
 I contributed to testing mainly on the **frontend and UAT side**, focusing on making core user flows reliable for final milestone delivery.
 
 - **UAT (Playwright/Web):**
-  - Implemented and refined `TC_DASH_1` dashboard scenario in `frontend/tests/uat/dashboard.spec.js`.
+  - Implemented and refined `TC_DASH_1` dashboard scenario in [`frontend/tests/uat/dashboard.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/uat/dashboard.spec.js).
   - Improved test robustness by adjusting base URL handling for local/CI environments and reducing flaky behavior.(Still it does not work on the github actions because this test required having two sessions and initial data which made the test so complex for local machine so it is tested on the dev deployment) 
   - Aligned test behavior with final acceptance expectations for profile view-count/dashboard-related flows.
 
 - **Mobile E2E Support (Appium):**
-  - Added/updated mobile dashboard coverage in `frontend/tests/mobile-e2e/specs/dashboard.spec.js`.
+  - Added/updated mobile dashboard coverage in [`frontend/tests/mobile-e2e/specs/dashboard.spec.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/tests/mobile-e2e/specs/dashboard.spec.js).
   - Helped keep web and mobile validation paths consistent for the same milestone criteria.
 
 - **Frontend Unit Testing:**
   - Added and updated unit tests for key integrated modules:
-    - `frontend/profile.test.js`
-    - `frontend/edit-profile.test.js`
-    - `frontend/likes.test.js`
-    - `frontend/comments.test.js`
-    - `frontend/story-transcript.test.js`
+    - [`frontend/profile.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/profile.test.js)
+    - [`frontend/edit-profile.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/edit-profile.test.js)
+    - [`frontend/likes.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/likes.test.js)
+    - [`frontend/comments.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/comments.test.js)
+    - [`frontend/story-transcript.test.js`](https://github.com/bounswe/bounswe2026group2/blob/main/frontend/story-transcript.test.js)
   - Ensured API integration changes in profile/edit-profile, likes/comments, and transcription flows were covered by regression checks.
 
 - **Overall Testing Impact:**
