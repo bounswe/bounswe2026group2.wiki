@@ -175,6 +175,9 @@
 - [PR #353](https://github.com/bounswe/bounswe2026group2/pull/353): feat: add story view count — increment on detail fetch, expose on API and user stats - *Completed end-to-end view-count integration.*
 - [PR #263](https://github.com/bounswe/bounswe2026group2/pull/263): Feat/comment UI - *Implemented the comment interface on story detail pages and established the frontend structure later used for backend-connected interaction flows.*
 - [PR #319](https://github.com/bounswe/bounswe2026group2/pull/319): Feat/connect edit profile to backend - *Completed profile/edit-profile API wiring and related frontend validation/testing.*
+- [PR #258](https://github.com/bounswe/bounswe2026group2/pull/258): Feature/like button UI - *Implemented the initial like-button interaction flow on story detail pages and prepared the frontend structure for backend integration.*  
+- [PR #293](https://github.com/bounswe/bounswe2026group2/pull/293): fix: the frontend of the like and comment features are connected to backend - *Completed end-to-end frontend-backend wiring for likes/comments and updated tests to ensure interaction reliability.*  
+- [PR #374](https://github.com/bounswe/bounswe2026group2/pull/374): Test/TC_DASH_1 - *Contributed dashboard UAT validation work for the user view-count scenario to improve final milestone test coverage and confidence.*
 
 **Conflict Resolution**
 - Our main conflicts came from working asynchronously. Sometimes, I would finish a frontend feature before the backend team had created the endpoint for it. To keep working, I had to use mock data and bypass the missing endpoint errors. Once the backend team provided the endpoints, I connected them, but this often caused new bugs. To fix these issues quickly, we stayed in constant communication.
