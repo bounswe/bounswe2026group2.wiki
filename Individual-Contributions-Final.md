@@ -152,7 +152,6 @@ Non-Code-Related:
   - Acted as **note-taker** for [Weekly Meeting 11](https://github.com/bounswe/bounswe2026group2/wiki/Weekly-Meeting-11) (2026-05-02), the meeting that defined the Final Milestone testing strategy (Selenium/Appium templates) and delegated the timeline feature design to the frontend team — delivered as PR #352.
   - Contributed to **Section 2 — Acceptance Testing Strategy** of [Lab 9 Report (30-04-2026)](https://github.com/bounswe/bounswe2026group2/wiki/Lab-9-Report-(30%E2%80%9004%E2%80%902026)), alongside writing the TC_BADGE_1 acceptance test scenario.
   - Assigned as a **presenter** for the final demo per the [Final Demo Plan](https://github.com/bounswe/bounswe2026group2/wiki/Final-Demo-Plan).
-- Note on milestone hygiene: issues in this period were not consistently assigned to the right milestones in GitHub, so the scope above is curated by issue/PR date relative to the MVP demo (2026-04-07) rather than by milestone label.
 
 
  
